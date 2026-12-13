@@ -1,0 +1,75 @@
+{
+  "description": "YoomX Video-Only Engagement Analysis \u2014 Active Pipeline Configuration",
+  "schema_version": "2.0",
+  "created": "2026-09-07",
+  "note": "This file governs only the video-only DAiSEE engagement pipeline. Audio, text, interaction, AMI, and MELD are OUT OF SCOPE.",
+  "sampling": {
+    "fps": 8,
+    "description": "8 FPS yields 32 frames per 4-second window \u2014 sufficient for blink detection and head pose dynamics"
+  },
+  "sequence": {
+    "sequence_length": 32,
+    "window_seconds": 4.0,
+    "stride_frames": 16,
+    "stride_seconds": 2.0,
+    "overlap_fraction": 0.5,
+    "description": "50% overlap sliding windows; stride=16 frames at 8FPS = 2 seconds"
+  },
+  "features": {
+    "feature_dim": 16,
+    "feature_schema": "configs/video_feature_schema.json",
+    "features_shape": "[32, 16]",
+    "features_dtype": "float32",
+    "mask_shape": "[32]",
+    "mask_dtype": "uint8"
+  },
+  "dataset": {
+    "name": "DAiSEE",
+    "num_classes": 4,
+    "label_mapping": {
+      "0": "Very Low",
+      "1": "Low",
+      "2": "High",
+      "3": "Very High"
+    },
+    "label_source": "Official DAiSEE Engagement column from TrainLabels.csv / ValidationLabels.csv / TestLabels.csv",
+    "label_granularity": "clip_level_10s \u2014 all windows from a clip inherit the clip-level label",
+    "split_policy": "All windows from a source video MUST stay in that video official DAiSEE split. No random redistribution."
+  },
+  "model": {
+    "architecture": "VideoTemporalTransformer",
+    "d_model": 128,
+    "num_heads": 4,
+    "num_layers": 3,
+    "dropout": 0.1,
+    "input_projection": "Linear(feature_dim=16, d_model=128)",
+    "positional_encoding": "learned or sinusoidal",
+    "classification_head": "Linear(d_model=128, num_classes=4)",
+    "attention_mask_usage": "mask=0 frames receive reduced attention weight via Transformer key_padding_mask"
+  },
+  "output": {
+    "npz_keys": {
+      "features": "float32[32, 16]",
+      "mask": "uint8[32]",
+      "label": "int64 scalar in {0,1,2,3}",
+      "clip_id": "str",
+      "subject_id": "str",
+      "window_idx": "int",
+      "split": "str (train/validation/test)",
+      "fps": "int",
+      "schema_version": "str"
+    },
+    "output_dir": "engagement-ai/data/processed/daisee_sequences/{train,validation,test}/"
+  },
+  "out_of_scope": [
+    "audio features",
+    "text/transcript features",
+    "interaction/reaction features",
+    "AMI Meeting Corpus",
+    "MELD dataset",
+    "multimodal fusion",
+    "ONNX export (pending validation)",
+    "FastAPI modification (pending validation)",
+    "frontend modification (pending validation)"
+  ]
+}

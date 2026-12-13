@@ -1,0 +1,62 @@
+{
+  "experiment": "6B",
+  "model": "CrossAttentionGatedModel",
+  "checkpoint_path": "C:\\CMOSE\\training\\experiments\\cross_attention_gated_v2\\checkpoints\\best_model.pt",
+  "checkpoint_sha256": "57d49558fbb1945e4f23bd2154a981e7dee1469c5108c349f6e683b0e4e8cab3",
+  "checkpoint_size_bytes": 10383258,
+  "norm_stats_path": "C:\\CMOSE\\processed\\normalization_statistics.json",
+  "metrics": {
+    "val_macro_f1": 0.661098569338732,
+    "test_macro_f1": 0.6439,
+    "test_accuracy": 0.7498,
+    "test_weighted_f1": 0.7562,
+    "per_class_f1": {
+      "Highly Disengage": 0.5507,
+      "Disengage": 0.5988,
+      "Engage": 0.8286,
+      "Highly Engage": 0.5976
+    }
+  },
+  "architecture": {
+    "hidden_dim": 128,
+    "nhead": 4,
+    "num_layers": 2,
+    "num_classes": 4,
+    "dropout": 0.15,
+    "of_frames": 64,
+    "of_features": 43,
+    "i3d_dim": 1024,
+    "bert_dim": 768,
+    "acoustics_dim": 6
+  },
+  "class_names": [
+    "Highly Disengage",
+    "Disengage",
+    "Engage",
+    "Highly Engage"
+  ],
+  "gate_names": [
+    "visual",
+    "i3d",
+    "bert",
+    "audio",
+    "crossmodal"
+  ],
+  "score_anchors": [
+    0.0,
+    33.3333,
+    66.6667,
+    100.0
+  ],
+  "inference": {
+    "confidence_threshold": 0.45,
+    "inference_interval_seconds": 2.5,
+    "max_active_participants": 100,
+    "max_active_participants_description": "RESOURCE SAFETY LIMIT ONLY. Architectural design supports arbitrary dynamic active participants.",
+    "stale_feature_timeout_seconds": 10.0,
+    "session_timeout_seconds": 300.0,
+    "batched_inference_supported": true
+  },
+  "status": "CHAMPION",
+  "frozen": true
+}

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+<nite:root nite:id="ES2002a.A.aseg" xmlns:nite="http://nite.sourceforge.net/">
+   <segment nite:id="ES2002a.A.asg.60520" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1412)..id(ES2002a.A.sil1414)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60521" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1415)..id(ES2002a.A.sil1417)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60522" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1418)..id(ES2002a.A.sil1420)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60523" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1421)..id(ES2002a.A.sil1425)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60524" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1426)..id(ES2002a.A.sil1428)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60525" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1429)..id(ES2002a.A.sil1440)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60526" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1441)..id(ES2002a.A.sil1455)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60527" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1456)..id(ES2002a.A.sil1459)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60528" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1460)..id(ES2002a.A.sil1463)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60529" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1464)..id(ES2002a.A.sil1466)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60530" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1467)..id(ES2002a.A.sil1472)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60531" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1473)..id(ES2002a.A.sil1475)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60532" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1476)..id(ES2002a.A.sil1479)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60533" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1480)..id(ES2002a.A.sil1483)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60534" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1484)..id(ES2002a.A.sil1486)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60535" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1487)..id(ES2002a.A.sil1490)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60536" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1491)..id(ES2002a.A.sil1527)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60537" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1528)..id(ES2002a.A.sil1541)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60538" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1542)..id(ES2002a.A.sil1548)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60539" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1549)..id(ES2002a.A.sil1558)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60540" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1559)..id(ES2002a.A.sil1561)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60541" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1562)..id(ES2002a.A.sil1564)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60542" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1565)..id(ES2002a.A.sil1569)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60543" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1570)..id(ES2002a.A.sil1572)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60544" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1573)..id(ES2002a.A.sil1575)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60545" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1576)..id(ES2002a.A.sil1578)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60546" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1579)..id(ES2002a.A.sil1581)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60547" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1582)..id(ES2002a.A.sil1584)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60548" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1585)..id(ES2002a.A.sil1587)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60549" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1588)..id(ES2002a.A.sil1590)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60550" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1591)..id(ES2002a.A.sil1593)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60551" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1594)..id(ES2002a.A.sil1596)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60552" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1597)..id(ES2002a.A.sil1599)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60553" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1600)..id(ES2002a.A.sil1602)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60554" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1603)..id(ES2002a.A.sil1607)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60555" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1608)..id(ES2002a.A.sil1610)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60556" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1611)..id(ES2002a.A.sil1613)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60557" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1614)..id(ES2002a.A.sil1620)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60558" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1621)..id(ES2002a.A.sil1627)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60559" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1628)..id(ES2002a.A.sil1630)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60560" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1631)..id(ES2002a.A.sil1642)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60561" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1643)..id(ES2002a.A.sil1645)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60562" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1646)..id(ES2002a.A.sil1648)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60563" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1649)..id(ES2002a.A.sil1654)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60564" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1655)..id(ES2002a.A.sil1661)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60565" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1662)..id(ES2002a.A.sil1673)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60566" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1674)..id(ES2002a.A.sil1679)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60567" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1680)..id(ES2002a.A.sil1683)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60568" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1684)..id(ES2002a.A.sil1694)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60569" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1695)..id(ES2002a.A.sil1703)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60570" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1704)..id(ES2002a.A.sil1715)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60571" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1716)..id(ES2002a.A.sil1722)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60572" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1723)..id(ES2002a.A.sil1725)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60573" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1726)..id(ES2002a.A.sil1728)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60574" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1729)..id(ES2002a.A.sil1732)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60575" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1733)..id(ES2002a.A.sil1738)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60576" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1739)..id(ES2002a.A.sil1746)"/>
+   </segment>
+   <segment nite:id="ES2002a.A.asg.60577" participant="m0006">
+      <nite:child href="ES2002a.A.words.xml#id(ES2002a.A.sil1747)..id(ES2002a.A.sil1753)"/>
+   </segment>
+</nite:root>

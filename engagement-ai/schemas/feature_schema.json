@@ -1,0 +1,60 @@
+{
+  "dataset": "AMI Meeting Corpus",
+  "total_feature_dim": 163,
+  "video_representation": {
+    "dimensions": 136,
+    "description": "MediaPipe FaceMesh 3D pose dynamics (6) + normalized inter-landmark distances (130)",
+    "subcomponents": {
+      "yaw_mean": 0,
+      "yaw_std": 1,
+      "pitch_mean": 2,
+      "pitch_std": 3,
+      "roll_mean": 4,
+      "roll_std": 5,
+      "distance_means": "indices 6..70 (65 facial distance metrics)",
+      "distance_stds": "indices 71..135 (65 facial distance metrics)"
+    }
+  },
+  "audio_representation": {
+    "dimensions": 27,
+    "description": "Headset acoustic features: 13 MFCC means + 13 MFCC stds + speaking ratio",
+    "subcomponents": {
+      "mfcc_means": "indices 136..148 (13 MFCC coefficients mean)",
+      "mfcc_stds": "indices 149..161 (13 MFCC coefficients std)",
+      "speaking_ratio": "index 162 (fraction of window participant was speaking)"
+    }
+  },
+  "synchronization": {
+    "alignment": "Participant-specific closeup camera paired with headset microphone",
+    "mappings": {
+      "A": {
+        "role": "ID",
+        "global_name": "MEE006",
+        "channel": 0,
+        "camera": "Closeup1",
+        "source_vid_key": "A"
+      },
+      "B": {
+        "role": "PM",
+        "global_name": "FEE005",
+        "channel": 1,
+        "camera": "Closeup4",
+        "source_vid_key": "D"
+      },
+      "C": {
+        "role": "UI",
+        "global_name": "MEE007",
+        "channel": 2,
+        "camera": "Closeup2",
+        "source_vid_key": "B"
+      },
+      "D": {
+        "role": "ME",
+        "global_name": "MEE008",
+        "channel": 3,
+        "camera": "Closeup3",
+        "source_vid_key": "C"
+      }
+    }
+  }
+}

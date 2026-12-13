@@ -1,0 +1,13 @@
+{
+  "train_success": 1740,
+  "train_failed": 0,
+  "val_success": 1429,
+  "val_failed": 0,
+  "test_success": 1784,
+  "test_failed": 0,
+  "failures": {
+    "Train": [],
+    "Validation": [],
+    "Test": []
+  }
+}

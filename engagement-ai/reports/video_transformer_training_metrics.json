@@ -1,0 +1,190 @@
+{
+  "command": "python training/train_video_transformer.py",
+  "seed": 42,
+  "n_train_clips": 3256,
+  "n_dev_clips": 362,
+  "n_train_sequences": 16280,
+  "n_dev_sequences": 1810,
+  "epochs_completed": 7,
+  "best_epoch": 2,
+  "train_loss_curve": [
+    1.3456134776225548,
+    1.2029459155748166,
+    1.1128484895832709,
+    1.0606093332281277,
+    1.0021245306481308,
+    0.9606780638858786,
+    0.9083515351175969
+  ],
+  "dev_loss_curve": [
+    1.1978613100657804,
+    1.053362901171268,
+    1.0867832591520488,
+    0.9964109664134557,
+    1.0390446590455198,
+    1.0260447973045854,
+    1.104875010433118
+  ],
+  "dev_macro_f1_curve": [
+    0.29668338907037334,
+    0.5051831183026647,
+    0.39805817282653155,
+    0.4608415922382917,
+    0.4542176243748982,
+    0.45681565666412954,
+    0.3439691510214148
+  ],
+  "train_metrics": {
+    "loss": 0.9818913627608109,
+    "accuracy": 0.5383906633906634,
+    "balanced_accuracy": 0.509846991814931,
+    "macro_precision": 0.41583013609562114,
+    "macro_recall": 0.509846991814931,
+    "macro_f1": 0.43021733593572836,
+    "weighted_f1": 0.5577530273450039,
+    "per_class_precision": {
+      "Very Low": 0.2983425414364641,
+      "Low": 0.13657770800627944,
+      "High": 0.5837555156071254,
+      "Very High": 0.6446447793326158
+    },
+    "per_class_recall": {
+      "Very Low": 0.45,
+      "Low": 0.5117647058823529,
+      "High": 0.47155115511551154,
+      "Very High": 0.6060721062618596
+    },
+    "per_class_f1": {
+      "Very Low": 0.3588039867109635,
+      "Low": 0.21561338289962825,
+      "High": 0.5216883306557617,
+      "Very High": 0.62476364347656
+    },
+    "confusion_matrix": [
+      [
+        54,
+        40,
+        23,
+        3
+      ],
+      [
+        23,
+        348,
+        164,
+        145
+      ],
+      [
+        55,
+        1455,
+        3572,
+        2493
+      ],
+      [
+        49,
+        705,
+        2360,
+        4791
+      ]
+    ],
+    "prediction_distribution": {
+      "Very Low": 181,
+      "Low": 2548,
+      "High": 6119,
+      "Very High": 7432
+    },
+    "true_distribution": {
+      "Very Low": 120,
+      "Low": 680,
+      "High": 7575,
+      "Very High": 7905
+    }
+  },
+  "dev_metrics": {
+    "loss": 1.053362901171268,
+    "accuracy": 0.53646408839779,
+    "balanced_accuracy": 0.5514880952380952,
+    "macro_precision": 0.5133547824724295,
+    "macro_recall": 0.5514880952380952,
+    "macro_f1": 0.5051831183026647,
+    "weighted_f1": 0.5555499094633319,
+    "per_class_precision": {
+      "Very Low": 0.7142857142857143,
+      "Low": 0.12237762237762238,
+      "High": 0.5696969696969697,
+      "Very High": 0.6470588235294118
+    },
+    "per_class_recall": {
+      "Very Low": 0.6666666666666666,
+      "Low": 0.4666666666666667,
+      "High": 0.44761904761904764,
+      "Very High": 0.625
+    },
+    "per_class_f1": {
+      "Very Low": 0.6896551724137931,
+      "Low": 0.19390581717451524,
+      "High": 0.5013333333333333,
+      "Very High": 0.6358381502890174
+    },
+    "confusion_matrix": [
+      [
+        10,
+        1,
+        0,
+        4
+      ],
+      [
+        1,
+        35,
+        20,
+        19
+      ],
+      [
+        3,
+        184,
+        376,
+        277
+      ],
+      [
+        0,
+        66,
+        264,
+        550
+      ]
+    ],
+    "prediction_distribution": {
+      "Very Low": 14,
+      "Low": 286,
+      "High": 660,
+      "Very High": 850
+    },
+    "true_distribution": {
+      "Very Low": 15,
+      "Low": 75,
+      "High": 840,
+      "Very High": 880
+    }
+  },
+  "class_weights": [
+    33.916666666666664,
+    5.985294117647059,
+    0.5372937293729373,
+    0.5148640101201771
+  ],
+  "checkpoint_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\checkpoints\\video_temporal_transformer_daisee_v1.pt",
+  "parameter_count": 400644,
+  "versions": {
+    "schema_version": "2.0",
+    "scaler_version": "1.0",
+    "model_version": "1.0"
+  },
+  "data_availability": {
+    "train_available": 3618,
+    "train_missing": 1740,
+    "validation_available": 0,
+    "validation_missing": 1429,
+    "test_available": 0,
+    "test_missing": 1784,
+    "official_validation_used": false,
+    "official_test_used": false
+  }
+}

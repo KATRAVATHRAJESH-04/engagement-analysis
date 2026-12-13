@@ -1,0 +1,388 @@
+{
+  "dataset": "AMI Meeting Corpus",
+  "target_session": "ES2002a",
+  "manual_package": "C:\\Users\\ASUS\\Downloads\\ami_public_manual_1.6.2.zip",
+  "auto_package": "C:\\Users\\ASUS\\Downloads\\ami_public_auto_1.5.1.zip",
+  "extracted_directory": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\data\\annotations\\ami",
+  "annotations": [
+    {
+      "annotation_type": "words",
+      "is_manual": true,
+      "source_package": "manual",
+      "files_analyzed": [
+        "data\\annotations\\ami\\manual\\words\\ES2002a.A.words.xml",
+        "data\\annotations\\ami\\manual\\words\\ES2002a.B.words.xml",
+        "data\\annotations\\ami\\manual\\words\\ES2002a.C.words.xml",
+        "data\\annotations\\ami\\manual\\words\\ES2002a.D.words.xml"
+      ],
+      "participants_covered": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "total_instances": 3218,
+      "unique_categories_sample": [
+        "cough",
+        "laugh",
+        "other",
+        "sound imitating devouring something",
+        "whistling"
+      ],
+      "timestamp_fields": [
+        "starttime",
+        "endtime"
+      ],
+      "label_category_fields": [
+        "punc",
+        "type"
+      ],
+      "utility": {
+        "useful_for_audio": true,
+        "audio_rationale": "Exact word timestamps provide precise ground-truth speech boundaries, VAD, and speaking duration.",
+        "useful_for_video": true,
+        "video_rationale": "Lip synchrony and mouth movement correspond to word-level timing.",
+        "useful_for_auxiliary_behavioral_learning": true,
+        "behavioral_rationale": "Word frequency, speaking duration, speaking turns directly correlate with active meeting participation."
+      },
+      "engagement_suitability": {
+        "can_legitimately_represent_engagement": false,
+        "rationale": "Speech presence indicates vocal participation, but silence can also occur during engaged listening. It is NOT ground-truth engagement."
+      }
+    },
+    {
+      "annotation_type": "segments",
+      "is_manual": true,
+      "source_package": "manual",
+      "files_analyzed": [
+        "data\\annotations\\ami\\manual\\segments\\ES2002a.A.segments.xml",
+        "data\\annotations\\ami\\manual\\segments\\ES2002a.B.segments.xml",
+        "data\\annotations\\ami\\manual\\segments\\ES2002a.C.segments.xml",
+        "data\\annotations\\ami\\manual\\segments\\ES2002a.D.segments.xml"
+      ],
+      "participants_covered": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "total_instances": 277,
+      "unique_categories_sample": [],
+      "timestamp_fields": [
+        "transcriber_start",
+        "transcriber_end"
+      ],
+      "label_category_fields": [
+        "channel"
+      ],
+      "utility": {
+        "useful_for_audio": true,
+        "audio_rationale": "Transcriber speech turns and floor duration.",
+        "useful_for_video": true,
+        "video_rationale": "Speaker active state corresponds to head orientation and active conversational stance.",
+        "useful_for_auxiliary_behavioral_learning": true,
+        "behavioral_rationale": "Turn-taking dynamics, speaking share, floor transitions."
+      },
+      "engagement_suitability": {
+        "can_legitimately_represent_engagement": false,
+        "rationale": "Speaking turns measure verbal participation, not psychological engagement."
+      }
+    },
+    {
+      "annotation_type": "dialogue_acts",
+      "is_manual": true,
+      "source_package": "manual",
+      "files_analyzed": [
+        "data\\annotations\\ami\\manual\\dialogueActs\\ES2002a.A.dialog-act.xml",
+        "data\\annotations\\ami\\manual\\dialogueActs\\ES2002a.B.dialog-act.xml",
+        "data\\annotations\\ami\\manual\\dialogueActs\\ES2002a.C.dialog-act.xml",
+        "data\\annotations\\ami\\manual\\dialogueActs\\ES2002a.D.dialog-act.xml"
+      ],
+      "participants_covered": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "total_instances": 475,
+      "unique_categories_sample": [
+        "ass (Assess)",
+        "bck (Backchannel)",
+        "be.pos (Be-Positive)",
+        "el.ass (Elicit-Assessment)",
+        "el.inf (Elicit-Inform)",
+        "el.sug (Elicit-Offer-Or-Suggestion)",
+        "el.und (Elicit-Comment-Understanding)",
+        "fra (Fragment)",
+        "inf (Inform)",
+        "off (Offer)",
+        "oth (Other)",
+        "stl (Stall)",
+        "sug (Suggest)",
+        "und (Comment-About-Understanding)"
+      ],
+      "timestamp_fields": [
+        "derived_via_words_span"
+      ],
+      "label_category_fields": [
+        "da-aspect",
+        "href",
+        "role"
+      ],
+      "utility": {
+        "useful_for_audio": true,
+        "audio_rationale": "Acoustic prosody and intonation differ across dialogue acts (questions, backchannels, statements).",
+        "useful_for_video": true,
+        "video_rationale": "Head nods accompany backchannels; eye gaze shifts accompany questions and assessments.",
+        "useful_for_auxiliary_behavioral_learning": true,
+        "behavioral_rationale": "Classifies communicative function: Inform, Suggest, Assess, Backchannel, Elicit-Inform."
+      },
+      "engagement_suitability": {
+        "can_legitimately_represent_engagement": false,
+        "rationale": "Dialogue acts describe conversational pragmatics, not engagement levels. Backchannels may suggest listening, but lack of DA does not mean disengagement."
+      }
+    },
+    {
+      "annotation_type": "movement",
+      "is_manual": true,
+      "source_package": "manual",
+      "files_analyzed": [
+        "data\\annotations\\ami\\manual\\movement\\ES2002a.A.movement.xml",
+        "data\\annotations\\ami\\manual\\movement\\ES2002a.B.movement.xml",
+        "data\\annotations\\ami\\manual\\movement\\ES2002a.C.movement.xml",
+        "data\\annotations\\ami\\manual\\movement\\ES2002a.D.movement.xml"
+      ],
+      "participants_covered": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "total_instances": 176,
+      "unique_categories_sample": [
+        "move",
+        "off_camera",
+        "other",
+        "sit",
+        "stand_whiteboard",
+        "take_notes"
+      ],
+      "timestamp_fields": [
+        "starttime",
+        "endtime"
+      ],
+      "label_category_fields": [
+        "type"
+      ],
+      "utility": {
+        "useful_for_audio": false,
+        "audio_rationale": "Gross body posture has minimal direct acoustic representation.",
+        "useful_for_video": true,
+        "video_rationale": "Directly correlates with visual posture, MediaPipe pose, and head coordinates.",
+        "useful_for_auxiliary_behavioral_learning": true,
+        "behavioral_rationale": "Tracks participant physical activity: sit, take_notes, move, stand_whiteboard, off_camera."
+      },
+      "engagement_suitability": {
+        "can_legitimately_represent_engagement": false,
+        "rationale": "Taking notes or sitting still are posture states; note-taking can occur during high engagement, but sitting quietly is ambiguous."
+      }
+    },
+    {
+      "annotation_type": "hand_gestures",
+      "is_manual": true,
+      "source_package": "manual",
+      "files_analyzed": [
+        "data\\annotations\\ami\\manual\\handGesture\\ES2002a.A.hand.xml",
+        "data\\annotations\\ami\\manual\\handGesture\\ES2002a.B.hand.xml",
+        "data\\annotations\\ami\\manual\\handGesture\\ES2002a.C.hand.xml",
+        "data\\annotations\\ami\\manual\\handGesture\\ES2002a.D.hand.xml"
+      ],
+      "participants_covered": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "total_instances": 66,
+      "unique_categories_sample": [
+        "no_comm_hand",
+        "off_camera",
+        "other_comm_hand_BH",
+        "other_comm_hand_LH",
+        "other_comm_hand_RH",
+        "point_a_laptop_LH",
+        "point_a_laptop_RH",
+        "point_a_slide_LH",
+        "point_a_slide_RH",
+        "point_a_whiteboard_RH",
+        "point_p_id_LH",
+        "point_p_pm_RH"
+      ],
+      "timestamp_fields": [
+        "starttime",
+        "endtime"
+      ],
+      "label_category_fields": [
+        "type"
+      ],
+      "utility": {
+        "useful_for_audio": false,
+        "audio_rationale": "Hand gestures produce negligible audio signals.",
+        "useful_for_video": true,
+        "video_rationale": "Visible communicative gestures, pointing to slides/laptop/whiteboard, hand movement.",
+        "useful_for_auxiliary_behavioral_learning": true,
+        "behavioral_rationale": "Expressive multimodal communication and deixis."
+      },
+      "engagement_suitability": {
+        "can_legitimately_represent_engagement": false,
+        "rationale": "Communicative hand gestures signal active presentation, but listeners typically keep hands idle while remaining fully engaged."
+      }
+    },
+    {
+      "annotation_type": "topics",
+      "is_manual": true,
+      "source_package": "manual",
+      "files_analyzed": [
+        "data\\annotations\\ami\\manual\\topics\\ES2002a.topic.xml"
+      ],
+      "participants_covered": [
+        "All"
+      ],
+      "total_instances": 7,
+      "unique_categories_sample": [
+        "drawing animals on the whiteboard",
+        "initial ideas about RC design",
+        "introduction of participants and their roles",
+        "possible issues with project goals",
+        "project goals and design process"
+      ],
+      "timestamp_fields": [
+        "derived_via_words_span"
+      ],
+      "label_category_fields": [
+        "other_description",
+        "scenario_topic_type"
+      ],
+      "utility": {
+        "useful_for_audio": true,
+        "audio_rationale": "Meeting phase context (opening, discussion, decision, closing) reflects conversational tempo.",
+        "useful_for_video": false,
+        "video_rationale": "Topic boundaries do not directly specify visual features.",
+        "useful_for_auxiliary_behavioral_learning": true,
+        "behavioral_rationale": "High-level meeting agenda structure."
+      },
+      "engagement_suitability": {
+        "can_legitimately_represent_engagement": false,
+        "rationale": "Meeting agenda topics have no correlation with an individual's personal engagement level."
+      }
+    },
+    {
+      "annotation_type": "decisions",
+      "is_manual": true,
+      "source_package": "manual",
+      "files_analyzed": [
+        "data\\annotations\\ami\\manual\\decision\\manual\\ES2002a.decision.xml"
+      ],
+      "participants_covered": [
+        "All"
+      ],
+      "total_instances": 3,
+      "unique_categories_sample": [],
+      "timestamp_fields": [
+        "derived_via_words_span"
+      ],
+      "label_category_fields": [
+        "external"
+      ],
+      "utility": {
+        "useful_for_audio": true,
+        "audio_rationale": "Verbal consensus and agreement points.",
+        "useful_for_video": false,
+        "video_rationale": "Indirect visual cues during decision moments.",
+        "useful_for_auxiliary_behavioral_learning": true,
+        "behavioral_rationale": "Group collaborative consensus events."
+      },
+      "engagement_suitability": {
+        "can_legitimately_represent_engagement": false,
+        "rationale": "Consensus moments reflect group task output, not individual engagement labels."
+      }
+    },
+    {
+      "annotation_type": "asr_words_and_segments",
+      "is_manual": false,
+      "source_package": "automatic",
+      "files_analyzed": [
+        "data\\annotations\\ami\\auto\\ASR\\ASR_AS_CTM_v1.0_feb07\\ES2002a.A.words.xml",
+        "data\\annotations\\ami\\auto\\ASR\\ASR_AS_CTM_v1.0_feb07\\ES2002a.B.words.xml",
+        "data\\annotations\\ami\\auto\\ASR\\ASR_AS_CTM_v1.0_feb07\\ES2002a.C.words.xml",
+        "data\\annotations\\ami\\auto\\ASR\\ASR_AS_CTM_v1.0_feb07\\ES2002a.D.words.xml"
+      ],
+      "participants_covered": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "total_instances": 3588,
+      "unique_categories_sample": [],
+      "timestamp_fields": [
+        "starttime",
+        "endtime"
+      ],
+      "label_category_fields": [
+        "sil",
+        "w"
+      ],
+      "utility": {
+        "useful_for_audio": true,
+        "audio_rationale": "Automated ASR baseline alignment and silence tracking.",
+        "useful_for_video": false,
+        "video_rationale": "No direct visual tracking.",
+        "useful_for_auxiliary_behavioral_learning": true,
+        "behavioral_rationale": "Automated speech activity detection benchmark."
+      },
+      "engagement_suitability": {
+        "can_legitimately_represent_engagement": false,
+        "rationale": "Automatic speech recognition output; contains ASR errors and does not measure engagement."
+      }
+    },
+    {
+      "annotation_type": "phonemes",
+      "is_manual": false,
+      "source_package": "automatic",
+      "files_analyzed": [
+        "data\\annotations\\ami\\auto\\phonemes\\ES2002a.A.asrphon.xml",
+        "data\\annotations\\ami\\auto\\phonemes\\ES2002a.B.asrphon.xml",
+        "data\\annotations\\ami\\auto\\phonemes\\ES2002a.C.asrphon.xml",
+        "data\\annotations\\ami\\auto\\phonemes\\ES2002a.D.asrphon.xml"
+      ],
+      "participants_covered": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "total_instances": 11745,
+      "unique_categories_sample": [],
+      "timestamp_fields": [
+        "starttime",
+        "endtime"
+      ],
+      "label_category_fields": [
+        "phoneme"
+      ],
+      "utility": {
+        "useful_for_audio": true,
+        "audio_rationale": "Acoustic-phonetic alignment from forced aligner.",
+        "useful_for_video": false,
+        "video_rationale": "Viseme mapping if needed in future speech-animation.",
+        "useful_for_auxiliary_behavioral_learning": true,
+        "behavioral_rationale": "Fine-grained acoustic modeling."
+      },
+      "engagement_suitability": {
+        "can_legitimately_represent_engagement": false,
+        "rationale": "Low-level phonetic units; zero engagement meaning."
+      }
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "model": {
+    "checkpoint_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\checkpoints\\video_temporal_transformer_daisee_v1.pt",
+    "architecture": "VideoTemporalTransformer",
+    "total_parameters": 400644,
+    "hyperparameters": {
+      "feature_dim": 16,
+      "d_model": 128,
+      "num_heads": 4,
+      "num_layers": 3,
+      "dim_feedforward": 256,
+      "dropout": 0.1,
+      "num_classes": 4,
+      "max_seq_len": 32,
+      "class_weights": [
+        33.916666666666664,
+        5.985294117647059,
+        0.5372937293729373,
+        0.5148640101201771
+      ],
+      "seed": 42
+    },
+    "schema_version": "2.0",
+    "scaler_version": "1.0",
+    "scaler_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\configs\\video_train_scaler.json"
+  },
+  "validation": {
+    "split": "validation",
+    "total_sequences": 7145,
+    "total_clips": 1429,
+    "windows_per_clip_distribution": {
+      "5": 1429
+    },
+    "sequence_metrics": {
+      "accuracy": 0.41021693491952416,
+      "balanced_accuracy": 0.2918599846594392,
+      "macro_precision": 0.28017500498959413,
+      "macro_recall": 0.2918599846594392,
+      "macro_f1": 0.27313243722856134,
+      "weighted_precision": 0.47296774131331515,
+      "weighted_recall": 0.41021693491952416,
+      "weighted_f1": 0.43170011296684413,
+      "per_class": {
+        "Very Low": {
+          "class_id": 0,
+          "precision": 0.016129032258064516,
+          "recall": 0.008695652173913044,
+          "f1": 0.011299435028248588,
+          "support": 115
+        },
+        "Low": {
+          "class_id": 1,
+          "precision": 0.1402688486265342,
+          "recall": 0.3356643356643357,
+          "f1": 0.1978565539983512,
+          "support": 715
+        },
+        "High": {
+          "class_id": 2,
+          "precision": 0.6102080624187256,
+          "recall": 0.4617466174661747,
+          "f1": 0.5256966811370957,
+          "support": 4065
+        },
+        "Very High": {
+          "class_id": 3,
+          "precision": 0.35409407665505227,
+          "recall": 0.36133333333333334,
+          "f1": 0.35767707875054994,
+          "support": 2250
+        }
+      },
+      "confusion_matrix_raw": [
+        [
+          1,
+          62,
+          26,
+          26
+        ],
+        [
+          14,
+          240,
+          270,
+          191
+        ],
+        [
+          31,
+          891,
+          1877,
+          1266
+        ],
+        [
+          16,
+          518,
+          903,
+          813
+        ]
+      ],
+      "confusion_matrix_normalized": [
+        [
+          0.0087,
+          0.5391,
+          0.2261,
+          0.2261
+        ],
+        [
+          0.0196,
+          0.3357,
+          0.3776,
+          0.2671
+        ],
+        [
+          0.0076,
+          0.2192,
+          0.4617,
+          0.3114
+        ],
+        [
+          0.0071,
+          0.2302,
+          0.4013,
+          0.3613
+        ]
+      ],
+      "actual_distribution": {
+        "Very Low": 115,
+        "Low": 715,
+        "High": 4065,
+        "Very High": 2250
+      },
+      "predicted_distribution": {
+        "Very Low": 62,
+        "Low": 1711,
+        "High": 3076,
+        "Very High": 2296
+      },
+      "total_samples": 7145
+    },
+    "clip_metrics": {
+      "accuracy": 0.4177746675997201,
+      "balanced_accuracy": 0.29480906137732704,
+      "macro_precision": 0.2787049197385884,
+      "macro_recall": 0.29480906137732704,
+      "macro_f1": 0.2742305813492385,
+      "weighted_precision": 0.4755141982905483,
+      "weighted_recall": 0.4177746675997201,
+      "weighted_f1": 0.43771039714648335,
+      "per_class": {
+        "Very Low": {
+          "class_id": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 23
+        },
+        "Low": {
+          "class_id": 1,
+          "precision": 0.14619883040935672,
+          "recall": 0.34965034965034963,
+          "f1": 0.20618556701030927,
+          "support": 143
+        },
+        "High": {
+          "class_id": 2,
+          "precision": 0.613564668769716,
+          "recall": 0.4784747847478475,
+          "f1": 0.5376641326883207,
+          "support": 813
+        },
+        "Very High": {
+          "class_id": 3,
+          "precision": 0.3550561797752809,
+          "recall": 0.3511111111111111,
+          "f1": 0.35307262569832404,
+          "support": 450
+        }
+      },
+      "confusion_matrix_raw": [
+        [
+          0,
+          14,
+          5,
+          4
+        ],
+        [
+          3,
+          50,
+          55,
+          35
+        ],
+        [
+          3,
+          173,
+          389,
+          248
+        ],
+        [
+          2,
+          105,
+          185,
+          158
+        ]
+      ],
+      "confusion_matrix_normalized": [
+        [
+          0.0,
+          0.6087,
+          0.2174,
+          0.1739
+        ],
+        [
+          0.021,
+          0.3497,
+          0.3846,
+          0.2448
+        ],
+        [
+          0.0037,
+          0.2128,
+          0.4785,
+          0.305
+        ],
+        [
+          0.0044,
+          0.2333,
+          0.4111,
+          0.3511
+        ]
+      ],
+      "actual_distribution": {
+        "Very Low": 23,
+        "Low": 143,
+        "High": 813,
+        "Very High": 450
+      },
+      "predicted_distribution": {
+        "Very Low": 8,
+        "Low": 342,
+        "High": 634,
+        "Very High": 445
+      },
+      "total_samples": 1429
+    },
+    "numerical_integrity": {
+      "nan_logits": 0,
+      "inf_logits": 0,
+      "nan_probs": 0,
+      "inf_probs": 0,
+      "prob_range_violations": 0,
+      "prob_sum_violations": 0,
+      "argmax_mismatches": 0,
+      "PASS": true
+    },
+    "performance": {
+      "total_evaluation_time_sec": 7.479,
+      "samples_per_sec": 955.3,
+      "avg_batch_inference_latency_ms": 45.175,
+      "p95_batch_inference_latency_ms": 86.312,
+      "batch_size": 128,
+      "memory_rss_before_mb": 316.71,
+      "memory_rss_after_mb": 360.78
+    }
+  },
+  "test": {
+    "split": "test",
+    "total_sequences": 8920,
+    "total_clips": 1784,
+    "windows_per_clip_distribution": {
+      "5": 1784
+    },
+    "sequence_metrics": {
+      "accuracy": 0.45908071748878926,
+      "balanced_accuracy": 0.3561003025288739,
+      "macro_precision": 0.32422428851460927,
+      "macro_recall": 0.3561003025288739,
+      "macro_f1": 0.31640758272428027,
+      "weighted_precision": 0.5101764358262293,
+      "weighted_recall": 0.45908071748878926,
+      "weighted_f1": 0.4710506962512849,
+      "per_class": {
+        "Very Low": {
+          "class_id": 0,
+          "precision": 0.13636363636363635,
+          "recall": 0.15,
+          "f1": 0.14285714285714285,
+          "support": 20
+        },
+        "Low": {
+          "class_id": 1,
+          "precision": 0.09841479524438573,
+          "recall": 0.3547619047619048,
+          "f1": 0.15408479834539815,
+          "support": 420
+        },
+        "High": {
+          "class_id": 2,
+          "precision": 0.5408503543142976,
+          "recall": 0.5884353741496599,
+          "f1": 0.5636403127715031,
+          "support": 4410
+        },
+        "Very High": {
+          "class_id": 3,
+          "precision": 0.5212683681361175,
+          "recall": 0.3312039312039312,
+          "f1": 0.4050480769230769,
+          "support": 4070
+        }
+      },
+      "confusion_matrix_raw": [
+        [
+          3,
+          11,
+          4,
+          2
+        ],
+        [
+          8,
+          149,
+          162,
+          101
+        ],
+        [
+          8,
+          672,
+          2595,
+          1135
+        ],
+        [
+          3,
+          682,
+          2037,
+          1348
+        ]
+      ],
+      "confusion_matrix_normalized": [
+        [
+          0.15,
+          0.55,
+          0.2,
+          0.1
+        ],
+        [
+          0.019,
+          0.3548,
+          0.3857,
+          0.2405
+        ],
+        [
+          0.0018,
+          0.1524,
+          0.5884,
+          0.2574
+        ],
+        [
+          0.0007,
+          0.1676,
+          0.5005,
+          0.3312
+        ]
+      ],
+      "actual_distribution": {
+        "Very Low": 20,
+        "Low": 420,
+        "High": 4410,
+        "Very High": 4070
+      },
+      "predicted_distribution": {
+        "Very Low": 22,
+        "Low": 1514,
+        "High": 4798,
+        "Very High": 2586
+      },
+      "total_samples": 8920
+    },
+    "clip_metrics": {
+      "accuracy": 0.46356502242152464,
+      "balanced_accuracy": 0.3836841247555533,
+      "macro_precision": 0.3762542591693231,
+      "macro_recall": 0.3836841247555533,
+      "macro_f1": 0.35374440816908304,
+      "weighted_precision": 0.51571765460227,
+      "weighted_recall": 0.46356502242152464,
+      "weighted_f1": 0.47440819686168606,
+      "per_class": {
+        "Very Low": {
+          "class_id": 0,
+          "precision": 0.3333333333333333,
+          "recall": 0.25,
+          "f1": 0.2857142857142857,
+          "support": 4
+        },
+        "Low": {
+          "class_id": 1,
+          "precision": 0.09868421052631579,
+          "recall": 0.35714285714285715,
+          "f1": 0.15463917525773196,
+          "support": 84
+        },
+        "High": {
+          "class_id": 2,
+          "precision": 0.5440573770491803,
+          "recall": 0.6020408163265306,
+          "f1": 0.5715823466092572,
+          "support": 882
+        },
+        "Very High": {
+          "class_id": 3,
+          "precision": 0.5289421157684631,
+          "recall": 0.32555282555282555,
+          "f1": 0.40304182509505704,
+          "support": 814
+        }
+      },
+      "confusion_matrix_raw": [
+        [
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          30,
+          32,
+          21
+        ],
+        [
+          1,
+          135,
+          531,
+          215
+        ],
+        [
+          0,
+          137,
+          412,
+          265
+        ]
+      ],
+      "confusion_matrix_normalized": [
+        [
+          0.25,
+          0.5,
+          0.25,
+          0.0
+        ],
+        [
+          0.0119,
+          0.3571,
+          0.381,
+          0.25
+        ],
+        [
+          0.0011,
+          0.1531,
+          0.602,
+          0.2438
+        ],
+        [
+          0.0,
+          0.1683,
+          0.5061,
+          0.3256
+        ]
+      ],
+      "actual_distribution": {
+        "Very Low": 4,
+        "Low": 84,
+        "High": 882,
+        "Very High": 814
+      },
+      "predicted_distribution": {
+        "Very Low": 3,
+        "Low": 304,
+        "High": 976,
+        "Very High": 501
+      },
+      "total_samples": 1784
+    },
+    "numerical_integrity": {
+      "nan_logits": 0,
+      "inf_logits": 0,
+      "nan_probs": 0,
+      "inf_probs": 0,
+      "prob_range_violations": 0,
+      "prob_sum_violations": 0,
+      "argmax_mismatches": 0,
+      "PASS": true
+    },
+    "performance": {
+      "total_evaluation_time_sec": 8.741,
+      "samples_per_sec": 1020.4,
+      "avg_batch_inference_latency_ms": 38.278,
+      "p95_batch_inference_latency_ms": 63.136,
+      "batch_size": 128,
+      "memory_rss_before_mb": 364.45,
+      "memory_rss_after_mb": 369.0
+    }
+  },
+  "reproducibility": {
+    "samples_tested": 500,
+    "prediction_mismatches": 0,
+    "max_abs_prob_difference": 0.0,
+    "PASS": true
+  },
+  "protection": {
+    "all_pass": true,
+    "details": {
+      "TrainLabels.csv": {
+        "expected": "e7f83a3f8f2ebb8f362cfd580238a17b830391bb16ca4bc188e1d9c796bef9ad",
+        "actual": "e7f83a3f8f2ebb8f362cfd580238a17b830391bb16ca4bc188e1d9c796bef9ad",
+        "match": true
+      },
+      "ValidationLabels.csv": {
+        "expected": "fa229b1459ac7351e69d811abf9bb1a51d38ff7392bee190f8ebef44e88ca36c",
+        "actual": "fa229b1459ac7351e69d811abf9bb1a51d38ff7392bee190f8ebef44e88ca36c",
+        "match": true
+      },
+      "TestLabels.csv": {
+        "expected": "300789feb364ad0fe78d34736c903302166e64e4af3e4f9127de2479a7b2d7ce",
+        "actual": "300789feb364ad0fe78d34736c903302166e64e4af3e4f9127de2479a7b2d7ce",
+        "match": true
+      },
+      "checkpoint": {
+        "expected": "2b32b6f085328872c8d4009afe7057bb21bc77797b69c6c880b980cd8e672af9",
+        "actual": "2b32b6f085328872c8d4009afe7057bb21bc77797b69c6c880b980cd8e672af9",
+        "match": true
+      },
+      "scaler": {
+        "expected": "66e282b8708444130f9f9eafc37df7b3e9267fecd7cc08d4103741edc3ad9f1f",
+        "actual": "66e282b8708444130f9f9eafc37df7b3e9267fecd7cc08d4103741edc3ad9f1f",
+        "match": true
+      }
+    },
+    "train_npzs": 18090
+  },
+  "contamination": {
+    "val_in_train": 0,
+    "test_in_train": 0,
+    "val_in_test": 0,
+    "val_sub_in_train": 0,
+    "test_sub_in_train": 0,
+    "val_sub_in_test": 0,
+    "pass": true
+  }
+}

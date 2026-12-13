@@ -1,0 +1,64 @@
+{
+  "modelVersion": "multimodal-transformer-v1",
+  "featureSchemaVersion": "1.0",
+  "architecture": {
+    "name": "MultimodalTemporalTransformer",
+    "embeddingDim": 128,
+    "numHeads": 4,
+    "numLayers": 4,
+    "dropout": 0.1,
+    "modalityDims": {
+      "video": 10,
+      "audio": 5,
+      "text": 4,
+      "interaction": 4
+    },
+    "numClasses": 3,
+    "outputHeads": ["engagement", "focus", "participation", "confidence"]
+  },
+  "training": {
+    "batchSize": 32,
+    "learningRate": 0.0001,
+    "epochs": 50,
+    "patience": 7,
+    "weightDecay": 0.0001,
+    "gradientClip": 1.0,
+    "mixedPrecision": true
+  },
+  "temporal": {
+    "windowSeconds": 10,
+    "strideSeconds": 5,
+    "maxSequenceLength": 20
+  },
+  "inference": {
+    "confidenceThreshold": 0.60,
+    "scoreLevelThresholds": {
+      "LOW": [0, 39],
+      "MEDIUM": [40, 69],
+      "HIGH": [70, 100]
+    },
+    "batchSize": 32,
+    "timeoutSeconds": 3
+  },
+  "datasets": [
+    {
+      "name": "DAiSEE",
+      "role": "fine-tuning",
+      "labelMapping": {
+        "original": { "0": "Not Engaged", "1": "Barely Engaged", "2": "Engaged", "3": "Highly Engaged" },
+        "normalized": { "0": "LOW", "1": "LOW", "2": "MEDIUM", "3": "HIGH" },
+        "numeric": { "LOW": 0, "MEDIUM": 1, "HIGH": 2 }
+      }
+    },
+    {
+      "name": "AMI_Corpus",
+      "role": "pre-training",
+      "modalities": ["audio", "text", "interaction"]
+    },
+    {
+      "name": "MELD",
+      "role": "pre-training",
+      "modalities": ["video", "audio", "text"]
+    }
+  ]
+}

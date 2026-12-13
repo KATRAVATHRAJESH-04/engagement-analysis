@@ -1,0 +1,465 @@
+{
+  "schema_version": "2.0",
+  "description": "YoomX Video-Only Engagement Analysis \u2014 Canonical Per-Frame Feature Schema v2.0",
+  "created": "2026-09-07",
+  "pipeline": "DAiSEE real video -> OpenCV -> MediaPipe FaceMesh -> per-frame features -> [32,F] sequence",
+  "feature_dim": 16,
+  "canonical_type": "CanonicalFrameFeature = float32[16]",
+  "sequence_contract": {
+    "features_shape": "[32, 16]",
+    "features_dtype": "float32",
+    "mask_shape": "[32]",
+    "mask_dtype": "uint8",
+    "mask_meaning": "1 = valid face detected, 0 = face unavailable",
+    "missing_face_policy": "features = deterministic zero vector (all 0.0), mask = 0",
+    "forbidden_missing_face_policies": [
+      "random fill",
+      "brightness-based fallback",
+      "copy previous frame",
+      "interpolation"
+    ]
+  },
+  "mediapipe_config": {
+    "model": "FaceMesh",
+    "max_num_faces": 1,
+    "refine_landmarks": true,
+    "total_landmarks_with_iris": 478,
+    "note": "iris landmarks 468-477 require refine_landmarks=True"
+  },
+  "features": [
+    {
+      "index": 0,
+      "name": "head_yaw",
+      "description": "Head yaw angle from solvePnP (degrees). Positive = face turned right.",
+      "formula": "arctan2(R[1,0], R[0,0]) from Rodrigues of solvePnP rotation vector",
+      "source_landmarks": [
+        1,
+        152,
+        33,
+        263,
+        61,
+        291
+      ],
+      "units": "degrees",
+      "valid_range": [
+        -90.0,
+        90.0
+      ],
+      "typical_range": [
+        -45.0,
+        45.0
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "solvePnP via OpenCV.js or trigonometric approximation from 6 landmarks",
+      "deterministic": true,
+      "normalization": "none (raw degrees)"
+    },
+    {
+      "index": 1,
+      "name": "head_pitch",
+      "description": "Head pitch angle from solvePnP (degrees). Positive = looking up.",
+      "formula": "arctan2(-R[2,0], sqrt(R[0,0]^2 + R[1,0]^2))",
+      "source_landmarks": [
+        1,
+        152,
+        33,
+        263,
+        61,
+        291
+      ],
+      "units": "degrees",
+      "valid_range": [
+        -90.0,
+        90.0
+      ],
+      "typical_range": [
+        -30.0,
+        30.0
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "solvePnP via OpenCV.js",
+      "deterministic": true,
+      "normalization": "none (raw degrees)"
+    },
+    {
+      "index": 2,
+      "name": "head_roll",
+      "description": "Head roll angle from solvePnP (degrees). Positive = tilted right.",
+      "formula": "arctan2(R[2,1], R[2,2])",
+      "source_landmarks": [
+        1,
+        152,
+        33,
+        263,
+        61,
+        291
+      ],
+      "units": "degrees",
+      "valid_range": [
+        -90.0,
+        90.0
+      ],
+      "typical_range": [
+        -20.0,
+        20.0
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "solvePnP via OpenCV.js",
+      "deterministic": true,
+      "normalization": "none (raw degrees)"
+    },
+    {
+      "index": 3,
+      "name": "eye_aspect_ratio_left",
+      "description": "Eye Aspect Ratio left eye. Low = blink/squint.",
+      "formula": "|upper.y - lower.y| / (|outer.x - inner.x| + 1e-6)",
+      "source_landmarks": [
+        33,
+        133,
+        159,
+        145
+      ],
+      "units": "dimensionless ratio",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "typical_range": [
+        0.15,
+        0.45
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js identical landmarks",
+      "deterministic": true,
+      "normalization": "clipped to [0, 1]"
+    },
+    {
+      "index": 4,
+      "name": "eye_aspect_ratio_right",
+      "description": "Eye Aspect Ratio right eye.",
+      "formula": "|upper.y - lower.y| / (|outer.x - inner.x| + 1e-6)",
+      "source_landmarks": [
+        263,
+        362,
+        386,
+        374
+      ],
+      "units": "dimensionless ratio",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "typical_range": [
+        0.15,
+        0.45
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js identical landmarks",
+      "deterministic": true,
+      "normalization": "clipped to [0, 1]"
+    },
+    {
+      "index": 5,
+      "name": "mouth_aspect_ratio",
+      "description": "Mouth opening normalized by face bbox width.",
+      "formula": "|upper_lip.y - lower_lip.y| / (face_bbox_width + 1e-6)",
+      "source_landmarks": [
+        13,
+        14
+      ],
+      "units": "dimensionless ratio",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "typical_range": [
+        0.0,
+        0.3
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js",
+      "deterministic": true,
+      "normalization": "clipped to [0, 1] after scaling by 8.0"
+    },
+    {
+      "index": 6,
+      "name": "approx_gaze_x",
+      "description": "Approximate horizontal gaze from iris center relative to eye corners. Uncalibrated, camera-relative. Positive=right.",
+      "formula": "(iris_center.x - eye_midpoint.x) / eye_width; averaged L+R",
+      "source_landmarks": [
+        33,
+        133,
+        263,
+        362,
+        "468-472 left iris",
+        "473-477 right iris"
+      ],
+      "units": "normalized [-1, 1] uncalibrated",
+      "valid_range": [
+        -1.0,
+        1.0
+      ],
+      "typical_range": [
+        -0.3,
+        0.3
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js refine_landmarks=True for iris 468-477",
+      "deterministic": true,
+      "normalization": "clipped to [-1, 1]",
+      "scientific_note": "APPROXIMATION not a calibrated gaze tracker"
+    },
+    {
+      "index": 7,
+      "name": "approx_gaze_y",
+      "description": "Approximate vertical gaze from iris center. Uncalibrated. Positive=down.",
+      "formula": "(iris_center.y - eye_midpoint.y) / eye_height; averaged L+R",
+      "source_landmarks": [
+        33,
+        133,
+        263,
+        362,
+        "468-472",
+        "473-477"
+      ],
+      "units": "normalized [-1, 1] uncalibrated",
+      "valid_range": [
+        -1.0,
+        1.0
+      ],
+      "typical_range": [
+        -0.3,
+        0.3
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js refine_landmarks=True",
+      "deterministic": true,
+      "normalization": "clipped to [-1, 1]"
+    },
+    {
+      "index": 8,
+      "name": "eyebrow_raise_left",
+      "description": "Left eyebrow-to-eye vertical gap normalized by inter-eye distance. Proxy for alertness/surprise.",
+      "formula": "abs(lm[70].y - lm[159].y) / (norm(lm[33]-lm[263]) + 1e-6)",
+      "source_landmarks": [
+        70,
+        159,
+        33,
+        263
+      ],
+      "units": "dimensionless ratio",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "typical_range": [
+        0.05,
+        0.25
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js same landmarks",
+      "deterministic": true,
+      "normalization": "none"
+    },
+    {
+      "index": 9,
+      "name": "eyebrow_raise_right",
+      "description": "Right eyebrow-to-eye vertical gap normalized by inter-eye distance.",
+      "formula": "abs(lm[300].y - lm[386].y) / (norm(lm[33]-lm[263]) + 1e-6)",
+      "source_landmarks": [
+        300,
+        386,
+        33,
+        263
+      ],
+      "units": "dimensionless ratio",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "typical_range": [
+        0.05,
+        0.25
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js same landmarks",
+      "deterministic": true,
+      "normalization": "none"
+    },
+    {
+      "index": 10,
+      "name": "face_centroid_x",
+      "description": "Normalized X of face bbox center (0=left, 1=right).",
+      "formula": "0.5*(min_x + max_x) over all landmarks",
+      "source_landmarks": "all 478",
+      "units": "[0, 1] frame-relative",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "typical_range": [
+        0.2,
+        0.8
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js",
+      "deterministic": true,
+      "normalization": "none"
+    },
+    {
+      "index": 11,
+      "name": "face_centroid_y",
+      "description": "Normalized Y of face bbox center (0=top, 1=bottom).",
+      "formula": "0.5*(min_y + max_y) over all landmarks",
+      "source_landmarks": "all 478",
+      "units": "[0, 1] frame-relative",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "typical_range": [
+        0.1,
+        0.9
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js",
+      "deterministic": true,
+      "normalization": "none"
+    },
+    {
+      "index": 12,
+      "name": "face_bbox_area",
+      "description": "Normalized face bbox area (width*height). Proxy for distance from camera.",
+      "formula": "(x_max - x_min) * (y_max - y_min)",
+      "source_landmarks": "all 478",
+      "units": "[0, 1] fraction of frame",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "typical_range": [
+        0.01,
+        0.5
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js",
+      "deterministic": true,
+      "normalization": "none"
+    },
+    {
+      "index": 13,
+      "name": "landmark_motion",
+      "description": "L2 displacement of motion-tracking landmarks from previous valid frame. First valid frame=0.0.",
+      "formula": "L2_norm(lm_vec[t] - lm_vec[t-1]); lm_vec=[lm[i].xyz for i in MOTION_LANDMARKS]",
+      "source_landmarks": [
+        1,
+        33,
+        61,
+        133,
+        152,
+        263,
+        291,
+        362,
+        13,
+        14,
+        159,
+        145,
+        386,
+        374
+      ],
+      "units": "L2 in normalized coords",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "typical_range": [
+        0.0,
+        0.1
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js, same landmarks, L2 between frames",
+      "deterministic": true,
+      "normalization": "none"
+    },
+    {
+      "index": 14,
+      "name": "face_quality",
+      "description": "Fraction of 478 landmarks with normalized coords in [0,1]x[0,1]. GEOMETRIC QUALITY HEURISTIC, NOT detector confidence. MediaPipe FaceMesh does not expose calibrated detection confidence.",
+      "formula": "mean((x>=0)&(x<=1)&(y>=0)&(y<=1)) over 478 landmarks",
+      "source_landmarks": "all 478",
+      "units": "[0, 1]",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "typical_range": [
+        0.85,
+        1.0
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js count in-frame / 478",
+      "deterministic": true,
+      "normalization": "none",
+      "IMPORTANT": "Named face_quality not face_confidence to avoid misrepresenting a heuristic as detector confidence"
+    },
+    {
+      "index": 15,
+      "name": "face_present",
+      "description": "Binary: 1.0=face detected, 0.0=no face. Primary gate for attention mask.",
+      "formula": "1.0 if result.multi_face_landmarks else 0.0",
+      "source_landmarks": "MediaPipe detection",
+      "units": "{0.0, 1.0}",
+      "valid_range": [
+        0.0,
+        1.0
+      ],
+      "missing_face_value": 0.0,
+      "offline_computable": true,
+      "browser_computable": true,
+      "browser_method": "FaceMesh.js detections array",
+      "deterministic": true,
+      "normalization": "none"
+    }
+  ],
+  "feature_ordering_note": "Features MUST be in index order 0-15. Any ordering change requires schema_version bump.",
+  "normalization_policy": {
+    "at_extraction": "none \u2014 raw values stored in NPZ",
+    "before_training": "per-feature z-score on training split only; scalers saved separately",
+    "missing_face_normalization": "mask=0 frames excluded from scaler fitting"
+  },
+  "attention_mask_contract": {
+    "mask_value_1": "valid face detected; features are real",
+    "mask_value_0": "face unavailable; features are deterministic zero vector"
+  },
+  "legacy_notice": "Replaces configs/feature_schema_v1.json (23-dim multimodal) and 136-dim clip-level preprocess_daisee.py schema."
+}

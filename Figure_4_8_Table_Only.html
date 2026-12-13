@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figure 4.8: Comparison of the Proposed Framework with Recent Approaches</title>
+<style>
+  body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #ffffff;
+    color: #111111;
+    margin: 30px;
+    line-height: 1.45;
+  }
+  .figure-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .caption-title {
+    font-size: 15pt;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+  .caption-subtitle {
+    font-size: 10.5pt;
+    font-style: italic;
+    text-align: center;
+    color: #333333;
+    margin-bottom: 18px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10pt;
+    margin-bottom: 15px;
+    background-color: #ffffff;
+  }
+  th, td {
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+    border-top: 1px solid #d0d0d0;
+    border-bottom: 1px solid #d0d0d0;
+  }
+  thead th {
+    background-color: #f2f2f2;
+    color: #000000;
+    font-weight: bold;
+    border-top: 2.5px solid #000000;
+    border-bottom: 1.5px solid #000000;
+    text-align: center;
+    font-size: 10.5pt;
+  }
+  tbody tr:last-child {
+    border-bottom: 2.5px solid #000000;
+  }
+  .col-center {
+    text-align: center;
+  }
+  .col-ref {
+    width: 13%;
+    font-weight: 600;
+  }
+  .col-year {
+    width: 5%;
+    text-align: center;
+  }
+  .col-dataset {
+    width: 8%;
+    text-align: center;
+  }
+  .col-method {
+    width: 19%;
+  }
+  .col-results {
+    width: 18%;
+  }
+  .col-adv {
+    width: 19%;
+  }
+  .col-lim {
+    width: 18%;
+  }
+  .yoomx-row {
+    background-color: #f7f9fc !important;
+    font-weight: normal;
+    border-top: 2px solid #2b4c7e;
+    border-bottom: 2.5px solid #2b4c7e;
+  }
+  .yoomx-row td {
+    border-top: 2px solid #2b4c7e;
+    border-bottom: 2.5px solid #2b4c7e;
+  }
+  .yoomx-name {
+    font-weight: bold;
+    color: #1a365d;
+  }
+  .tag {
+    font-size: 8.5pt;
+    font-weight: bold;
+    display: inline-block;
+    padding: 1px 4px;
+    margin-top: 3px;
+    border-radius: 3px;
+    background-color: #e2e8f0;
+    color: #1e293b;
+  }
+  .tag-yoomx {
+    background-color: #dbeafe;
+    color: #1e40af;
+  }
+  .note-box {
+    margin-top: 10px;
+    font-size: 9pt;
+    color: #475569;
+    font-style: italic;
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 8px;
+  }
+</style>
+</head>
+<body>
+
+<div class="figure-container">
+
+  <div class="caption-title">Figure 4.8: Comparison of the Proposed Framework with Recent Approaches</div>
+  <div class="caption-subtitle">Comprehensive literature survey benchmarking video-based engagement detection, deep neural architectures, and intelligent meeting analytics</div>
+
+  <table>
+    <thead>
+      <tr>
+        <th class="col-ref">Approach / Reference</th>
+        <th class="col-year">Year</th>
+        <th class="col-dataset">Dataset</th>
+        <th class="col-method">Method / Model</th>
+        <th class="col-results">Reported Results</th>
+        <th class="col-adv">Key Advantage</th>
+        <th class="col-lim">Limitation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Gupta et al.</strong><br><small>DAiSEE Benchmark</small></td>
+        <td class="col-center">2016</td>
+        <td class="col-center">DAiSEE</td>
+        <td>InceptionNet / C3D / LRCN (Long-term Recurrent Convolutional Network)</td>
+        <td>
+          • InceptionNet (Video-level): 46.40% Acc<br>
+          • C3D (Fine-tuned): 56.10% Acc<br>
+          • LRCN: <strong>57.90% Acc</strong><br>
+          <small>(4-class engagement classification)</small>
+        </td>
+        <td>Foundational baseline introducing in-the-wild multi-label engagement benchmarking; demonstrated clear superiority of temporal recurrent connections over static frame analysis.</td>
+        <td>High computational burden of raw frame processing; severe classification skew favoring dominant majority class; lacks real-time conferencing pipeline integration.</td>
+      </tr>
+      <tr>
+        <td><strong>Huang et al.</strong><br><small>DERN</small></td>
+        <td class="col-center">2019</td>
+        <td class="col-center">DAiSEE</td>
+        <td>Deep Engagement Recognition Network (OpenFace AUs + Temporal Convolutions + Bi-LSTM + Keyframe Attention)</td>
+        <td>
+          • 4-Class Accuracy: <strong>60.00%</strong><br>
+          • Binary Accuracy: 94.20%<br>
+          <small>(Macro F1: Not explicitly reported)</small>
+        </td>
+        <td>Replaces raw pixel grids with compact facial action units and landmark coordinates, sharply reducing spatial dimensionality while modeling temporal context via Bi-LSTM and attention.</td>
+        <td>Relies on OpenFace feature extraction which forms a real-time CPU bottleneck; lacks transformer self-attention; evaluated solely offline on pre-segmented 10s video files.</td>
+      </tr>
+      <tr>
+        <td><strong>Liao et al.</strong><br><small>DFSTN</small></td>
+        <td class="col-center">2021</td>
+        <td class="col-center">DAiSEE</td>
+        <td>Deep Facial Spatiotemporal Network (SE-ResNet-50 + LSTM with Global Attention)</td>
+        <td>
+          • 4-Class Accuracy: <strong>58.84%</strong><br>
+          <small>(Per-class Macro F1: Not explicitly reported)</small>
+        </td>
+        <td>Integrates Squeeze-and-Excitation (SE) channel attention to dynamically re-weight facial feature maps; global attention mechanisms capture sequential affective transitions.</td>
+        <td>Heavy computational overhead from frame-by-frame 2D CNN (SE-ResNet-50) extraction; uncalibrated under severe dataset skew; evaluated offline with no live platform integration.</td>
+      </tr>
+      <tr>
+        <td><strong>Abedi & Khan</strong><br><small>ResNet-TCN</small></td>
+        <td class="col-center">2021</td>
+        <td class="col-center">DAiSEE</td>
+        <td>Hybrid Spatio-Temporal Model (2D ResNet Spatial Backbone + Temporal Convolutional Network)</td>
+        <td>
+          • 4-Class Accuracy: <strong>63.90%</strong><br>
+          <small>(Macro F1 / Precision: Not explicitly reported)</small>
+        </td>
+        <td>Replaces recurrent cells with dilated causal convolutions via TCN, avoiding vanishing gradients while capturing large temporal receptive fields across video sequences.</td>
+        <td>Dense frame feature caching incurs significant latency; lacks explicit class-reweighting or ordinal loss formulations; restricted to offline benchmark evaluation.</td>
+      </tr>
+      <tr>
+        <td><strong>Copur et al.</strong><br><small>ED-MTT</small></td>
+        <td class="col-center">2022</td>
+        <td class="col-center">DAiSEE</td>
+        <td>Multi-Task Training (ED-MTT: MSE Regression Loss + Triplet Loss for feature regularization)</td>
+        <td>
+          • <strong>6.00% Relative Reduction</strong> in MSE vs baseline<br>
+          • 4-Class Accuracy: <em>Not explicitly reported in standard format</em>
+        </td>
+        <td>Leverages triplet loss constraints to establish metric margins between distinct engagement intensities, regularizing feature embeddings against dataset overfitting.</td>
+        <td>High sensitivity to triplet margin hyperparameter tuning; susceptible to subjective boundary label noise in DAiSEE; purely an offline evaluation model.</td>
+      </tr>
+      <tr>
+        <td><strong>Selim et al.</strong><br><small>EfficientNet-B7 + RNN</small></td>
+        <td class="col-center">2022</td>
+        <td class="col-center">DAiSEE & VRESEE</td>
+        <td>Hybrid Scaled Architecture (EfficientNet-B7 Spatial Backbone + LSTM / Bi-LSTM / TCN)</td>
+        <td>
+          • EfficientNetB7 + LSTM: <strong>67.48% Acc</strong><br>
+          • EfficientNetB7 + Bi-LSTM: 67.39% Acc<br>
+          • EfficientNetB7 + TCN: 64.67% Acc<br>
+          <small>(4-class engagement classification)</small>
+        </td>
+        <td>Utilizes compound scaling of EfficientNet-B7 to extract highly expressive spatial facial representations before sequence modeling, maximizing classification accuracy.</td>
+        <td>Extremely massive parameter footprint (~66M parameters for backbone alone), causing severe memory and latency bottlenecks that prevent real-time or client-side execution.</td>
+      </tr>
+      <tr>
+        <td><strong>Mandia et al.</strong><br><small>ViT Engagement</small></td>
+        <td class="col-center">2022</td>
+        <td class="col-center">DAiSEE & YawDD</td>
+        <td>Pure Vision Transformer (ViT patch-based self-attention across image sequences)</td>
+        <td>
+          • DAiSEE 4-Class Accuracy: <strong>63.90%</strong><br>
+          • YawDD Accuracy: 99.16%
+        </td>
+        <td>Applies self-attention directly across 2D visual patches, eliminating inductive biases of convolutional filters and capturing global facial relationships effectively.</td>
+        <td>Quadratic computational complexity of spatial patch attention over full video frames; does not explicitly model lightweight temporal sequences; evaluated strictly offline.</td>
+      </tr>
+      <tr>
+        <td><strong>Shiri et al.</strong><br><small>EfficientNetV2-L + RNN</small></td>
+        <td class="col-center">2024</td>
+        <td class="col-center">DAiSEE</td>
+        <td>Progressive Spatio-Temporal Hybrid (EfficientNetV2-L + LSTM / Bi-LSTM / GRU / Bi-GRU)</td>
+        <td>
+          • EfficientNetV2-L + LSTM: <strong>62.11% Acc</strong><br>
+          • EfficientNetV2-L + Bi-LSTM: 61.67% Acc<br>
+          • EfficientNetV2-L + Bi-GRU: 61.56% Acc<br>
+          • EfficientNetV2-L + GRU: 61.45% Acc
+        </td>
+        <td>Employs modern EfficientNetV2-L architecture with progressive training and fused-MBConv blocks to optimize high-level spatial feature representation.</td>
+        <td>Heavy computational complexity (54.3M backbone parameters) and high GPU memory bandwidth demands; restricted to offline evaluation on static 10s video clips.</td>
+      </tr>
+      <tr>
+        <td><strong>Wu et al.</strong><br><small>MocoRank / CMOSE</small></td>
+        <td class="col-center">2024</td>
+        <td class="col-center">CMOSE & DAiSEE</td>
+        <td>MocoRank (Momentum Contrastive Ranking with Multimodal Video + Audio + Text Features)</td>
+        <td>
+          • <strong>+1.32% Overall Acc</strong> & <strong>+5.05% Avg Acc</strong> over baselines<br>
+          • Enhanced minority class detection
+        </td>
+        <td>Combines multimodal signals with momentum-contrastive ordinal ranking to explicitly learn the continuous spectrum of engagement intensities and counter class skew.</td>
+        <td>High architectural complexity requiring synchronized video, audio, and text streams; computationally heavy momentum queue updates; offline benchmark without live platform integration.</td>
+      </tr>
+      <tr class="yoomx-row">
+        <td>
+          <span class="yoomx-name">Proposed YoomX Framework</span><br>
+          <span class="tag tag-yoomx">Video-Only Active Pipeline</span>
+        </td>
+        <td class="col-center"><strong>2026</strong></td>
+        <td class="col-center"><strong>DAiSEE</strong></td>
+        <td>
+          <strong>VideoTemporalTransformer</strong><br>
+          • <strong>Input Contract</strong>: 32 × 16 temporal feature sequence<br>
+          • <strong>Extraction</strong>: MediaPipe FaceMesh (16 canonical visual features)<br>
+          • <strong>Sampling</strong>: 8 FPS sliding window (32 frames = 4.0s)<br>
+          • <strong>Model Size</strong>: 400,644 parameters<br>
+          • <strong>Loss</strong>: OrdinalAuxLoss (CE + 0.5·MSE) with inverse class weighting
+        </td>
+        <td>
+          <strong>Internal Development Split:</strong><br>
+          • Accuracy: <strong>53.65%</strong><br>
+          • Balanced Accuracy: <strong>55.15%</strong><br>
+          • Macro F1: <strong>0.5052</strong> | Weighted F1: <strong>0.5555</strong><br><br>
+          <strong>Official DAiSEE Validation:</strong><br>
+          • Accuracy: <strong>41.02%</strong> | Macro F1: <strong>0.2731</strong><br><br>
+          <strong>Official DAiSEE Test (Evaluated Once):</strong><br>
+          • Accuracy: <strong>45.91%</strong> | Macro F1: <strong>0.3164</strong>
+        </td>
+        <td>
+          <strong>Holistic Real-Time Intelligent Platform:</strong><br>
+          • <em>Live System Integration</em>: Operates end-to-end within active WebRTC video conferencing with ultra-low latency (&lt;40ms inference, &gt;950 seq/s).<br>
+          • <em>Lightweight Edge Deployment</em>: Landmark-based input (16 features vs raw pixel grids) eliminates heavy GPU backbones.<br>
+          • <em>Unified Conferencing Intelligence</em>: Real-time engagement estimation, multilingual speech recognition, automatic language ID, personalized translated live captions, in-call moderation, meeting recording, post-meeting engagement analytics, and meeting summary generation.
+        </td>
+        <td>
+          • <em>Video-Only Active Inference</em>: Current deployed inference pipeline operates strictly on visual landmarks (multimodal audio/text engagement fusion is an experimental future extension).<br>
+          • <em>Moderate Minority Performance</em>: Performance on extreme minority classes (Very Low) remains constrained by DAiSEE's acute real-world class skew (44:1 imbalance).
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="note-box">
+    <strong>Note on Methodology and Evaluation Protocol:</strong> All baseline approaches in this survey represent verified published findings. Reported metrics reflect 4-class engagement classification ("Very Low", "Low", "High", "Very High") on the DAiSEE benchmark unless otherwise noted. The YoomX model was trained strictly on DAiSEE Train sequences and evaluated once on the official DAiSEE Validation (7,145 sequences) and Test (8,920 sequences) sets to guarantee zero data contamination and unbiased reporting.
+  </div>
+
+</div>
+
+</body>
+</html>

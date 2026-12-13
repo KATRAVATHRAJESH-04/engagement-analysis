@@ -1,0 +1,484 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000" width="1800" height="1000">
+  <defs>
+    <!-- Arrowhead markers matching yoomx_architecture.svg style -->
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrow-purple" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Clean White Canvas Background -->
+  <rect width="1800" height="1000" fill="#ffffff"/>
+
+  <!-- ========================================================================================= -->
+  <!-- HEADER: TITLE AND COLOR LEGEND                                                            -->
+  <!-- ========================================================================================= -->
+  <!-- Main Title -->
+  <rect x="170" y="10" width="1040" height="36" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="690" y="34" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="17.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Module Connectivity Diagram: Multilingual Video Conferencing with Engagement Estimation</text>
+
+  <!-- Arrow Color Legend -->
+  <rect x="1225" y="10" width="550" height="36" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+  <!-- Green: Feature Outputs -->
+  <line x1="1238" y1="28" x2="1258" y2="28" stroke="#16a34a" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <text x="1266" y="32" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" fill="#15803d">Feature Outputs</text>
+  <!-- Purple: Language & Model Deploy -->
+  <line x1="1368" y1="28" x2="1388" y2="28" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrow-purple)"/>
+  <text x="1396" y="32" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" fill="#7c3aed">Language &amp; Deploy</text>
+  <!-- Blue: User-Facing Outputs -->
+  <line x1="1514" y1="28" x2="1534" y2="28" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="1542" y="32" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" fill="#1d4ed8">User-Facing Outputs</text>
+  <!-- Slate/Black: Meeting Flow & Data -->
+  <line x1="1666" y1="28" x2="1686" y2="28" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="1694" y="32" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" fill="#1e293b">Meeting Flow</text>
+
+  <!-- ========================================================================================= -->
+  <!-- PHASE CONTAINER 1: OFFLINE TRAINING PHASE (ENCLOSING MODULE 9)                            -->
+  <!-- ========================================================================================= -->
+  <rect x="735" y="60" width="520" height="238" rx="4" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <rect x="745" y="67" width="220" height="20" rx="3" fill="#ffffff" stroke="#7c3aed" stroke-width="0.8"/>
+  <text x="855" y="81" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7c3aed">OFFLINE TRAINING PHASE (9)</text>
+
+  <!-- ========================================================================================= -->
+  <!-- PHASE CONTAINER 2: LIVE MEETING PHASE (ENCLOSING MODULES 1 - 6)                           -->
+  <!-- ========================================================================================= -->
+  <path d="M 25,60 L 725,60 L 725,308 L 1265,308 L 1265,60 L 1775,60 L 1775,755 L 25,755 Z" fill="#fbfcfe" stroke="#64748b" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <rect x="35" y="67" width="215" height="20" rx="3" fill="#ffffff" stroke="#64748b" stroke-width="0.8"/>
+  <text x="142" y="81" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a">LIVE MEETING PHASE (1–6)</text>
+
+  <!-- ========================================================================================= -->
+  <!-- PHASE CONTAINER 3: POST-MEETING PHASE (ENCLOSING MODULES 7 - 8)                           -->
+  <!-- ========================================================================================= -->
+  <rect x="25" y="768" width="1750" height="204" rx="4" fill="#f8fafc" stroke="#64748b" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <rect x="35" y="774" width="225" height="20" rx="3" fill="#ffffff" stroke="#64748b" stroke-width="0.8"/>
+  <text x="147" y="788" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a">POST-MEETING PHASE (7–8)</text>
+
+  <!-- ========================================================================================= -->
+  <!-- MODULE 1: MEETING JOIN MODULE (Row 1 Left Column)                                         -->
+  <!-- ========================================================================================= -->
+  <rect x="35" y="94" width="280" height="450" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+  <text x="175" y="116" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">1. Meeting Join Module</text>
+  <line x1="45" y1="123" x2="305" y2="123" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <!-- Sub-steps inside Module 1 -->
+  <rect x="48" y="133" width="254" height="30" fill="#ffffff" stroke="#64748b" stroke-width="0.8"/>
+  <text x="175" y="152" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11.5" text-anchor="middle" fill="#1e293b">Participant / User</text>
+  <line x1="175" y1="163" x2="175" y2="173" stroke="#1e293b" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <rect x="48" y="173" width="254" height="30" fill="#ffffff" stroke="#64748b" stroke-width="0.8"/>
+  <text x="175" y="192" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11.5" text-anchor="middle" fill="#1e293b">Enter Meeting ID</text>
+  <line x1="175" y1="203" x2="175" y2="213" stroke="#1e293b" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <rect x="48" y="213" width="254" height="30" fill="#ffffff" stroke="#64748b" stroke-width="0.8"/>
+  <text x="175" y="232" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11.5" text-anchor="middle" fill="#1e293b">Join Meeting</text>
+  <line x1="175" y1="243" x2="175" y2="255" stroke="#1e293b" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <rect x="48" y="255" width="254" height="32" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="175" y="275" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Live Meeting Room</text>
+  <line x1="175" y1="287" x2="175" y2="299" stroke="#1e293b" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <!-- Participants Mesh Table -->
+  <rect x="48" y="299" width="254" height="228" fill="#ffffff" stroke="#64748b" stroke-width="0.8"/>
+  <text x="175" y="318" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Live Participants (1 .. N)</text>
+  <line x1="58" y1="324" x2="292" y2="324" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="60" y="344" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Participant 1 <tspan fill="#64748b">(Camera + Mic)</tspan></text>
+  <text x="60" y="366" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Participant 2 <tspan fill="#64748b">(Camera + Mic)</tspan></text>
+  <text x="60" y="388" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Participant 3 <tspan fill="#64748b">(Camera + Mic)</tspan></text>
+  <text x="60" y="410" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#64748b">• ...</text>
+  <text x="60" y="432" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Participant N <tspan fill="#64748b">(Camera + Mic)</tspan></text>
+  <line x1="58" y1="446" x2="292" y2="446" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="175" y="466" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#475569">WebRTC P2P Mesh Streams</text>
+  <text x="175" y="482" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#475569">MediaPipe Client Feature Extraction</text>
+  <text x="175" y="498" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#16a34a">Active Peer Audio &amp; Video Streams</text>
+
+  <!-- ========================================================================================= -->
+  <!-- MODULE 2: VIDEO PROCESSING MODULE (Middle Column Top)                                     -->
+  <!-- ========================================================================================= -->
+  <rect x="365" y="94" width="330" height="168" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+  <text x="530" y="116" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">2. Video Processing Module</text>
+  <line x1="375" y1="123" x2="685" y2="123" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <text x="378" y="141" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Frame Extraction (8 FPS sampling)</text>
+  <text x="378" y="157" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Face Detection &amp; Alignment</text>
+  <text x="378" y="173" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Facial Landmarks (468 pts, EAR / MAR)</text>
+  <text x="378" y="189" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Head Pose (Yaw, Pitch, Roll)</text>
+  <text x="378" y="205" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Eye Gaze &amp; Facial Activity (L2 Velocity)</text>
+
+  <!-- Feature Output Box: Visual Embedding -->
+  <rect x="375" y="218" width="310" height="34" rx="3" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.1"/>
+  <text x="530" y="234" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#15803d">Visual Embedding [32, 16]</text>
+  <text x="530" y="247" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9" text-anchor="middle" fill="#16a34a">Temporal Feature Packet (T=32)</text>
+
+  <!-- ========================================================================================= -->
+  <!-- MODULE 3: AUDIO PROCESSING MODULE (Middle Column Center)                                   -->
+  <!-- ========================================================================================= -->
+  <rect x="365" y="286" width="330" height="172" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+  <text x="530" y="307" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">3. Audio Processing Module</text>
+  <line x1="375" y1="314" x2="685" y2="314" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <text x="378" y="333" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Noise Reduction &amp; Spectral Filtering</text>
+  <text x="378" y="349" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Voice Activity Detection (VAD)</text>
+  <text x="378" y="365" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Speech Segmentation (16 kHz Resample)</text>
+
+  <!-- Dual Outputs inside Module 3 -->
+  <rect x="375" y="380" width="148" height="66" rx="3" fill="#faf5ff" stroke="#a855f7" stroke-width="1.1"/>
+  <text x="449" y="401" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#7e22ce">Processed Speech</text>
+  <text x="449" y="417" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#9333ea">(PCM WAV Chunks)</text>
+  <text x="449" y="433" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9" text-anchor="middle" fill="#64748b">→ Feeds Module 4</text>
+
+  <rect x="532" y="380" width="153" height="66" rx="3" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.1"/>
+  <text x="608" y="401" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#15803d">Audio Features</text>
+  <text x="608" y="417" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#16a34a">(VAD, Turns, Energy)</text>
+  <text x="608" y="433" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9" text-anchor="middle" fill="#64748b">→ Feeds Module 5</text>
+
+  <!-- ========================================================================================= -->
+  <!-- MODULE 4: LANGUAGE BARRIER MODULE (Row 2 Left-Center under Module 3)                      -->
+  <!-- ========================================================================================= -->
+  <rect x="365" y="492" width="330" height="175" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+  <text x="530" y="513" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0f172a">4. Language Barrier Module (Optional)</text>
+  <line x1="375" y1="520" x2="685" y2="520" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <text x="378" y="538" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Speech-to-Text (ASR: Whisper / BharatVoiceAI)</text>
+  <text x="378" y="554" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Language Identification (Automatic LID)</text>
+  <text x="378" y="570" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Neural Machine Translation (LibreTranslate/Gemini)</text>
+  <text x="378" y="586" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Caption Control (CC ON/OFF, Target Language)</text>
+
+  <!-- Output Badge: Live Translated Captions -->
+  <rect x="375" y="602" width="310" height="52" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="530" y="623" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Live Translated Captions</text>
+  <text x="530" y="640" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#3b82f6">(Multi-tenant broadcast: Hindi spoken → English / Telugu)</text>
+
+  <!-- ========================================================================================= -->
+  <!-- MODULE 9: OFFLINE MODEL TRAINING & SERVING MODULE (Top Spanning above Module 5)           -->
+  <!-- ========================================================================================= -->
+  <rect x="745" y="94" width="500" height="196" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="995" y="116" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#5b21b6">9. Offline Model Training &amp; Serving Module</text>
+  <line x1="755" y1="123" x2="1235" y2="123" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <!-- Col A: Datasets & Preprocessing -->
+  <rect x="755" y="131" width="145" height="148" fill="#faf5ff" stroke="#c084fc" stroke-width="0.8"/>
+  <text x="827" y="148" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#6b21a8">Datasets &amp; Preprocessing</text>
+  <line x1="765" y1="154" x2="890" y2="154" stroke="#e9d5ff" stroke-width="0.8"/>
+  <text x="760" y="172" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• DAiSEE (Video)</text>
+  <text x="760" y="188" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• AMI Meeting Corpus</text>
+  <text x="760" y="204" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• 8 FPS Frame Sampling</text>
+  <text x="760" y="220" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• 16 kHz Audio Resample</text>
+  <text x="760" y="236" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" fill="#6b21a8">• Dual Feature Extr.</text>
+
+  <!-- Col B: Multimodal Fusion & Training -->
+  <rect x="908" y="131" width="175" height="148" fill="#faf5ff" stroke="#c084fc" stroke-width="0.8"/>
+  <text x="995" y="148" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#6b21a8">Multimodal Transformer</text>
+  <line x1="918" y1="154" x2="1073" y2="154" stroke="#e9d5ff" stroke-width="0.8"/>
+  <text x="914" y="172" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Feature Fusion (T=32)</text>
+  <text x="914" y="188" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Z-Score Normalization</text>
+  <text x="914" y="204" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Cross-Attention Fusion</text>
+  <text x="914" y="220" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• 4-Class Ordinal Loss</text>
+  <text x="914" y="236" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" fill="#6b21a8">• Visual ↔ Acoustic Layers</text>
+
+  <!-- Col C: Validation & Serving -->
+  <rect x="1090" y="131" width="145" height="148" fill="#faf5ff" stroke="#c084fc" stroke-width="0.8"/>
+  <text x="1162" y="148" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#6b21a8">Validation &amp; Serving</text>
+  <line x1="1100" y1="154" x2="1225" y2="154" stroke="#e9d5ff" stroke-width="0.8"/>
+  <text x="1096" y="172" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Validation (Macro-F1)</text>
+  <text x="1096" y="188" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Weights Checkpoint (.pt)</text>
+  <text x="1096" y="204" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Feature Scaler (.json)</text>
+  <text x="1096" y="220" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" font-weight="bold" fill="#15803d">• FastAPI Serving (:8002)</text>
+  <text x="1096" y="236" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" fill="#16a34a">• Production Ready</text>
+
+  <!-- ========================================================================================= -->
+  <!-- MODULE 5: ENGAGEMENT ESTIMATION MODULE (Row 2 Center-Right under Module 9)                -->
+  <!-- ========================================================================================= -->
+  <rect x="745" y="345" width="500" height="245" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+  <text x="995" y="367" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">5. Engagement Estimation Module</text>
+  <line x1="755" y1="374" x2="1235" y2="374" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <!-- Left: Model Architecture & Fusion -->
+  <rect x="755" y="382" width="235" height="130" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+  <text x="872" y="401" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a">Deployed Transformer Engine</text>
+  <line x1="765" y1="407" x2="980" y2="407" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="765" y="426" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Multimodal Transformer (Deployed)</text>
+  <text x="765" y="443" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Cross-Attention Fusion (Visual ↔ Acoustic)</text>
+  <text x="765" y="460" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Synchronous Dual Sequence Alignment</text>
+  <text x="765" y="477" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Temporal Sliding Window (T=32)</text>
+  <text x="765" y="495" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-weight="bold" fill="#2563eb">• Execution Cadence: Every 2.5 seconds</text>
+
+  <!-- Right: Metrics & Output Levels -->
+  <rect x="1000" y="382" width="235" height="130" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+  <text x="1117" y="401" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a">Inference Metrics &amp; Levels</text>
+  <line x1="1010" y1="407" x2="1225" y2="407" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="1010" y="426" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Engagement Score (0 - 100 continuous)</text>
+  <text x="1010" y="443" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Focus Level (Low / Medium / High)</text>
+  <text x="1010" y="460" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Participation Level (Low / Med / High)</text>
+  <text x="1010" y="477" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Attentiveness &amp; Head Pitch Stability</text>
+  <text x="1010" y="495" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-weight="bold" fill="#15803d">• Output: Participant Real-Time Scorecard</text>
+
+  <!-- Bottom: No-Fake Rule Policy Enforcement -->
+  <rect x="755" y="520" width="480" height="60" rx="3" fill="#fef2f2" stroke="#ef4444" stroke-width="1"/>
+  <text x="995" y="539" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#b91c1c">🛡️ No-Fake Rule Enforced</text>
+  <text x="995" y="555" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#7f1d1d">If face absent / obstructed → Engagement returns NULL (prevents false / hallucinated scores)</text>
+  <text x="995" y="570" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9" text-anchor="middle" fill="#64748b">Verified against MediaPipe real-time face confidence threshold before model inference</text>
+
+  <!-- ========================================================================================= -->
+  <!-- MODULE 6: PARTICIPANT SCREEN & HOST DASHBOARD MODULE (Right Column)                       -->
+  <!-- ========================================================================================= -->
+  <rect x="1315" y="94" width="450" height="573" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+  <text x="1540" y="116" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0f172a">6. Participant Screen &amp; Host Dashboard Module</text>
+  <line x1="1325" y1="123" x2="1755" y2="123" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <!-- Sub-section 1: Host Dashboard Participant-wise Engagement Table -->
+  <rect x="1325" y="131" width="430" height="205" fill="#f8fafc" stroke="#64748b" stroke-width="0.9"/>
+  <text x="1540" y="151" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Host Dashboard: Participant-wise Engagement</text>
+  <line x1="1335" y1="157" x2="1745" y2="157" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <!-- Table Header -->
+  <rect x="1335" y="165" width="410" height="22" fill="#ffffff" stroke="#334155" stroke-width="0.8"/>
+  <text x="1375" y="180" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Participant</text>
+  <line x1="1425" y1="165" x2="1425" y2="187" stroke="#334155" stroke-width="0.8"/>
+  <text x="1485" y="180" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Engagement</text>
+  <line x1="1545" y1="165" x2="1545" y2="187" stroke="#334155" stroke-width="0.8"/>
+  <text x="1605" y="180" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Focus Level</text>
+  <line x1="1665" y1="165" x2="1665" y2="187" stroke="#334155" stroke-width="0.8"/>
+  <text x="1705" y="180" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Participation</text>
+
+  <!-- Row 1 -->
+  <rect x="1335" y="187" width="410" height="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1375" y="201" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">P1 (Rahul)</text>
+  <line x1="1425" y1="187" x2="1425" y2="207" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1485" y="201" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#15803d">Score: 84%</text>
+  <line x1="1545" y1="187" x2="1545" y2="207" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1605" y="201" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">High</text>
+  <line x1="1665" y1="187" x2="1665" y2="207" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1705" y="201" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">High</text>
+
+  <!-- Row 2 -->
+  <rect x="1335" y="207" width="410" height="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1375" y="221" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">P2 (Ananya)</text>
+  <line x1="1425" y1="207" x2="1425" y2="227" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1485" y="221" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#15803d">Score: 91%</text>
+  <line x1="1545" y1="207" x2="1545" y2="227" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1605" y="221" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">High</text>
+  <line x1="1665" y1="207" x2="1665" y2="227" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1705" y="221" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">Medium</text>
+
+  <!-- Row 3 -->
+  <rect x="1335" y="227" width="410" height="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1375" y="241" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">P3 (Vikram)</text>
+  <line x1="1425" y1="227" x2="1425" y2="247" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1485" y="241" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#d97706">Score: 58%</text>
+  <line x1="1545" y1="227" x2="1545" y2="247" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1605" y="241" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">Medium</text>
+  <line x1="1665" y1="227" x2="1665" y2="247" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1705" y="241" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#dc2626">Low</text>
+
+  <!-- Row 4 -->
+  <rect x="1335" y="247" width="410" height="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1375" y="261" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#64748b">...</text>
+  <line x1="1425" y1="247" x2="1425" y2="267" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1485" y="261" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#64748b">...</text>
+  <line x1="1545" y1="247" x2="1545" y2="267" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1605" y="261" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#64748b">...</text>
+  <line x1="1665" y1="247" x2="1665" y2="267" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1705" y="261" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#64748b">...</text>
+
+  <!-- Row 5 (Pn) -->
+  <rect x="1335" y="267" width="410" height="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1375" y="281" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">Pn</text>
+  <line x1="1425" y1="267" x2="1425" y2="287" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1485" y="281" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">Score (%)</text>
+  <line x1="1545" y1="267" x2="1545" y2="287" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1605" y="281" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">Level</text>
+  <line x1="1665" y1="267" x2="1665" y2="287" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="1705" y="281" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">Level</text>
+
+  <!-- Alert inside Table footer -->
+  <text x="1340" y="304" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" fill="#dc2626">⚠ Alert: Participant 3 focus dropped below threshold (58%)</text>
+  <text x="1340" y="321" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" fill="#15803d">✓ Engagement AI active: Streamed at 2.5s update cadence</text>
+
+  <!-- Sub-section 2: Overall Meeting Metrics & Trends -->
+  <rect x="1325" y="344" width="430" height="148" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <text x="1540" y="364" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Meeting Analytics &amp; Dynamics Trends</text>
+  <line x1="1335" y1="370" x2="1745" y2="370" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <text x="1340" y="390" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" fill="#334155">• Overall Meeting Engagement:</text>
+  <text x="1640" y="390" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" fill="#15803d">78% (Engaged Session)</text>
+
+  <text x="1340" y="412" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Engagement Trend Over Time:</text>
+  <!-- Mini Sparkline Graph -->
+  <polyline points="1520,412 1545,408 1570,418 1595,404 1620,410 1645,398 1670,404 1700,396 1730,400" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+
+  <text x="1340" y="434" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Focus Dynamics &amp; Gaze Stability Over Time</text>
+  <text x="1340" y="452" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Participation Trends &amp; Active Talk-Time Ratios</text>
+  <text x="1340" y="470" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" fill="#64748b">• In-Call Real-Time Visual Feedback Component (EngagementPanel.tsx)</text>
+
+  <!-- Sub-section 3: Participant Screen & Captions -->
+  <rect x="1325" y="500" width="430" height="158" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="1540" y="520" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Participant Screen (Video &amp; Live Captions)</text>
+  <line x1="1335" y1="526" x2="1745" y2="526" stroke="#bfdbfe" stroke-width="0.8"/>
+
+  <text x="1340" y="546" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#1e293b">• Real-Time WebRTC Media Rendering &amp; Active Speaker Highlight</text>
+  <text x="1340" y="564" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#1e293b">• Multi-Layout Support (Grid, Speaker-Left, Speaker-Right)</text>
+
+  <!-- Closed Caption Overlay Box inside Participant Screen -->
+  <rect x="1335" y="576" width="410" height="72" rx="3" fill="#ffffff" stroke="#2563eb" stroke-width="0.9"/>
+  <text x="1540" y="594" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Live Subtitles Overlay (CC ON)</text>
+  <line x1="1345" y1="600" x2="1735" y2="600" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="1345" y="616" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" fill="#334155">Participant A (Prefers English): <tspan font-weight="bold" fill="#0f172a">"How are you doing today?"</tspan></text>
+  <text x="1345" y="632" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" fill="#334155">Participant B (Prefers Telugu): <tspan font-weight="bold" fill="#0f172a">"మీరు ఈ రోజు ఎలా ఉన్నారు?"</tspan></text>
+  <text x="1345" y="644" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="8.5" fill="#64748b">Individual closed captioning dynamically personalized per user</text>
+
+  <!-- ========================================================================================= -->
+  <!-- MODULE 7: MEETING DATA PROCESSING MODULE (Bottom Row Left)                                -->
+  <!-- ========================================================================================= -->
+  <rect x="35" y="800" width="840" height="160" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+  <text x="455" y="822" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">7. Meeting Data Processing Module</text>
+  <line x1="45" y1="829" x2="865" y2="829" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <!-- Col A: Speech-to-Text Data -->
+  <rect x="45" y="837" width="260" height="113" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+  <text x="175" y="855" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Speech-to-Text Data</text>
+  <line x1="55" y1="861" x2="295" y2="861" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="55" y="879" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Full Audio Transcripts</text>
+  <text x="55" y="896" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Timestamped Utterances</text>
+  <text x="55" y="913" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Speaker Diarization / Attribution</text>
+  <text x="55" y="930" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Multi-Language Raw Texts</text>
+
+  <!-- Col B: Meeting Analytics -->
+  <rect x="315" y="837" width="265" height="113" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+  <text x="447" y="855" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Meeting Analytics</text>
+  <line x1="325" y1="861" x2="570" y2="861" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="325" y="879" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Attendance &amp; Total Duration</text>
+  <text x="325" y="896" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Participant Talk-Time Ratios</text>
+  <text x="325" y="913" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Speaking Turn Transitions</text>
+  <text x="325" y="930" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Silence &amp; Overlap Statistics</text>
+
+  <!-- Col C: Multimodal Engagement Data -->
+  <rect x="590" y="837" width="275" height="113" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+  <text x="727" y="855" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Multimodal Engagement Data</text>
+  <line x1="600" y1="861" x2="855" y2="861" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="600" y="879" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Continuous 2.5s Score Time-Series</text>
+  <text x="600" y="896" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Focus &amp; Attentiveness Distribution</text>
+  <text x="600" y="913" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Low-Focus Incident Timestamps</text>
+  <text x="600" y="930" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• No-Fake Face Presence Audits</text>
+
+  <!-- ========================================================================================= -->
+  <!-- MODULE 8: MEETING SUMMARY GENERATION MODULE (Bottom Row Right)                            -->
+  <!-- ========================================================================================= -->
+  <rect x="925" y="800" width="840" height="160" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+  <text x="1345" y="822" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">8. Meeting Summary Generation Module</text>
+  <line x1="935" y1="829" x2="1755" y2="829" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <!-- Col A: Overview & Discussion -->
+  <rect x="935" y="837" width="190" height="113" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+  <text x="1030" y="855" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Overview &amp; Topics</text>
+  <line x1="945" y1="861" x2="1115" y2="861" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="945" y="879" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Meeting Overview</text>
+  <text x="945" y="896" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Total Duration</text>
+  <text x="945" y="913" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Main Discussion Points</text>
+  <text x="945" y="930" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Important Topics Covered</text>
+
+  <!-- Col B: Action Items & Conclusions -->
+  <rect x="1135" y="837" width="195" height="113" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+  <text x="1232" y="855" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Action Items &amp; Outcomes</text>
+  <line x1="1145" y1="861" x2="1320" y2="861" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="1145" y="879" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Key Action Items &amp; Owners</text>
+  <text x="1145" y="896" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Key Conclusions Reached</text>
+  <text x="1145" y="913" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Decisions &amp; Milestones</text>
+  <text x="1145" y="930" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" fill="#334155">• Next Steps &amp; Deadlines</text>
+
+  <!-- Col C: Engagement Overview -->
+  <rect x="1340" y="837" width="195" height="113" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+  <text x="1437" y="855" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Engagement Analytics</text>
+  <line x1="1350" y1="861" x2="1525" y2="861" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="1350" y="879" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Engagement Overview</text>
+  <text x="1350" y="896" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Participant Statistics</text>
+  <text x="1350" y="913" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Focus / Participation Trends</text>
+  <text x="1350" y="930" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" fill="#334155">• Attentiveness Drop Flags</text>
+
+  <!-- Col D: Final Meeting Summary Document Badge -->
+  <rect x="1545" y="837" width="210" height="113" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="1650" y="858" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Final Meeting Summary</text>
+  <line x1="1555" y1="865" x2="1745" y2="865" stroke="#bfdbfe" stroke-width="0.8"/>
+  <text x="1650" y="884" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#15803d">AI-Generated Summary</text>
+  <text x="1650" y="902" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" text-anchor="middle" fill="#334155">Distributed Post-Call to:</text>
+  <text x="1650" y="919" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0f172a">• Host &amp; Attendees</text>
+  <text x="1650" y="937" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9" text-anchor="middle" fill="#2563eb">→ Feeds Module 6 Screen</text>
+
+  <!-- ========================================================================================= -->
+  <!-- ALL 13 ORTHOGONAL INTER-MODULE CONNECTIONS (EXACT LABELS & COLORS)                        -->
+  <!-- ========================================================================================= -->
+
+  <!-- 1 -> 2: label "live video" (Black arrow, horizontal) -->
+  <line x1="315" y1="160" x2="365" y2="160" stroke="#1e293b" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="340" y="152" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" font-style="italic" font-weight="bold" text-anchor="middle" fill="#0f172a">live video</text>
+
+  <!-- 1 -> 3: label "live audio" (Black arrow, horizontal) -->
+  <line x1="315" y1="360" x2="365" y2="360" stroke="#1e293b" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="340" y="352" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10" font-style="italic" font-weight="bold" text-anchor="middle" fill="#0f172a">live audio</text>
+
+  <!-- 3 -> 4: label "processed speech WAV" (Purple arrow, vertical) -->
+  <line x1="450" y1="458" x2="450" y2="492" stroke="#7c3aed" stroke-width="1.3" marker-end="url(#arrow-purple)"/>
+  <text x="458" y="478" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-style="italic" font-weight="bold" fill="#7c3aed">processed speech WAV</text>
+
+  <!-- 2 -> 5: label "visual embedding [32,16]" (Green arrow, right-angle bend) -->
+  <polyline points="695,235 715,235 715,385 745,385" fill="none" stroke="#16a34a" stroke-width="1.3" marker-end="url(#arrow-green)"/>
+  <text x="708" y="300" text-anchor="end" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-style="italic" font-weight="bold" fill="#15803d">visual embedding</text>
+  <text x="708" y="312" text-anchor="end" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-style="italic" font-weight="bold" fill="#15803d">[32, 16]</text>
+
+  <!-- 3 -> 5: label "audio features" (Green arrow, horizontal) -->
+  <line x1="695" y1="430" x2="745" y2="430" stroke="#16a34a" stroke-width="1.3" marker-end="url(#arrow-green)"/>
+  <text x="720" y="422" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-style="italic" font-weight="bold" text-anchor="middle" fill="#15803d">audio features</text>
+
+  <!-- 4 -> 6: label "translated captions" (Blue arrow, clean horizontal corridor below Module 5) -->
+  <line x1="695" y1="625" x2="1315" y2="625" stroke="#2563eb" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+  <text x="1000" y="617" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-style="italic" font-weight="bold" text-anchor="middle" fill="#1d4ed8">translated captions</text>
+
+  <!-- 5 -> 6: label "engagement results per participant" (Blue arrow, horizontal) -->
+  <line x1="1245" y1="440" x2="1315" y2="440" stroke="#2563eb" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+  <text x="1280" y="426" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9" font-style="italic" font-weight="bold" text-anchor="middle" fill="#1d4ed8">engagement results</text>
+  <text x="1280" y="437" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="8.5" font-style="italic" font-weight="bold" text-anchor="middle" fill="#1d4ed8">(per participant)</text>
+
+  <!-- 1 -> 7: label "meeting ended" (Black arrow, vertical) -->
+  <line x1="120" y1="544" x2="120" y2="800" stroke="#1e293b" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="125" y="670" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-style="italic" font-weight="bold" fill="#0f172a">meeting ended</text>
+
+  <!-- 4 -> 7: label "speech-to-text data" (Black arrow, vertical) -->
+  <line x1="480" y1="667" x2="480" y2="800" stroke="#1e293b" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="485" y="735" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-style="italic" font-weight="bold" fill="#0f172a">speech-to-text data</text>
+
+  <!-- 5 -> 7: label "engagement data" (Black arrow, vertical, crosses line 4->6 cleanly at y=625) -->
+  <line x1="820" y1="590" x2="820" y2="800" stroke="#1e293b" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="825" y="725" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-style="italic" font-weight="bold" fill="#0f172a">engagement data</text>
+
+  <!-- 7 -> 8: label "processed meeting data" (Black arrow, horizontal) -->
+  <line x1="875" y1="880" x2="925" y2="880" stroke="#1e293b" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="900" y="872" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="9.5" font-style="italic" font-weight="bold" text-anchor="middle" fill="#0f172a">processed meeting data</text>
+
+  <!-- 8 -> 6: label "final summary" (Blue arrow, straight vertical UP) -->
+  <line x1="1540" y1="800" x2="1540" y2="667" stroke="#2563eb" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+  <text x="1546" y="735" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-style="italic" font-weight="bold" fill="#1d4ed8">final summary</text>
+
+  <!-- 9 -> 5: DASHED PURPLE arrow, label "deploy trained model weights" (Vertical) -->
+  <line x1="995" y1="290" x2="995" y2="345" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-purple)"/>
+  <text x="1003" y="322" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="10.5" font-style="italic" font-weight="bold" fill="#7c3aed">deploy trained model weights</text>
+
+  <!-- ========================================================================================= -->
+  <!-- BOTTOM TIMELINE PHASE BAR (Consistent with yoomx_architecture.svg)                        -->
+  <!-- ========================================================================================= -->
+  <line x1="25" y1="984" x2="1775" y2="984" stroke="#475569" stroke-width="1.1"/>
+  <line x1="25" y1="979" x2="25" y2="989" stroke="#475569" stroke-width="1.3"/>
+  <line x1="725" y1="979" x2="725" y2="989" stroke="#475569" stroke-width="1.3"/>
+  <line x1="1265" y1="979" x2="1265" y2="989" stroke="#475569" stroke-width="1.3"/>
+  <line x1="1775" y1="979" x2="1775" y2="989" stroke="#475569" stroke-width="1.3"/>
+
+  <text x="375" y="996" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Live Peer Audio / Video &amp; Feature Pipelines</text>
+  <text x="995" y="996" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Real-Time Continuous Inference Cadence (2.5s)</text>
+  <text x="1520" y="996" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Post-Meeting Wrap-Up &amp; Reporting</text>
+</svg>

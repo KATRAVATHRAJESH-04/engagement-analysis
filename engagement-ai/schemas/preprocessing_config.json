@@ -1,0 +1,19 @@
+{
+  "dataset": "AMI",
+  "session": "ES2002a",
+  "window_duration_sec": 30.0,
+  "stride_sec": 30.0,
+  "total_windows": 168,
+  "split_ratio": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "split_counts": {
+    "train": 116,
+    "validation": 24,
+    "test": 28
+  },
+  "normalization": "z_score",
+  "scaler_fitted_on": "train_only"
+}

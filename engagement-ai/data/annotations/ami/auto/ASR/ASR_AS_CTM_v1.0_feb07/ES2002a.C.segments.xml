@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+<nite:root nite:id="ES2002a.C.aseg" xmlns:nite="http://nite.sourceforge.net/">
+   <segment nite:id="ES2002a.C.asg.60506" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1306)..id(ES2002a.C.sil1308)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60507" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1309)..id(ES2002a.C.sil1316)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60508" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1317)..id(ES2002a.C.sil1319)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60509" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1320)..id(ES2002a.C.sil1328)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60510" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1329)..id(ES2002a.C.sil1352)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60511" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1353)..id(ES2002a.C.sil1355)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60512" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1356)..id(ES2002a.C.sil1358)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60513" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1359)..id(ES2002a.C.sil1362)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60514" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1363)..id(ES2002a.C.sil1386)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60515" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1387)..id(ES2002a.C.sil1399)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60516" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1400)..id(ES2002a.C.sil1402)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60517" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1403)..id(ES2002a.C.sil1405)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60518" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1406)..id(ES2002a.C.sil1408)"/>
+   </segment>
+   <segment nite:id="ES2002a.C.asg.60519" participant="m0007">
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.sil1409)..id(ES2002a.C.sil1411)"/>
+   </segment>
+</nite:root>

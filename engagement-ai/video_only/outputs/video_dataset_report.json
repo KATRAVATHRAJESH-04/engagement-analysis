@@ -1,0 +1,219 @@
+{
+  "recommended_dataset": "DAiSEE",
+  "dataset_suitability": {
+    "DAiSEE": {
+      "video": "Yes \u2014 webcam clips of learners (~10s, typically 30 FPS)",
+      "annotations": "Boredom, Engagement, Confusion, Frustration on {0,1,2,3} per clip",
+      "direct_engagement_ground_truth": true,
+      "suitable_for_this_experiment": true,
+      "reason": "Only dataset in this project with video + crowd-sourced engagement labels."
+    },
+    "AMI Meeting Corpus": {
+      "video": "Meeting room video exists in the full corpus, but this project currently indexes WAV/audio",
+      "annotations": "Dialogue acts / summaries; not engagement scores",
+      "direct_engagement_ground_truth": false,
+      "suitable_for_this_experiment": false,
+      "reason": "No engagement ground truth; video not used in current loaders."
+    },
+    "MELD": {
+      "video": "TV-show utterance clips exist in full release; not required for emotion CSV",
+      "annotations": "Emotion and sentiment, not engagement",
+      "direct_engagement_ground_truth": false,
+      "suitable_for_this_experiment": false,
+      "reason": "Labels are emotion/sentiment. Any engagement score would be a PROXY LABEL."
+    },
+    "recommended": "DAiSEE"
+  },
+  "index": {
+    "dataset": "DAiSEE",
+    "root": "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE",
+    "n_label_rows_unique_clips": 8986,
+    "n_video_files": 3633,
+    "n_paired_clips": 3633,
+    "n_label_without_video": 5353,
+    "n_video_without_label": 0,
+    "n_participants_with_video": 46,
+    "engagement_counts": {
+      "0": 27,
+      "1": 151,
+      "2": 1689,
+      "3": 1766
+    },
+    "label_is_ground_truth": true,
+    "label_granularity": "clip_level_10s",
+    "label_notes": "DAiSEE provides crowd-annotated Engagement in {0,1,2,3} per 10-second clip. Window features inherit this clip-level label (not independently annotated per 5s window)."
+  },
+  "extraction": {
+    "window_sec": 4.0,
+    "stride_sec": 2.0,
+    "sample_fps": 8.0,
+    "feature_dimension": 30,
+    "n_windows": 1340,
+    "n_videos": 268,
+    "n_participants": 46,
+    "example_clip_n_frames": 300,
+    "example_clip_fps": 30.0,
+    "example_clip_n_windows": 5,
+    "synthetic_features": false,
+    "random_features": false,
+    "label_derived_features": false,
+    "gaze_claim": "approximate uncalibrated iris offset, not precise gaze"
+  },
+  "split": {
+    "train_participants": [
+      "110001",
+      "110002",
+      "110008",
+      "110010",
+      "110011",
+      "110012",
+      "110014",
+      "110015",
+      "110017",
+      "181374",
+      "200048",
+      "202614",
+      "210053",
+      "210055",
+      "210058",
+      "210061",
+      "248510",
+      "290428",
+      "303830",
+      "310064",
+      "310069",
+      "310070",
+      "310075",
+      "310078",
+      "310079",
+      "310082",
+      "334463",
+      "342227",
+      "350361",
+      "400018",
+      "411021",
+      "414081"
+    ],
+    "validation_participants": [
+      "110007",
+      "110016",
+      "226051",
+      "240846",
+      "310080",
+      "310083"
+    ],
+    "test_participants": [
+      "110013",
+      "200054",
+      "210057",
+      "210059",
+      "310068",
+      "337021",
+      "401835",
+      "459999"
+    ],
+    "n_train": 32,
+    "n_validation": 6,
+    "n_test": 8,
+    "intersections": {
+      "train_val": [],
+      "train_test": [],
+      "val_test": []
+    },
+    "intersections_empty": true
+  },
+  "ground_truth": {
+    "column": "Engagement",
+    "values": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "proxy": false
+  },
+  "debug_artifacts": [
+    "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\debug\\1100131017_still_0.jpg",
+    "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\debug\\1100131017_still_1.jpg",
+    "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\debug\\1100131017_still_2.jpg",
+    "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\debug\\1100131017_still_3.jpg",
+    "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\debug\\1100131017_still_4.jpg",
+    "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\debug\\1100131017_still_5.jpg",
+    "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\debug\\1100131017_debug.mp4"
+  ],
+  "realtime_demonstration": {
+    "is_scientific_validation": false,
+    "n_emitted_windows": 3,
+    "rows": [
+      {
+        "mode": "REALTIME_DEMONSTRATION",
+        "scientifically_validated": false,
+        "participant_id": "110013",
+        "time": "00:04",
+        "timestamp_s": 4.0,
+        "engagement_class": 1,
+        "engagement_score_0_3": 1,
+        "confidence": 0.774559736251831,
+        "proba": [
+          0.19622045755386353,
+          0.774559736251831,
+          0.021727360785007477,
+          0.007492376957088709
+        ],
+        "face_presence": 1.0,
+        "head_yaw": -0.08800013203542138
+      },
+      {
+        "mode": "REALTIME_DEMONSTRATION",
+        "scientifically_validated": false,
+        "participant_id": "110013",
+        "time": "00:06",
+        "timestamp_s": 6.0,
+        "engagement_class": 0,
+        "engagement_score_0_3": 0,
+        "confidence": 0.5600504279136658,
+        "proba": [
+          0.5600504279136658,
+          0.33479148149490356,
+          0.07357084006071091,
+          0.03158719092607498
+        ],
+        "face_presence": 1.0,
+        "head_yaw": -1.1710865643126414
+      },
+      {
+        "mode": "REALTIME_DEMONSTRATION",
+        "scientifically_validated": false,
+        "participant_id": "110013",
+        "time": "00:08",
+        "timestamp_s": 8.0,
+        "engagement_class": 0,
+        "engagement_score_0_3": 0,
+        "confidence": 0.7500612139701843,
+        "proba": [
+          0.7500612139701843,
+          0.17492347955703735,
+          0.052575308829545975,
+          0.022440019994974136
+        ],
+        "face_presence": 1.0,
+        "head_yaw": -2.712375689368093
+      }
+    ]
+  },
+  "scientifically_valid_video_only_experiment": true,
+  "validity_caveats": [
+    "Official DAiSEE test/validation videos may be missing; we split the available subjects.",
+    "5s windows share the 10s clip label.",
+    "Temporal sequence length is typically ~5.0 windows/clip (short for GRU).",
+    "Class imbalance: DAiSEE engagement is dominated by classes 2 and 3."
+  ],
+  "blocker": null,
+  "smallest_change_if_invalid": "Download remaining DAiSEE Test and Validation video packs so more subjects can be held out.",
+  "output_files": {
+    "video_features.csv": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\video_features.csv",
+    "video_dataset_report.json": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\video_dataset_report.json",
+    "video_evaluation_results.json": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\video_evaluation_results.json",
+    "realtime_demonstration.json": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\video_only\\outputs\\realtime_demonstration.json"
+  }
+}

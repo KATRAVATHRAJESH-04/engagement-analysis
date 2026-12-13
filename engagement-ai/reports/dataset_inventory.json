@@ -1,0 +1,139 @@
+{
+  "DAiSEE": {
+    "name": "DAiSEE",
+    "exists": true,
+    "root": "C:\\Users\\ASUS\\Downloads\\DAiSEE",
+    "video_count": 3633,
+    "audio_count": 0,
+    "annotation_count": 8,
+    "video_extensions": [
+      ".avi",
+      ".mp4"
+    ],
+    "audio_extensions": [],
+    "annotation_extensions": [
+      ".csv",
+      ".txt"
+    ],
+    "video_directories": [
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011002",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011003",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011004",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011005",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011006",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011007",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011008",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011009",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011010",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011011",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011012",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011013",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011014",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011015",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011016"
+    ],
+    "total_video_directories": 3633,
+    "audio_directories": [],
+    "total_audio_directories": 0,
+    "annotation_directories": [
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\Labels"
+    ],
+    "total_annotation_directories": 3,
+    "sample_videos": [
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011002\\1100011002.avi",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011003\\1100011003.avi",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011004\\1100011004.avi",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011005\\1100011005.avi",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011006\\1100011006.avi",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011007\\1100011007.avi",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011008\\1100011008.avi",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011009\\1100011009.avi",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011010\\1100011010.avi",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\110001\\1100011011\\1100011011.avi"
+    ],
+    "sample_audios": [],
+    "sample_annotations": [
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\README.txt",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Test.txt",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train.txt",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Validation.txt",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\Labels\\AllLabels.csv",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\Labels\\TestLabels.csv",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\Labels\\TrainLabels.csv",
+      "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\Labels\\ValidationLabels.csv"
+    ]
+  },
+  "AMI": {
+    "name": "AMI",
+    "exists": true,
+    "root": "C:\\AMI",
+    "video_count": 7,
+    "audio_count": 4,
+    "annotation_count": 49,
+    "video_extensions": [
+      ".avi"
+    ],
+    "audio_extensions": [
+      ".wav"
+    ],
+    "annotation_extensions": [
+      ".txt",
+      ".xml"
+    ],
+    "video_directories": [
+      "C:\\AMI\\amicorpus\\ES2002a\\video"
+    ],
+    "total_video_directories": 1,
+    "audio_directories": [
+      "C:\\AMI\\amicorpus\\ES2002a\\audio"
+    ],
+    "total_audio_directories": 1,
+    "annotation_directories": [
+      "C:\\AMI",
+      "C:\\AMI\\annotations\\abstractive",
+      "C:\\AMI\\annotations\\argumentation\\ae",
+      "C:\\AMI\\annotations\\argumentation\\ar",
+      "C:\\AMI\\annotations\\argumentation\\dis",
+      "C:\\AMI\\annotations\\decision\\manual",
+      "C:\\AMI\\annotations\\dialogueActs",
+      "C:\\AMI\\annotations\\disfluency",
+      "C:\\AMI\\annotations\\extractive",
+      "C:\\AMI\\annotations\\handGesture",
+      "C:\\AMI\\annotations\\movement",
+      "C:\\AMI\\annotations\\namedEntities",
+      "C:\\AMI\\annotations\\participantSummaries",
+      "C:\\AMI\\annotations\\segments",
+      "C:\\AMI\\annotations\\topics"
+    ],
+    "total_annotation_directories": 17,
+    "sample_videos": [
+      "C:\\AMI\\amicorpus\\ES2002a\\video\\ES2002a.Closeup1.avi",
+      "C:\\AMI\\amicorpus\\ES2002a\\video\\ES2002a.Closeup2.avi",
+      "C:\\AMI\\amicorpus\\ES2002a\\video\\ES2002a.Closeup3.avi",
+      "C:\\AMI\\amicorpus\\ES2002a\\video\\ES2002a.Closeup4.avi",
+      "C:\\AMI\\amicorpus\\ES2002a\\video\\ES2002a.Corner.avi",
+      "C:\\AMI\\amicorpus\\ES2002a\\video\\ES2002a.Overhead.avi",
+      "C:\\AMI\\amicorpus\\ES2002a\\video\\ES2002a.PreferredOverview.avi"
+    ],
+    "sample_audios": [
+      "C:\\AMI\\amicorpus\\ES2002a\\audio\\ES2002a.Headset-0.wav",
+      "C:\\AMI\\amicorpus\\ES2002a\\audio\\ES2002a.Headset-1.wav",
+      "C:\\AMI\\amicorpus\\ES2002a\\audio\\ES2002a.Headset-2.wav",
+      "C:\\AMI\\amicorpus\\ES2002a\\audio\\ES2002a.Headset-3.wav"
+    ],
+    "sample_annotations": [
+      "C:\\AMI\\amiBuild-191243-Thu-Sep-3-2026.manifest.txt",
+      "C:\\AMI\\CCBY4.0.txt",
+      "C:\\AMI\\annotations\\abstractive\\ES2002a.abssumm.xml",
+      "C:\\AMI\\annotations\\argumentation\\ae\\ES2002a.A.argumentstructs.xml",
+      "C:\\AMI\\annotations\\argumentation\\ae\\ES2002a.B.argumentstructs.xml",
+      "C:\\AMI\\annotations\\argumentation\\ae\\ES2002a.C.argumentstructs.xml",
+      "C:\\AMI\\annotations\\argumentation\\ae\\ES2002a.D.argumentstructs.xml",
+      "C:\\AMI\\annotations\\argumentation\\ar\\ES2002a.argumentationrels.xml",
+      "C:\\AMI\\annotations\\argumentation\\dis\\ES2002a.discussions.xml",
+      "C:\\AMI\\annotations\\decision\\manual\\ES2002a.decision.xml"
+    ]
+  }
+}

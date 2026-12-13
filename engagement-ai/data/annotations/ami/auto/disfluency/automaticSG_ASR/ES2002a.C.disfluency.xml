@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+<nite:root nite:id="ES2002a.C.disfluencyASR" xmlns:nite="http://nite.sourceforge.net/">
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.1">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_5)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.1)"/>
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1307)"/>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.2">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_12)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.1)"/>
+      <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.3">
+         <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_19)"/>
+         <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.1)"/>
+         <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1312)"/>
+      </dsfl>
+      <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.4">
+         <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_18)"/>
+         <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.1)"/>
+         <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1313)"/>
+      </dsfl>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.5">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_5)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.7)"/>
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1331)"/>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.6">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_12)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.8)"/>
+      <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.7">
+         <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_19)"/>
+         <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.8)"/>
+         <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1345)"/>
+      </dsfl>
+      <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.8">
+         <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_18)"/>
+         <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.8)"/>
+         <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1346)"/>
+      </dsfl>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.9">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_5)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.20)"/>
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1361)"/>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.10">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_5)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.17)"/>
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1372)"/>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.11">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_5)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.18)"/>
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1389)"/>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.12">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_5)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.1)"/>
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1307)"/>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.13">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_12)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.1)"/>
+      <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.14">
+         <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_19)"/>
+         <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.1)"/>
+         <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1312)"/>
+      </dsfl>
+      <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.15">
+         <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_18)"/>
+         <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.1)"/>
+         <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1313)"/>
+      </dsfl>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.16">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_5)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.7)"/>
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1331)"/>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.17">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_12)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.8)"/>
+      <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.18">
+         <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_19)"/>
+         <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.8)"/>
+         <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1345)"/>
+      </dsfl>
+      <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.19">
+         <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_18)"/>
+         <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.8)"/>
+         <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1346)"/>
+      </dsfl>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.20">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_5)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.20)"/>
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1361)"/>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.21">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_5)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.17)"/>
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1372)"/>
+   </dsfl>
+   <dsfl nite:id="ES2002a.C.disfluencyASR.automaticSG_ASR.22">
+      <nite:pointer role="dsfl-type"  href="dsfl-types.xml#id(ami_dsfl_5)"/>
+      <nite:pointer role="da-ref"  href="ES2002a.C.dialog-act.xml#id(ES2002a.C.dialog-act.dharshi.18)"/>
+      <nite:child href="ES2002a.C.words.xml#id(ES2002a.C.aw1389)"/>
+   </dsfl>
+</nite:root>

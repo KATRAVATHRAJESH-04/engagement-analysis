@@ -1,0 +1,143 @@
+{
+  "validation": {
+    "official_clips": 1429,
+    "processed_clips": 1429,
+    "missing_clips": 0,
+    "total_sequences": 7145,
+    "unique_subjects": 19,
+    "subjects_list": [
+      "400022",
+      "400023",
+      "400030",
+      "400033",
+      "410019",
+      "410020",
+      "410024",
+      "410025",
+      "410026",
+      "410027",
+      "410028",
+      "410029",
+      "410030",
+      "410032",
+      "500039",
+      "500043",
+      "556463",
+      "567496",
+      "591292"
+    ],
+    "sequences_per_clip_dist": {
+      "5": 1429
+    },
+    "label_distribution": {
+      "0": 115,
+      "1": 715,
+      "2": 4065,
+      "3": 2250
+    },
+    "label_mismatches": 0,
+    "duplicate_keys": 0,
+    "split_tag_errors": 0,
+    "shape_errors": 0,
+    "dtype_errors": 0,
+    "mask_errors": 0,
+    "zero_feat_errors": 0,
+    "finite_errors": 0,
+    "nan_count": 0,
+    "inf_count": 0,
+    "chrono_ok": true,
+    "corrupt_files": 0,
+    "PASS": true
+  },
+  "test": {
+    "official_clips": 1784,
+    "processed_clips": 1784,
+    "missing_clips": 0,
+    "total_sequences": 8920,
+    "unique_subjects": 21,
+    "subjects_list": [
+      "500044",
+      "500067",
+      "500095",
+      "510009",
+      "510034",
+      "510035",
+      "510036",
+      "510037",
+      "510038",
+      "510040",
+      "510042",
+      "510045",
+      "510046",
+      "510047",
+      "826412",
+      "882654",
+      "907001",
+      "928901",
+      "940328",
+      "987736",
+      "998826"
+    ],
+    "sequences_per_clip_dist": {
+      "5": 1784
+    },
+    "label_distribution": {
+      "0": 20,
+      "1": 420,
+      "2": 4410,
+      "3": 4070
+    },
+    "label_mismatches": 0,
+    "duplicate_keys": 0,
+    "split_tag_errors": 0,
+    "shape_errors": 0,
+    "dtype_errors": 0,
+    "mask_errors": 0,
+    "zero_feat_errors": 0,
+    "finite_errors": 0,
+    "nan_count": 0,
+    "inf_count": 0,
+    "chrono_ok": true,
+    "corrupt_files": 0,
+    "PASS": true
+  },
+  "cross_split_leakage": {
+    "total_unique_subjects": 109,
+    "leaked_subjects_count": 0,
+    "leaked_subjects": {},
+    "PASS": true
+  },
+  "protection": {
+    "checksums": {
+      "TrainLabels.csv": {
+        "expected": "e7f83a3f8f2ebb8f362cfd580238a17b830391bb16ca4bc188e1d9c796bef9ad",
+        "actual": "e7f83a3f8f2ebb8f362cfd580238a17b830391bb16ca4bc188e1d9c796bef9ad",
+        "match": true
+      },
+      "ValidationLabels.csv": {
+        "expected": "fa229b1459ac7351e69d811abf9bb1a51d38ff7392bee190f8ebef44e88ca36c",
+        "actual": "fa229b1459ac7351e69d811abf9bb1a51d38ff7392bee190f8ebef44e88ca36c",
+        "match": true
+      },
+      "TestLabels.csv": {
+        "expected": "300789feb364ad0fe78d34736c903302166e64e4af3e4f9127de2479a7b2d7ce",
+        "actual": "300789feb364ad0fe78d34736c903302166e64e4af3e4f9127de2479a7b2d7ce",
+        "match": true
+      },
+      "checkpoint": {
+        "expected": "2b32b6f085328872c8d4009afe7057bb21bc77797b69c6c880b980cd8e672af9",
+        "actual": "2b32b6f085328872c8d4009afe7057bb21bc77797b69c6c880b980cd8e672af9",
+        "match": true
+      },
+      "scaler": {
+        "expected": "66e282b8708444130f9f9eafc37df7b3e9267fecd7cc08d4103741edc3ad9f1f",
+        "actual": "66e282b8708444130f9f9eafc37df7b3e9267fecd7cc08d4103741edc3ad9f1f",
+        "match": true
+      }
+    },
+    "checksums_pass": true,
+    "train_npz_count": 18090,
+    "train_npz_pass": true,
+    "PASS": true
+  }
+}

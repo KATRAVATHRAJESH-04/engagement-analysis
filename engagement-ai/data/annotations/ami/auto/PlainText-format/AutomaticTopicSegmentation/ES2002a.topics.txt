@@ -1,0 +1,18 @@
+# Topic segmentation for meeting ES2002a.
+# Produced by Sabrina's LCSeg process (lexical model only?) with parameters
+#   k=unk
+#   ftype=lc
+
+0	0.4_34.43	Mm
+1	38.09_53.92	Yeah
+2	55.98_66.97	Um
+3	67.54_138.07	And sir designing a new remote control And um
+4	139.18_160.64	Repeat that process three times
+5	161.31_191.45	You get to draw your favourite animal and
+6	203.45_352.55	A big l.
+7	353.84_450.03	I just a different kind of dog
+8	450.64_470.7	And um
+9	472.37_1071.67	Twenty five euro remote control might be a big hit in london Might not be such a big hit in and
+10	1072.29_1130.15	Television feature
+11	1133.17_1157.14	Oh call this time to sell four
+12	1170.47_1271.45	Mm

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "method": "z-score",
+  "description": "Per-feature mean and std for z-score normalization. Updated after training. Defaults produce identity normalization until populated by Colab.",
+  "video": {
+    "facePresent":     { "mean": 0.5,  "std": 0.5 },
+    "faceConfidence":  { "mean": 0.5,  "std": 0.3 },
+    "headYaw":         { "mean": 0.0,  "std": 0.3 },
+    "headPitch":       { "mean": 0.0,  "std": 0.2 },
+    "headRoll":        { "mean": 0.0,  "std": 0.15 },
+    "gazeX":           { "mean": 0.5,  "std": 0.2 },
+    "gazeY":           { "mean": 0.5,  "std": 0.2 },
+    "eyeOpenness":     { "mean": 0.7,  "std": 0.2 },
+    "faceVisibility":  { "mean": 0.75, "std": 0.25 },
+    "activity":        { "mean": 0.15, "std": 0.15 }
+  },
+  "audio": {
+    "voiceActivity":      { "mean": 0.3,  "std": 0.3 },
+    "speakingRatio":      { "mean": 0.25, "std": 0.25 },
+    "speakingTurns":      { "mean": 2.0,  "std": 2.5 },
+    "averageTurnDuration":{ "mean": 5.0,  "std": 4.0 },
+    "audioEnergy":        { "mean": 0.3,  "std": 0.25 }
+  },
+  "text": {
+    "wordCount":     { "mean": 15.0, "std": 20.0 },
+    "questionCount": { "mean": 0.5,  "std": 0.8 },
+    "responseCount": { "mean": 0.5,  "std": 0.8 },
+    "chatCount":     { "mean": 0.3,  "std": 0.6 }
+  },
+  "interaction": {
+    "reactionCount":     { "mean": 0.2,   "std": 0.5 },
+    "pollVotes":         { "mean": 0.1,   "std": 0.3 },
+    "whiteboardActions": { "mean": 0.5,   "std": 2.0 },
+    "activeDuration":    { "mean": 600.0, "std": 500.0 }
+  },
+  "note": "These are placeholder normalization parameters. The Colab notebook will overwrite this file with actual dataset statistics after training."
+}

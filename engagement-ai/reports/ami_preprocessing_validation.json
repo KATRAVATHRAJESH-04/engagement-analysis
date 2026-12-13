@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "session": "ES2002a",
+  "total_participants": 4,
+  "participants": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "total_windows": 168,
+  "feature_dimensions": {
+    "video_features": 136,
+    "audio_features": 26,
+    "speaking_ratio": 1,
+    "total_combined": 163
+  },
+  "audio_video_synchronization": {
+    "status": "VERIFIED_AUTHENTIC",
+    "participant_camera_audio_mapping": {
+      "A": {
+        "role": "ID",
+        "global_name": "MEE006",
+        "channel": 0,
+        "camera": "Closeup1",
+        "source_vid_key": "A"
+      },
+      "B": {
+        "role": "PM",
+        "global_name": "FEE005",
+        "channel": 1,
+        "camera": "Closeup4",
+        "source_vid_key": "D"
+      },
+      "C": {
+        "role": "UI",
+        "global_name": "MEE007",
+        "channel": 2,
+        "camera": "Closeup2",
+        "source_vid_key": "B"
+      },
+      "D": {
+        "role": "ME",
+        "global_name": "MEE008",
+        "channel": 3,
+        "camera": "Closeup3",
+        "source_vid_key": "C"
+      }
+    },
+    "sync_errors": 0
+  },
+  "data_integrity": {
+    "nan_count": 0,
+    "inf_count": 0,
+    "dimension_mismatches": 0,
+    "duplicate_windows": 0,
+    "invalid_timestamps": 0
+  },
+  "splits": {
+    "train": 116,
+    "validation": 24,
+    "test": 28,
+    "chronological": true
+  },
+  "pseudo_engagement_labels_removed": true,
+  "has_ground_truth_engagement": false,
+  "auxiliary_targets_available": [
+    "speech_activity",
+    "speaking_duration",
+    "speaking_ratio",
+    "word_count",
+    "turn_count",
+    "turn_duration",
+    "dominant_movement",
+    "is_taking_notes",
+    "has_hand_gesture",
+    "dominant_hand_gesture",
+    "dialogue_act_count",
+    "da_task_count",
+    "da_backchannel_count",
+    "da_elicit_count",
+    "da_stall_count"
+  ]
+}

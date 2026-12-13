@@ -1,0 +1,81 @@
+{
+  "dataset": "AMI Meeting Corpus",
+  "auxiliary_targets": {
+    "speech_activity": {
+      "type": "binary",
+      "description": "1 if speaking_ratio > 0.05 else 0"
+    },
+    "speaking_duration": {
+      "type": "float",
+      "unit": "seconds",
+      "description": "Total speaking duration in window"
+    },
+    "speaking_ratio": {
+      "type": "float",
+      "range": [
+        0.0,
+        1.0
+      ],
+      "description": "Fraction of window participant spoke"
+    },
+    "word_count": {
+      "type": "integer",
+      "description": "Count of words spoken in window"
+    },
+    "turn_count": {
+      "type": "integer",
+      "description": "Number of speaker turns overlapping window"
+    },
+    "turn_duration": {
+      "type": "float",
+      "unit": "seconds",
+      "description": "Transcriber speech turn duration"
+    },
+    "dominant_movement": {
+      "type": "categorical",
+      "values": [
+        "sit",
+        "take_notes",
+        "move",
+        "stand_whiteboard",
+        "off_camera"
+      ]
+    },
+    "is_taking_notes": {
+      "type": "binary",
+      "description": "1 if note-taking during window else 0"
+    },
+    "has_hand_gesture": {
+      "type": "binary",
+      "description": "1 if communicative hand gesture in window else 0"
+    },
+    "dominant_hand_gesture": {
+      "type": "categorical",
+      "description": "Dominant hand gesture category"
+    },
+    "dialogue_act_count": {
+      "type": "integer",
+      "description": "Total dialogue acts active in window"
+    },
+    "da_task_count": {
+      "type": "integer",
+      "description": "Inform, suggest, assess acts in window"
+    },
+    "da_backchannel_count": {
+      "type": "integer",
+      "description": "Backchannel acts in window"
+    },
+    "da_elicit_count": {
+      "type": "integer",
+      "description": "Elicit acts in window"
+    },
+    "da_stall_count": {
+      "type": "integer",
+      "description": "Stall and fragment acts in window"
+    }
+  },
+  "ground_truth_engagement_policy": {
+    "has_ground_truth_engagement": false,
+    "rule": "AMI does NOT provide native DAiSEE-style 0-3 engagement labels. Pseudo-engagement labels have been strictly prohibited and purged."
+  }
+}

@@ -1,0 +1,65 @@
+services:
+  # ── Self-Hosted Translation (LibreTranslate) — dormant, retained for reference ──
+  translation-service:
+    image: libretranslate/libretranslate:latest
+    ports:
+      - "5000:5000"
+    environment:
+      - LT_DISABLE_API_KEYS=true
+    volumes:
+      - libretranslate-data:/home/libretranslate/.local
+    restart: unless-stopped
+
+  # ── Multimodal Engagement Analysis (FastAPI ML Service) ──────────────────────
+  engagement-ai:
+    build:
+      context: ./engagement-ai
+      dockerfile: Dockerfile
+    ports:
+      - "8002:8002"
+    environment:
+      - PORT=8002
+      - ENGAGEMENT_AI_KEY=change-me-in-production
+      - CONFIDENCE_THRESHOLD=0.60
+      - MODEL_DIR=/app/models
+      - CONFIG_DIR=/app/configs
+    volumes:
+      - ./engagement-ai/models:/app/models
+      - ./engagement-ai/checkpoints:/app/checkpoints
+    restart: unless-stopped
+
+  # ── Node.js + Socket.IO Backend Server ───────────────────────────────────────
+  backend:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+      - CLIENT_URL=http://localhost:3000
+      - LIBRETRANSLATE_URL=http://translation-service:5000
+      - ENGAGEMENT_AI_URL=http://engagement-ai:8002
+      - ENGAGEMENT_AI_KEY=change-me-in-production
+      # GEMINI_API_KEY must be set in server/.env or as an environment variable
+    depends_on:
+      - engagement-ai
+    restart: unless-stopped
+
+  # ── Next.js Frontend Application ──────────────────────────────────────────────
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_BACKEND_URL=http://localhost:4000
+      - NEXT_PUBLIC_BASE_URL=http://localhost:3000
+      - NEXT_PUBLIC_ENGAGEMENT_ENABLED=true
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  libretranslate-data:

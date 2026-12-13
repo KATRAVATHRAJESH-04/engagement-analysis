@@ -1,0 +1,602 @@
+{
+  "results": [
+    {
+      "section": "S1",
+      "name": "FastAPI service reachable",
+      "status": "PASS",
+      "detail": "status=ok"
+    },
+    {
+      "section": "S1",
+      "name": "Model loaded",
+      "status": "PASS",
+      "detail": "modelLoaded=True"
+    },
+    {
+      "section": "S1",
+      "name": "Schema version = 2.0",
+      "status": "PASS",
+      "detail": "schema=2.0"
+    },
+    {
+      "section": "S1",
+      "name": "Model version = 1.0",
+      "status": "PASS",
+      "detail": "model=1.0"
+    },
+    {
+      "section": "S1",
+      "name": "Feature dim = 16",
+      "status": "PASS",
+      "detail": "F=16"
+    },
+    {
+      "section": "S1",
+      "name": "Sequence length = 32",
+      "status": "PASS",
+      "detail": "T=32"
+    },
+    {
+      "section": "S1",
+      "name": "Num classes = 4",
+      "status": "PASS",
+      "detail": "classes=4"
+    },
+    {
+      "section": "S1",
+      "name": "Backend = pytorch",
+      "status": "PASS",
+      "detail": "backend=pytorch"
+    },
+    {
+      "section": "S1",
+      "name": "Architecture = VideoTemporalTransformer",
+      "status": "PASS",
+      "detail": "arch=VideoTemporalTransformer"
+    },
+    {
+      "section": "S1",
+      "name": "Parameters = 400644",
+      "status": "PASS",
+      "detail": "params=400644"
+    },
+    {
+      "section": "S1",
+      "name": "Input dims = [32, 16]",
+      "status": "PASS",
+      "detail": "dims=[32, 16]"
+    },
+    {
+      "section": "S1",
+      "name": "Score formula present",
+      "status": "PASS",
+      "detail": "formula=E[score] = 0.0*P(0) + 33.3333*P(1) + 66."
+    },
+    {
+      "section": "S2",
+      "name": "No active fake engagement score generators (computePixelDiffFallback)",
+      "status": "PASS",
+      "detail": "none found"
+    },
+    {
+      "section": "S2",
+      "name": "No faceConfidence = 0.75 fallback",
+      "status": "PASS",
+      "detail": "none found"
+    },
+    {
+      "section": "S2",
+      "name": "No obsolete SCREAMING_CASE level constants remaining",
+      "status": "PASS",
+      "detail": "obsolete hits: 0"
+    },
+    {
+      "section": "S2",
+      "name": "Total active fake engagement fallbacks = 0",
+      "status": "PASS",
+      "detail": "fake fallbacks: 0"
+    },
+    {
+      "section": "S3",
+      "name": "F3.1: zero-feature all-masked -> FACE_NOT_DETECTED",
+      "status": "PASS",
+      "detail": "status=FACE_NOT_DETECTED"
+    },
+    {
+      "section": "S3",
+      "name": "F3.2: zero-feature all-masked -> score=null",
+      "status": "PASS",
+      "detail": "score=None"
+    },
+    {
+      "section": "S3",
+      "name": "F3.3: face_present=1 with valid mask -> LIVE prediction",
+      "status": "PASS",
+      "detail": "status=LIVE"
+    },
+    {
+      "section": "S3",
+      "name": "F3.4: face_present=1 -> score not null",
+      "status": "PASS",
+      "detail": "score=34.29"
+    },
+    {
+      "section": "S3",
+      "name": "F3.5: score in [0, 100]",
+      "status": "PASS",
+      "detail": "score=34.29"
+    },
+    {
+      "section": "S3",
+      "name": "F3.6: feature dimension = 16",
+      "status": "PASS",
+      "detail": "len=16"
+    },
+    {
+      "section": "S3",
+      "name": "F3.7: sequence length = 32",
+      "status": "PASS",
+      "detail": "len=32"
+    },
+    {
+      "section": "S3",
+      "name": "F3.8: schema has 16 features in canonical order",
+      "status": "PASS",
+      "detail": "match=True"
+    },
+    {
+      "section": "S4",
+      "name": "S4.1: participant-A present in response",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "S4",
+      "name": "S4.2: participant-B present in response",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "S4",
+      "name": "S4.3: A participantId not mixed up",
+      "status": "PASS",
+      "detail": "id=participant-A"
+    },
+    {
+      "section": "S4",
+      "name": "S4.4: B participantId not mixed up",
+      "status": "PASS",
+      "detail": "id=participant-B"
+    },
+    {
+      "section": "S4",
+      "name": "S4.5: A status = LIVE",
+      "status": "PASS",
+      "detail": "status=LIVE"
+    },
+    {
+      "section": "S4",
+      "name": "S4.6: B status = LIVE",
+      "status": "PASS",
+      "detail": "status=LIVE"
+    },
+    {
+      "section": "S4",
+      "name": "S4.7: A score not null",
+      "status": "PASS",
+      "detail": "score=34.16"
+    },
+    {
+      "section": "S4",
+      "name": "S4.8: B score not null",
+      "status": "PASS",
+      "detail": "score=35.99"
+    },
+    {
+      "section": "S5",
+      "name": "S5.1: A no-face -> FACE_NOT_DETECTED",
+      "status": "PASS",
+      "detail": "status=FACE_NOT_DETECTED"
+    },
+    {
+      "section": "S5",
+      "name": "S5.2: A no-face -> score=null (No-Fake)",
+      "status": "PASS",
+      "detail": "score=None"
+    },
+    {
+      "section": "S5",
+      "name": "S5.3: A no-face -> level=null",
+      "status": "PASS",
+      "detail": "level=None"
+    },
+    {
+      "section": "S5",
+      "name": "S5.4: A no-face -> confidence=null",
+      "status": "PASS",
+      "detail": "conf=None"
+    },
+    {
+      "section": "S5",
+      "name": "S5.5: A no-face -> classProbabilities=null",
+      "status": "PASS",
+      "detail": "cp=None"
+    },
+    {
+      "section": "S5",
+      "name": "S5.6: B remains LIVE while A is no-face",
+      "status": "PASS",
+      "detail": "B_status=LIVE"
+    },
+    {
+      "section": "S5",
+      "name": "S5.7: B score not null while A is no-face",
+      "status": "PASS",
+      "detail": "B_score=35.99"
+    },
+    {
+      "section": "S5",
+      "name": "S5.8: camera-off -> FACE_NOT_DETECTED",
+      "status": "PASS",
+      "detail": "status=FACE_NOT_DETECTED"
+    },
+    {
+      "section": "S5",
+      "name": "S5.9: camera-off -> score=null",
+      "status": "PASS",
+      "detail": "score=None"
+    },
+    {
+      "section": "S6",
+      "name": "S6.1: mixed mask -> NOT FACE_NOT_DETECTED (has some valid frames)",
+      "status": "PASS",
+      "detail": "status=LIVE"
+    },
+    {
+      "section": "S6",
+      "name": "S6.2: mixed mask -> score not null (valid frames exist)",
+      "status": "PASS",
+      "detail": "score=32.8"
+    },
+    {
+      "section": "S6",
+      "name": "S6.3: mixed mask -> valid score range",
+      "status": "PASS",
+      "detail": "score=32.8"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq42: probs sum ~= 1.0",
+      "status": "PASS",
+      "detail": "sum=0.999900"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq42: score matches E[score] (tol 0.01)",
+      "status": "PASS",
+      "detail": "expected=34.153 actual=34.160 err=0.0067"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq42: confidence = max(probs)",
+      "status": "PASS",
+      "detail": "conf=0.8392 max(p)=0.8392"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq42: engagementLevel = argmax class",
+      "status": "PASS",
+      "detail": "level=Low argmax=Low"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq99: probs sum ~= 1.0",
+      "status": "PASS",
+      "detail": "sum=1.000000"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq99: score matches E[score] (tol 0.01)",
+      "status": "PASS",
+      "detail": "expected=32.710 actual=32.710 err=0.0000"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq99: confidence = max(probs)",
+      "status": "PASS",
+      "detail": "conf=0.8335 max(p)=0.8335"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq99: engagementLevel = argmax class",
+      "status": "PASS",
+      "detail": "level=Low argmax=Low"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq777: probs sum ~= 1.0",
+      "status": "PASS",
+      "detail": "sum=1.000000"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq777: score matches E[score] (tol 0.01)",
+      "status": "PASS",
+      "detail": "expected=34.167 actual=34.170 err=0.0034"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq777: confidence = max(probs)",
+      "status": "PASS",
+      "detail": "conf=0.8387 max(p)=0.8387"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq777: engagementLevel = argmax class",
+      "status": "PASS",
+      "detail": "level=Low argmax=Low"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq1234: probs sum ~= 1.0",
+      "status": "PASS",
+      "detail": "sum=1.000100"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq1234: score matches E[score] (tol 0.01)",
+      "status": "PASS",
+      "detail": "expected=33.790 actual=33.780 err=0.0100"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq1234: confidence = max(probs)",
+      "status": "PASS",
+      "detail": "conf=0.8183 max(p)=0.8183"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq1234: engagementLevel = argmax class",
+      "status": "PASS",
+      "detail": "level=Low argmax=Low"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq5678: probs sum ~= 1.0",
+      "status": "PASS",
+      "detail": "sum=0.999900"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq5678: score matches E[score] (tol 0.01)",
+      "status": "PASS",
+      "detail": "expected=36.330 actual=36.330 err=0.0000"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq5678: confidence = max(probs)",
+      "status": "PASS",
+      "detail": "conf=0.7952 max(p)=0.7952"
+    },
+    {
+      "section": "S7",
+      "name": "S7.seq5678: engagementLevel = argmax class",
+      "status": "PASS",
+      "detail": "level=Low argmax=Low"
+    },
+    {
+      "section": "S7",
+      "name": "S7.all: max score error <= 0.01",
+      "status": "PASS",
+      "detail": "max_err=0.009974"
+    },
+    {
+      "section": "S8",
+      "name": "S8.1: meeting score = avg(A, B) for two LIVE",
+      "status": "PASS",
+      "detail": "avg=35 (A=34.16, B=35.99)"
+    },
+    {
+      "section": "S8",
+      "name": "S8.2: face-off: only LIVE participant contributes to meeting avg",
+      "status": "PASS",
+      "detail": "B_score_when_noface=35.99"
+    },
+    {
+      "section": "S8",
+      "name": "S8.3: all no-face -> all scores null (meeting avg = null)",
+      "status": "PASS",
+      "detail": "nulls=[True, True]"
+    },
+    {
+      "section": "S9",
+      "name": "S9.1: frame 1 -> PROCESSING, bufferFrames=1",
+      "status": "PASS",
+      "detail": "status=PROCESSING buf=1"
+    },
+    {
+      "section": "S9",
+      "name": "S9.2: frame 1 -> score=null",
+      "status": "PASS",
+      "detail": "score=None"
+    },
+    {
+      "section": "S9",
+      "name": "S9.3: frame 31 -> PROCESSING bufferFrames=31",
+      "status": "PASS",
+      "detail": "status=PROCESSING buf=31"
+    },
+    {
+      "section": "S9",
+      "name": "S9.4: frame 31 -> score=null",
+      "status": "PASS",
+      "detail": "score=None"
+    },
+    {
+      "section": "S9",
+      "name": "S9.5: frame 32 -> LIVE, bufferFrames=32",
+      "status": "PASS",
+      "detail": "status=LIVE buf=32"
+    },
+    {
+      "section": "S9",
+      "name": "S9.6: frame 32 -> score not null",
+      "status": "PASS",
+      "detail": "score=34.34"
+    },
+    {
+      "section": "S9",
+      "name": "S9.7: frame 33 -> buffer stays 32 (oldest removed, newest appended)",
+      "status": "PASS",
+      "detail": "buf=32"
+    },
+    {
+      "section": "S10",
+      "name": "S10.1: rejoin participant sends fresh sequence -> LIVE",
+      "status": "PASS",
+      "detail": "status=LIVE"
+    },
+    {
+      "section": "S10",
+      "name": "S10.2: rejoin score not null",
+      "status": "PASS",
+      "detail": "score=32.45"
+    },
+    {
+      "section": "S10",
+      "name": "S10.3: different meetingIds have independent buffers",
+      "status": "PASS",
+      "detail": "B_buf=2 (expected 2, not carried over from A)"
+    },
+    {
+      "section": "S11",
+      "name": "S11.1: wrong seq length -> no crash, falls to stream path",
+      "status": "PASS",
+      "detail": "response ok, status=PROCESSING"
+    },
+    {
+      "section": "S11",
+      "name": "S11.2: extreme feature values handled (no crash)",
+      "status": "PASS",
+      "detail": "correctly rejected: HTTPError"
+    },
+    {
+      "section": "S11",
+      "name": "S11.3: missing participantId -> request rejected",
+      "status": "PASS",
+      "detail": "rejected: HTTPError"
+    },
+    {
+      "section": "S12",
+      "name": "S12.1: FastAPI internal inference < 200ms",
+      "status": "PASS",
+      "detail": "latency=5.2ms"
+    },
+    {
+      "section": "S12",
+      "name": "S12.2: Prediction interval \u2248 2-3s (cadence is 2500ms by design)",
+      "status": "PASS",
+      "detail": "Cadence=2500ms configured in useEngagement.ts and engagementHandler.ts"
+    },
+    {
+      "section": "S12",
+      "name": "S12.3: System can process 2-participant batch in <2500ms budget",
+      "status": "PASS",
+      "detail": "p95=29.0ms"
+    },
+    {
+      "section": "S13",
+      "name": "S13.1: participant B buffer count = 3 (not contaminated by A's 9 frames)",
+      "status": "PASS",
+      "detail": "B_buf=3"
+    },
+    {
+      "section": "S13",
+      "name": "S13.2: A has 10 frames independently, B has 3 (no cross-contamination)",
+      "status": "PASS",
+      "detail": "A_buf=10"
+    },
+    {
+      "section": "S13",
+      "name": "S13.3: A still PROCESSING (10 < 32)",
+      "status": "PASS",
+      "detail": "status=PROCESSING"
+    },
+    {
+      "section": "S14",
+      "name": "S14.1: participant-A all 5 predictions = LIVE",
+      "status": "PASS",
+      "detail": "5/5 live=True"
+    },
+    {
+      "section": "S14",
+      "name": "S14.2: participant-B all 5 predictions = LIVE",
+      "status": "PASS",
+      "detail": "5/5 live=True"
+    },
+    {
+      "section": "S14",
+      "name": "S14.3: participant-A all 5 scores not null",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "S14",
+      "name": "S14.4: participant-B all 5 scores not null",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "passed": 91,
+  "failed": 0,
+  "total": 91,
+  "latency": {
+    "internal_ms": 5.21,
+    "p50_ms": 7.622200064361095,
+    "p95_ms": 29.0157999843359
+  },
+  "baseline": {
+    "model_version": "1.0",
+    "schema_version": "2.0",
+    "scaler_version": "1.0",
+    "feature_dim": 16,
+    "sequence_length": 32
+  },
+  "two_participant": {
+    "A_scores": [
+      34.16,
+      33.73,
+      32.39,
+      34.9,
+      36.07
+    ],
+    "A_levels": [
+      "Low",
+      "Low",
+      "Low",
+      "Low",
+      "Low"
+    ],
+    "B_scores": [
+      32.71,
+      34.24,
+      34.7,
+      33.91,
+      36.18
+    ],
+    "B_levels": [
+      "Low",
+      "Low",
+      "Low",
+      "Low",
+      "Low"
+    ]
+  },
+  "score_errors": [
+    0.006692880316073513,
+    2.5857388969541262e-05,
+    0.003359909670422212,
+    0.009974479744215614,
+    2.479974514812966e-05
+  ]
+}

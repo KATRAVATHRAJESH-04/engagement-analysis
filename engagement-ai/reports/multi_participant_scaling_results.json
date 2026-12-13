@@ -1,0 +1,134 @@
+{
+  "timestamp": "2026-09-10T05:28:18Z",
+  "tests": {
+    "Join 1 Active Participants": {
+      "passed": true,
+      "details": "1 participants predicted in 1423.22 ms"
+    },
+    "Join 2 Active Participants": {
+      "passed": true,
+      "details": "2 participants predicted in 17.72 ms"
+    },
+    "Join 3 Active Participants": {
+      "passed": true,
+      "details": "3 participants predicted in 16.54 ms"
+    },
+    "Join 4 Active Participants": {
+      "passed": true,
+      "details": "4 participants predicted in 18.80 ms"
+    },
+    "Join 5 Active Participants": {
+      "passed": true,
+      "details": "5 participants predicted in 19.20 ms"
+    },
+    "Join 6 Active Participants": {
+      "passed": true,
+      "details": "6 participants predicted in 18.98 ms"
+    },
+    "Join 8 Active Participants": {
+      "passed": true,
+      "details": "8 participants predicted in 22.77 ms"
+    },
+    "Join 10 Active Participants": {
+      "passed": true,
+      "details": "10 participants predicted in 23.66 ms"
+    },
+    "Strict Participant Isolation": {
+      "passed": true,
+      "details": "A mutated: changed=True. B, C, D unchanged=True"
+    },
+    "Join / Leave Lifecycle": {
+      "passed": true,
+      "details": "B, D deleted cleanly; A, C preserved; E registered fresh"
+    },
+    "Participant Reconnect Fresh State": {
+      "passed": true,
+      "details": "Clean buffer reset with zero stale leakage"
+    },
+    "Inference Cadence (~2.5s configured)": {
+      "passed": true,
+      "details": "Configured cadence: 2.5s per participant"
+    },
+    "Performance Benchmark N=1": {
+      "passed": true,
+      "details": "Mean=10.38ms | P50=10.30ms | P95=11.80ms | Throughput=96.3 preds/sec"
+    },
+    "Performance Benchmark N=2": {
+      "passed": true,
+      "details": "Mean=14.57ms | P50=14.68ms | P95=16.20ms | Throughput=137.2 preds/sec"
+    },
+    "Performance Benchmark N=4": {
+      "passed": true,
+      "details": "Mean=21.26ms | P50=21.44ms | P95=23.86ms | Throughput=188.1 preds/sec"
+    },
+    "Performance Benchmark N=6": {
+      "passed": true,
+      "details": "Mean=28.77ms | P50=29.42ms | P95=31.36ms | Throughput=208.5 preds/sec"
+    },
+    "Performance Benchmark N=8": {
+      "passed": true,
+      "details": "Mean=33.91ms | P50=33.12ms | P95=37.67ms | Throughput=235.9 preds/sec"
+    },
+    "Performance Benchmark N=10": {
+      "passed": true,
+      "details": "Mean=41.43ms | P50=41.18ms | P95=44.02ms | Throughput=241.4 preds/sec"
+    },
+    "Failure Isolation": {
+      "passed": true,
+      "details": "Corrupt participant flagged 'error'; Good participants evaluated normally (G1=Highly Engage, G2=Engage)"
+    },
+    "Language Barrier Compatibility": {
+      "passed": true,
+      "details": "Caption, Translation, and STT services intact and fully decoupled"
+    },
+    "Model Checkpoint SHA256 Integrity": {
+      "passed": true,
+      "details": "SHA256=57d49558fbb1945e4f23bd2154a981e7dee1469c5108c349f6e683b0e4e8cab3"
+    }
+  },
+  "performance": {
+    "1": {
+      "mean_latency_ms": 10.38,
+      "p50_latency_ms": 10.3,
+      "p95_latency_ms": 11.8,
+      "memory_rss_mb": 240.1,
+      "throughput_preds_per_sec": 96.3
+    },
+    "2": {
+      "mean_latency_ms": 14.57,
+      "p50_latency_ms": 14.68,
+      "p95_latency_ms": 16.2,
+      "memory_rss_mb": 240.5,
+      "throughput_preds_per_sec": 137.2
+    },
+    "4": {
+      "mean_latency_ms": 21.26,
+      "p50_latency_ms": 21.44,
+      "p95_latency_ms": 23.86,
+      "memory_rss_mb": 244.5,
+      "throughput_preds_per_sec": 188.1
+    },
+    "6": {
+      "mean_latency_ms": 28.77,
+      "p50_latency_ms": 29.42,
+      "p95_latency_ms": 31.36,
+      "memory_rss_mb": 246.5,
+      "throughput_preds_per_sec": 208.5
+    },
+    "8": {
+      "mean_latency_ms": 33.91,
+      "p50_latency_ms": 33.12,
+      "p95_latency_ms": 37.67,
+      "memory_rss_mb": 250.8,
+      "throughput_preds_per_sec": 235.9
+    },
+    "10": {
+      "mean_latency_ms": 41.43,
+      "p50_latency_ms": 41.18,
+      "p95_latency_ms": 44.02,
+      "memory_rss_mb": 255.2,
+      "throughput_preds_per_sec": 241.4
+    }
+  },
+  "checkpoint_sha256": "57d49558fbb1945e4f23bd2154a981e7dee1469c5108c349f6e683b0e4e8cab3"
+}

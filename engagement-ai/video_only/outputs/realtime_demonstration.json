@@ -1,0 +1,61 @@
+{
+  "mode": "REALTIME_DEMONSTRATION",
+  "scientifically_validated": false,
+  "disclaimer": "This file is a sequential windowing demonstration only. It is NOT a scientific validation result. Scientific evaluation is in video_evaluation_results.json.",
+  "rows": [
+    {
+      "mode": "REALTIME_DEMONSTRATION",
+      "scientifically_validated": false,
+      "participant_id": "110013",
+      "time": "00:04",
+      "timestamp_s": 4.0,
+      "engagement_class": 1,
+      "engagement_score_0_3": 1,
+      "confidence": 0.774559736251831,
+      "proba": [
+        0.19622045755386353,
+        0.774559736251831,
+        0.021727360785007477,
+        0.007492376957088709
+      ],
+      "face_presence": 1.0,
+      "head_yaw": -0.08800013203542138
+    },
+    {
+      "mode": "REALTIME_DEMONSTRATION",
+      "scientifically_validated": false,
+      "participant_id": "110013",
+      "time": "00:06",
+      "timestamp_s": 6.0,
+      "engagement_class": 0,
+      "engagement_score_0_3": 0,
+      "confidence": 0.5600504279136658,
+      "proba": [
+        0.5600504279136658,
+        0.33479148149490356,
+        0.07357084006071091,
+        0.03158719092607498
+      ],
+      "face_presence": 1.0,
+      "head_yaw": -1.1710865643126414
+    },
+    {
+      "mode": "REALTIME_DEMONSTRATION",
+      "scientifically_validated": false,
+      "participant_id": "110013",
+      "time": "00:08",
+      "timestamp_s": 8.0,
+      "engagement_class": 0,
+      "engagement_score_0_3": 0,
+      "confidence": 0.7500612139701843,
+      "proba": [
+        0.7500612139701843,
+        0.17492347955703735,
+        0.052575308829545975,
+        0.022440019994974136
+      ],
+      "face_presence": 1.0,
+      "head_yaw": -2.712375689368093
+    }
+  ]
+}

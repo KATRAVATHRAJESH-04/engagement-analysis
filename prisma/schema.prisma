@@ -1,0 +1,122 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  username  String
+  password  String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model MeetingSession {
+  id        String    @id @default(uuid())
+  title     String    @default("Instant Meeting")
+  hostId    String
+  startedAt DateTime  @default(now())
+  endedAt   DateTime?
+  status    String    @default("ACTIVE") // ACTIVE, ENDED
+
+  snapshots    EngagementSnapshot[]
+  participants ParticipantSession[]
+  transcripts  MeetingTranscript[]
+  messages     MeetingMessage[]
+  summary      MeetingSummary?
+
+  @@index([hostId])
+}
+
+model ParticipantSession {
+  id               String    @id @default(uuid())
+  meetingId        String
+  userId           String
+  username         String
+  joinedAt         DateTime  @default(now())
+  leftAt           DateTime?
+  durationSeconds  Int       @default(0)
+  isHost           Boolean   @default(false)
+  micMuted         Boolean   @default(false)
+  camOff           Boolean   @default(false)
+  speakingTurns    Int       @default(0)
+  speakingDuration Int       @default(0)
+
+  meeting MeetingSession @relation(fields: [meetingId], references: [id], onDelete: Cascade)
+
+  @@index([meetingId])
+  @@index([userId])
+}
+
+model MeetingTranscript {
+  id             String   @id @default(uuid())
+  meetingId      String
+  speakerId      String
+  speakerName    String
+  originalText   String
+  translatedText String?
+  sourceLanguage String
+  targetLanguage String?
+  timestamp      DateTime @default(now())
+
+  meeting MeetingSession @relation(fields: [meetingId], references: [id], onDelete: Cascade)
+
+  @@index([meetingId])
+  @@index([speakerId])
+  @@index([timestamp])
+}
+
+model MeetingMessage {
+  id         String   @id @default(uuid())
+  meetingId  String
+  senderId   String
+  senderName String
+  text       String
+  timestamp  DateTime @default(now())
+
+  meeting MeetingSession @relation(fields: [meetingId], references: [id], onDelete: Cascade)
+
+  @@index([meetingId])
+  @@index([timestamp])
+}
+
+model EngagementSnapshot {
+  id                 String   @id @default(uuid())
+  meetingId          String
+  participantId      String
+  timestamp          DateTime @default(now())
+  
+  engagementScore    Float
+  engagementLevel    String   // LOW, MEDIUM, HIGH
+  focusLevel         String
+  participationLevel String
+  confidence         Float
+  modelVersion       String
+
+  meeting MeetingSession @relation(fields: [meetingId], references: [id], onDelete: Cascade)
+
+  @@index([meetingId])
+  @@index([participantId])
+  @@index([timestamp])
+}
+
+model MeetingSummary {
+  id                    String   @id @default(uuid())
+  meetingId             String   @unique
+  overview              String
+  keyDiscussionPoints   String
+  participantStatistics String
+  engagementOverview    String
+  trends                String
+  languageData          String?
+  generatedAt           DateTime @default(now())
+
+  meeting MeetingSession @relation(fields: [meetingId], references: [id], onDelete: Cascade)
+
+  @@index([meetingId])
+}

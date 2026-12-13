@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "recovered_single_clip": {
+    "clip_id": "2100552061",
+    "archive_path": "DAiSEE/DataSet/Train/210055/2100552061/2100552061.avi",
+    "destination_path": "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train\\210055\\2100552061\\2100552061.avi",
+    "size_bytes": 1616440,
+    "header_crc": 1899968143,
+    "actual_crc": 697552580,
+    "reason_for_previous_failure": "Archive header CRC (1899968143) mismatched actual data CRC (697552580), causing zipfile.extract to raise BadZipFile after decompressing 1MB buffer. Raw DEFLATE extraction successfully decompressed the complete, valid 1,616,440-byte AVI container.",
+    "opencv_verification": {
+      "is_opened": true,
+      "frame_read": true,
+      "total_frames": 300,
+      "decoded_frames": 300,
+      "resolution": "640x480",
+      "fps": 30.0
+    }
+  },
+  "final_dataset_counts": {
+    "Train": {
+      "official_labels": 5358,
+      "local_matching_videos": 5358,
+      "remaining_missing": 0,
+      "orphan_videos": 15,
+      "duplicate_ids": 0
+    },
+    "Validation": {
+      "official_labels": 1429,
+      "local_matching_videos": 1429,
+      "remaining_missing": 0,
+      "orphan_videos": 0,
+      "duplicate_ids": 0
+    },
+    "Test": {
+      "official_labels": 1784,
+      "local_matching_videos": 1784,
+      "remaining_missing": 0,
+      "orphan_videos": 0,
+      "duplicate_ids": 0
+    }
+  },
+  "integrity_audit": {
+    "split_mismatches": 0,
+    "corrupt_videos": 0,
+    "checksums_pass": true,
+    "npz_count_intact": true,
+    "checksums": {
+      "TrainLabels.csv": "e7f83a3f8f2ebb8f362cfd580238a17b830391bb16ca4bc188e1d9c796bef9ad",
+      "ValidationLabels.csv": "fa229b1459ac7351e69d811abf9bb1a51d38ff7392bee190f8ebef44e88ca36c",
+      "TestLabels.csv": "300789feb364ad0fe78d34736c903302166e64e4af3e4f9127de2479a7b2d7ce",
+      "checkpoint": "2b32b6f085328872c8d4009afe7057bb21bc77797b69c6c880b980cd8e672af9",
+      "scaler": "66e282b8708444130f9f9eafc37df7b3e9267fecd7cc08d4103741edc3ad9f1f"
+    }
+  }
+}

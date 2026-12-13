@@ -1,0 +1,357 @@
+{
+  "missing_face_statistics": {
+    "total_frames": 228640,
+    "valid_frames": 191470,
+    "missing_frames": 37170,
+    "missing_rate_pct": 16.257
+  },
+  "feature_statistics": {
+    "head_yaw": {
+      "index": 0,
+      "spearman_correlation": 0.0456,
+      "p_value": 0.00011424884753644355,
+      "mean_temporal_std": 1.0438,
+      "per_class_mean": {
+        "0": -1.9599,
+        "1": -2.8466,
+        "2": -0.9167,
+        "3": -1.0798
+      },
+      "per_class_std": {
+        "0": 6.6882,
+        "1": 7.3672,
+        "2": 6.8689,
+        "3": 5.8909
+      }
+    },
+    "head_pitch": {
+      "index": 1,
+      "spearman_correlation": -0.0998,
+      "p_value": 2.735340504692021e-17,
+      "mean_temporal_std": 2.7674,
+      "per_class_mean": {
+        "0": 4.6104,
+        "1": 4.0527,
+        "2": 0.0247,
+        "3": -0.7698
+      },
+      "per_class_std": {
+        "0": 8.5556,
+        "1": 11.1609,
+        "2": 11.3204,
+        "3": 10.3273
+      }
+    },
+    "head_roll": {
+      "index": 2,
+      "spearman_correlation": 0.0773,
+      "p_value": 6.015505062318513e-11,
+      "mean_temporal_std": 1.5378,
+      "per_class_mean": {
+        "0": -10.9255,
+        "1": -0.2055,
+        "2": 2.7942,
+        "3": 3.2246
+      },
+      "per_class_std": {
+        "0": 21.3669,
+        "1": 13.7186,
+        "2": 10.9451,
+        "3": 9.9986
+      }
+    },
+    "ear_left": {
+      "index": 3,
+      "spearman_correlation": 0.0165,
+      "p_value": 0.16331077423950716,
+      "mean_temporal_std": 0.0356,
+      "per_class_mean": {
+        "0": 0.3198,
+        "1": 0.3635,
+        "2": 0.3837,
+        "3": 0.3755
+      },
+      "per_class_std": {
+        "0": 0.0844,
+        "1": 0.0708,
+        "2": 0.0604,
+        "3": 0.0596
+      }
+    },
+    "ear_right": {
+      "index": 4,
+      "spearman_correlation": 0.0739,
+      "p_value": 3.9989932309894733e-10,
+      "mean_temporal_std": 0.037,
+      "per_class_mean": {
+        "0": 0.3223,
+        "1": 0.368,
+        "2": 0.3904,
+        "3": 0.389
+      },
+      "per_class_std": {
+        "0": 0.083,
+        "1": 0.0716,
+        "2": 0.0645,
+        "3": 0.0616
+      }
+    },
+    "mar": {
+      "index": 5,
+      "spearman_correlation": -0.0989,
+      "p_value": 5.5349458354994635e-17,
+      "mean_temporal_std": 0.046,
+      "per_class_mean": {
+        "0": 0.2235,
+        "1": 0.1396,
+        "2": 0.1405,
+        "3": 0.1548
+      },
+      "per_class_std": {
+        "0": 0.3016,
+        "1": 0.2259,
+        "2": 0.2268,
+        "3": 0.2738
+      }
+    },
+    "gaze_x": {
+      "index": 6,
+      "spearman_correlation": -0.0814,
+      "p_value": 5.453660460700455e-12,
+      "mean_temporal_std": 0.0177,
+      "per_class_mean": {
+        "0": -0.0064,
+        "1": -0.0118,
+        "2": -0.0158,
+        "3": -0.0174
+      },
+      "per_class_std": {
+        "0": 0.0342,
+        "1": 0.0291,
+        "2": 0.0224,
+        "3": 0.0221
+      }
+    },
+    "gaze_y": {
+      "index": 7,
+      "spearman_correlation": -0.1637,
+      "p_value": 4.2071530359743424e-44,
+      "mean_temporal_std": 0.0268,
+      "per_class_mean": {
+        "0": -0.0798,
+        "1": -0.113,
+        "2": -0.134,
+        "3": -0.1413
+      },
+      "per_class_std": {
+        "0": 0.0472,
+        "1": 0.0502,
+        "2": 0.0494,
+        "3": 0.0502
+      }
+    },
+    "blink_left": {
+      "index": 8,
+      "spearman_correlation": 0.0213,
+      "p_value": 0.07155989262062531,
+      "mean_temporal_std": 0.014,
+      "per_class_mean": {
+        "0": 0.153,
+        "1": 0.149,
+        "2": 0.1576,
+        "3": 0.1555
+      },
+      "per_class_std": {
+        "0": 0.0441,
+        "1": 0.0458,
+        "2": 0.0456,
+        "3": 0.0409
+      }
+    },
+    "blink_right": {
+      "index": 9,
+      "spearman_correlation": -0.074,
+      "p_value": 3.8783898442180143e-10,
+      "mean_temporal_std": 0.0147,
+      "per_class_mean": {
+        "0": 0.1766,
+        "1": 0.1918,
+        "2": 0.1758,
+        "3": 0.1739
+      },
+      "per_class_std": {
+        "0": 0.0556,
+        "1": 0.0556,
+        "2": 0.0515,
+        "3": 0.0451
+      }
+    },
+    "eyebrow_distance": {
+      "index": 10,
+      "spearman_correlation": 0.0844,
+      "p_value": 8.879230167700703e-13,
+      "mean_temporal_std": 0.0038,
+      "per_class_mean": {
+        "0": 0.5054,
+        "1": 0.4997,
+        "2": 0.5102,
+        "3": 0.5207
+      },
+      "per_class_std": {
+        "0": 0.0523,
+        "1": 0.0784,
+        "2": 0.0658,
+        "3": 0.0618
+      }
+    },
+    "eyebrow_raise": {
+      "index": 11,
+      "spearman_correlation": -0.0599,
+      "p_value": 4.084444427947733e-07,
+      "mean_temporal_std": 0.0032,
+      "per_class_mean": {
+        "0": 0.6644,
+        "1": 0.6186,
+        "2": 0.6164,
+        "3": 0.6084
+      },
+      "per_class_std": {
+        "0": 0.0915,
+        "1": 0.0978,
+        "2": 0.0841,
+        "3": 0.0822
+      }
+    },
+    "mouth_corner_distance": {
+      "index": 12,
+      "spearman_correlation": 0.0963,
+      "p_value": 3.3821399498584823e-16,
+      "mean_temporal_std": 0.001,
+      "per_class_mean": {
+        "0": 0.0582,
+        "1": 0.0806,
+        "2": 0.0725,
+        "3": 0.0744
+      },
+      "per_class_std": {
+        "0": 0.0444,
+        "1": 0.059,
+        "2": 0.0481,
+        "3": 0.0426
+      }
+    },
+    "mouth_stretch": {
+      "index": 13,
+      "spearman_correlation": -0.1074,
+      "p_value": 8.823943617124212e-20,
+      "mean_temporal_std": 0.0059,
+      "per_class_mean": {
+        "0": 0.0138,
+        "1": 0.0115,
+        "2": 0.0095,
+        "3": 0.0086
+      },
+      "per_class_std": {
+        "0": 0.018,
+        "1": 0.0117,
+        "2": 0.0096,
+        "3": 0.0085
+      }
+    },
+    "face_size_ratio": {
+      "index": 14,
+      "spearman_correlation": NaN,
+      "p_value": NaN,
+      "mean_temporal_std": 0.0,
+      "per_class_mean": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      },
+      "per_class_std": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      }
+    },
+    "face_quality_score": {
+      "index": 15,
+      "spearman_correlation": NaN,
+      "p_value": NaN,
+      "mean_temporal_std": 0.0,
+      "per_class_mean": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      },
+      "per_class_std": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      }
+    }
+  },
+  "feature_group_ablation": {
+    "baseline": {
+      "accuracy": 0.4102,
+      "macro_f1": 0.2731
+    },
+    "head_pose": {
+      "masked_indices": [
+        0,
+        1,
+        2
+      ],
+      "feature_count": 3,
+      "accuracy": 0.3672,
+      "macro_f1": 0.2556,
+      "delta_accuracy_pct": -4.3,
+      "delta_macro_f1_pct": -1.75
+    },
+    "eye_gaze_blink": {
+      "masked_indices": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "feature_count": 6,
+      "accuracy": 0.4249,
+      "macro_f1": 0.2658,
+      "delta_accuracy_pct": 1.47,
+      "delta_macro_f1_pct": -0.74
+    },
+    "mouth_eyebrow": {
+      "masked_indices": [
+        5,
+        10,
+        11,
+        12,
+        13
+      ],
+      "feature_count": 5,
+      "accuracy": 0.4174,
+      "macro_f1": 0.2819,
+      "delta_accuracy_pct": 0.71,
+      "delta_macro_f1_pct": 0.88
+    },
+    "face_geometry_quality": {
+      "masked_indices": [
+        14,
+        15
+      ],
+      "feature_count": 2,
+      "accuracy": 0.3143,
+      "macro_f1": 0.2398,
+      "delta_accuracy_pct": -9.59,
+      "delta_macro_f1_pct": -3.34
+    }
+  },
+  "scientific_disclosure": "These features represent geometric, spatial, and kinematic visual proxies (head pose from solvePnP, eye openness via EAR, mouth openness via MAR, approximate gaze vectors). They measure overt behavioral cues and should not be construed as causal internal cognitive or emotional ground truth."
+}

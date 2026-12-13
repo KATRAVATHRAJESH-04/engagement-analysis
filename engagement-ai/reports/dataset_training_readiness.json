@@ -1,0 +1,141 @@
+{
+  "report_title": "Dataset Training Readiness Report for Google Colab GPU",
+  "timestamp": "2026-09-06T20:38:00+05:30",
+  "datasets": {
+    "DAiSEE": {
+      "status": "VALIDATED_CLIP_LEVEL",
+      "total_usable_clips": 3618,
+      "feature_dimension": 136,
+      "feature_shape_per_clip": [
+        136
+      ],
+      "temporal_sequence_status": "DAiSEE currently contains clip/window-level features and requires temporal sequence construction from frame-level features.",
+      "ground_truth_labels": {
+        "classes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "description": "Official 4-class engagement rating (Very Low, Low, Medium, High)",
+        "distribution": {
+          "train": {
+            "0": 16,
+            "1": 92,
+            "2": 1194,
+            "3": 1127
+          },
+          "validation": {
+            "0": 6,
+            "1": 18,
+            "2": 212,
+            "3": 252
+          },
+          "test": {
+            "0": 5,
+            "1": 41,
+            "2": 277,
+            "3": 378
+          }
+        }
+      },
+      "splits": {
+        "train_samples": 2429,
+        "validation_samples": 488,
+        "test_samples": 701,
+        "partition_strategy": "strictly participant-disjoint (32 train participants, 7 val participants, 7 test participants)"
+      },
+      "scaler": {
+        "path": "scalers/daisee_scaler.json",
+        "fitted_on": "train_only",
+        "dimensions": 136
+      },
+      "data_integrity": {
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "training_readiness_summary": "Ready for clip-level engagement classification models. For temporal transformer architectures expecting [BATCH, TIME, 136], frame-level feature caching is required."
+    },
+    "AMI": {
+      "status": "VALIDATED_MULTIMODAL_AUTHENTIC",
+      "session": "ES2002a",
+      "total_usable_windows": 168,
+      "window_duration_seconds": 30.0,
+      "feature_dimensions": {
+        "video": 136,
+        "audio_acoustic": 26,
+        "speaking_ratio": 1,
+        "audio_total": 27,
+        "total_combined": 163
+      },
+      "ground_truth_engagement_status": {
+        "has_ground_truth_engagement": false,
+        "pseudo_labels_purged": true,
+        "policy": "AMI does NOT provide native DAiSEE-style engagement labels. It is strictly reserved for Audio/Video representation learning and auxiliary behavioral tasks."
+      },
+      "audio_video_synchronization": {
+        "status": "VERIFIED_AUTHENTIC",
+        "mapping": {
+          "Participant A": "Headset-0.wav <-> Closeup1.avi (ID, Male)",
+          "Participant B": "Headset-1.wav <-> Closeup4.avi (PM, Female)",
+          "Participant C": "Headset-2.wav <-> Closeup2.avi (UI, Male)",
+          "Participant D": "Headset-3.wav <-> Closeup3.avi (ME, Male)"
+        }
+      },
+      "auxiliary_behavioral_targets": [
+        "speech_activity",
+        "speaking_duration",
+        "speaking_ratio",
+        "word_count",
+        "turn_count",
+        "turn_duration",
+        "dominant_movement",
+        "is_taking_notes",
+        "has_hand_gesture",
+        "dominant_hand_gesture",
+        "dialogue_act_count",
+        "da_task_count",
+        "da_backchannel_count",
+        "da_elicit_count",
+        "da_stall_count"
+      ],
+      "splits": {
+        "train_samples": 116,
+        "validation_samples": 24,
+        "test_samples": 28,
+        "partition_strategy": "chronological 70% train / 15% validation / 15% test per participant"
+      },
+      "scaler": {
+        "path": "scalers/ami_scaler.json",
+        "fitted_on": "train_only (116 samples)",
+        "dimensions": 163
+      },
+      "data_integrity": {
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "training_readiness_summary": "Ready for self-supervised / contrastive Audio-Video representation learning, multimodal feature encoding, and auxiliary behavioral multi-task learning."
+    }
+  },
+  "artifacts_inventory": {
+    "daisee_normalized_dir": "data/processed/daisee/normalized/",
+    "ami_normalized_dir": "data/processed/ami/normalized/",
+    "daisee_scaler": "scalers/daisee_scaler.json",
+    "ami_scaler": "scalers/ami_scaler.json",
+    "daisee_manifest": "splits/daisee_manifest.json",
+    "ami_manifest": "splits/ami_manifest.json",
+    "feature_schema": "schemas/feature_schema.json",
+    "annotation_schema": "schemas/annotation_schema.json",
+    "preprocessing_config": "schemas/preprocessing_config.json",
+    "ami_annotation_inventory_report": "reports/ami_annotation_inventory.json",
+    "ami_validation_report": "reports/ami_preprocessing_validation.json",
+    "dataset_training_readiness_report": "reports/dataset_training_readiness.json"
+  },
+  "colab_gpu_readiness": {
+    "clip_level_training_ready": true,
+    "auxiliary_behavior_training_ready": true,
+    "multimodal_representation_learning_ready": true,
+    "multimodal_fusion_status": "Deferred - final fusion engagement model will NOT be trained until representation learning and frame-level sequence requirements are established.",
+    "conclusion": "PASS - Data preparation and validation complete. All artifacts are clean, verified, uncorrupted, and ready for Colab GPU workflow."
+  }
+}

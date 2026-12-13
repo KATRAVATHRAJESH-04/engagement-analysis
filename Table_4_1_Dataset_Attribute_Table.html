@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Table 4.1: Dataset Attribute Table</title>
+<style>
+  body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f8f9fa;
+    padding: 30px;
+    color: #111;
+  }
+  .table-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 25px 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-radius: 4px;
+  }
+  h2 {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #111;
+  }
+  .subtitle {
+    text-align: center;
+    font-size: 13px;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 22px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+  th {
+    background-color: #1f4e79;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 8px;
+    border: 1px solid #143552;
+    font-size: 12.5px;
+  }
+  td {
+    padding: 7px 10px;
+    border: 1px solid #dcdcdc;
+    vertical-align: middle;
+  }
+  tr:nth-child(even) {
+    background-color: #f9fbfd;
+  }
+  tr:hover {
+    background-color: #f0f4f8;
+  }
+  .center {
+    text-align: center;
+  }
+  .bold {
+    font-weight: bold;
+  }
+  .category-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: bold;
+  }
+  .cat-meta { background: #e2e8f0; color: #334155; }
+  .cat-anno { background: #fee2e2; color: #991b1b; }
+  .cat-seq  { background: #fef3c7; color: #92400e; }
+  .cat-feat { background: #dbeafe; color: #1e40af; }
+  .note {
+    margin-top: 18px;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #444;
+    border-top: 1px solid #ddd;
+    padding-top: 12px;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+
+<div class="table-container">
+  <h2>Table 4.1: Dataset Attribute Table</h2>
+  <div class="subtitle">DAiSEE Benchmark Metadata & YoomX 16-Dimensional Canonical Facial Behavioral Schema</div>
+  
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 11%;">Category</th>
+        <th style="width: 16%;">Attribute Name</th>
+        <th style="width: 13%;">Data Type</th>
+        <th style="width: 11%;">Value / Range</th>
+        <th style="width: 37%;">Semantic Description & Measurement Methodology</th>
+        <th style="width: 12%;">Operational Role</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="center"><span class="category-badge cat-meta">Metadata</span></td>
+        <td class="bold">ClipID</td>
+        <td class="center">String (10-char)</td>
+        <td class="center">N/A</td>
+        <td>Unique video identifier; encodes 6-digit Subject ID, session index, and clip sequence.</td>
+        <td class="center">Primary Key</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-meta">Metadata</span></td>
+        <td class="bold">SubjectID</td>
+        <td class="center">String (6-digit)</td>
+        <td class="center">N/A</td>
+        <td>Participant identifier used for strictly disjoint cross-split partitioning (zero subject leakage).</td>
+        <td class="center">Subject Grouping</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-meta">Metadata</span></td>
+        <td class="bold">Duration</td>
+        <td class="center">Numeric (Float)</td>
+        <td class="center">10.0 s</td>
+        <td>Fixed temporal duration of raw video recording across all annotated sessions.</td>
+        <td class="center">Temporal Scope</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-meta">Metadata</span></td>
+        <td class="bold">Raw Frame Rate</td>
+        <td class="center">Numeric (Integer)</td>
+        <td class="center">30 FPS</td>
+        <td>Native webcam capture frame rate (&approx; 300 raw video frames per recorded clip).</td>
+        <td class="center">Capture Rate</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-meta">Metadata</span></td>
+        <td class="bold">Resolution</td>
+        <td class="center">Spatial Tuple</td>
+        <td class="center">Up to 1080p</td>
+        <td>Native webcam frame dimensions (1920&times;1080, 1280&times;720, or 640&times;480).</td>
+        <td class="center">Spatial Resolution</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-anno">Annotation</span></td>
+        <td class="bold">Engagement</td>
+        <td class="center">Ordinal Categorical</td>
+        <td class="center">{0, 1, 2, 3}</td>
+        <td><strong>Primary Target Variable</strong>: 0 (Very Low), 1 (Low), 2 (High), 3 (Very High).</td>
+        <td class="center">Target Label</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-anno">Annotation</span></td>
+        <td class="bold">Boredom</td>
+        <td class="center">Ordinal Categorical</td>
+        <td class="center">{0, 1, 2, 3}</td>
+        <td>Affective dimension annotating participant boredom intensity level.</td>
+        <td class="center">Auxiliary Label</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-anno">Annotation</span></td>
+        <td class="bold">Confusion</td>
+        <td class="center">Ordinal Categorical</td>
+        <td class="center">{0, 1, 2, 3}</td>
+        <td>Affective dimension annotating student confusion / cognitive struggle level.</td>
+        <td class="center">Auxiliary Label</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-anno">Annotation</span></td>
+        <td class="bold">Frustration</td>
+        <td class="center">Ordinal Categorical</td>
+        <td class="center">{0, 1, 2, 3}</td>
+        <td>Affective dimension annotating participant frustration / negative affect level.</td>
+        <td class="center">Auxiliary Label</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-seq">Sequence</span></td>
+        <td class="bold">Target FPS</td>
+        <td class="center">Numeric (Integer)</td>
+        <td class="center">8 FPS</td>
+        <td>Subsampled temporal frame rate via decimation for real-time edge processing efficiency.</td>
+        <td class="center">Sampling Rate</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-seq">Sequence</span></td>
+        <td class="bold">Seq Length (T)</td>
+        <td class="center">Numeric (Integer)</td>
+        <td class="center">32 frames</td>
+        <td>Sliding window sequence length corresponding to approx. 4.0 seconds of video.</td>
+        <td class="center">Sequence Length</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-seq">Sequence</span></td>
+        <td class="bold">Window Stride</td>
+        <td class="center">Numeric (Integer)</td>
+        <td class="center">16 frames</td>
+        <td>Sliding window temporal stride (approx. 2.0 s step), yielding exactly 5 windows per clip.</td>
+        <td class="center">Window Step</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F0</span></td>
+        <td class="bold">head_yaw</td>
+        <td class="center">Float32 (Degrees)</td>
+        <td class="center">[-90&deg;, +90&deg;]</td>
+        <td>Head rotation around vertical Y-axis via OpenCV solvePnP; detects looking away from screen.</td>
+        <td class="center">Visual Attention</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F1</span></td>
+        <td class="bold">head_pitch</td>
+        <td class="center">Float32 (Degrees)</td>
+        <td class="center">[-90&deg;, +90&deg;]</td>
+        <td>Head elevation / nod angle; detects upward gaze vs looking down at desk / keyboard.</td>
+        <td class="center">Head Gesture</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F2</span></td>
+        <td class="bold">head_roll</td>
+        <td class="center">Float32 (Degrees)</td>
+        <td class="center">[-90&deg;, +90&deg;]</td>
+        <td>Lateral head tilt angle; reflects resting posture and attentive head orientation.</td>
+        <td class="center">Head Posture</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F3</span></td>
+        <td class="bold">eye_aspect_ratio_left</td>
+        <td class="center">Float32 (Ratio)</td>
+        <td class="center">[0.0, 1.0]</td>
+        <td>Left Eye Aspect Ratio (EAR); monitors vertical eye openness, blinks, and drowsiness.</td>
+        <td class="center">Ocular Dynamic</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F4</span></td>
+        <td class="bold">eye_aspect_ratio_right</td>
+        <td class="center">Float32 (Ratio)</td>
+        <td class="center">[0.0, 1.0]</td>
+        <td>Right Eye Aspect Ratio (EAR); monitors bilateral eye openness, blinks, and fatigue.</td>
+        <td class="center">Ocular Dynamic</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F5</span></td>
+        <td class="bold">mouth_aspect_ratio</td>
+        <td class="center">Float32 (Ratio)</td>
+        <td class="center">[0.0, 1.0]</td>
+        <td>Mouth Aspect Ratio (MAR); detects yawning, speaking, and active vocal participation.</td>
+        <td class="center">Oral Dynamic</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F6</span></td>
+        <td class="bold">approx_gaze_x</td>
+        <td class="center">Float32 (Offset)</td>
+        <td class="center">[-1.0, +1.0]</td>
+        <td>Normalized iris displacement along horizontal axis; proxy for on-axis screen focus.</td>
+        <td class="center">Gaze Tracking</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F7</span></td>
+        <td class="bold">approx_gaze_y</td>
+        <td class="center">Float32 (Offset)</td>
+        <td class="center">[-1.0, +1.0]</td>
+        <td>Normalized iris displacement along vertical axis; proxy for screen vs desk gaze attention.</td>
+        <td class="center">Gaze Tracking</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F8</span></td>
+        <td class="bold">eyebrow_raise_left</td>
+        <td class="center">Float32 (Ratio)</td>
+        <td class="center">[0.0, 1.0]</td>
+        <td>Left eyebrow elevation normalized by face height; reflects alertness, surprise, or focus.</td>
+        <td class="center">Affective Expression</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F9</span></td>
+        <td class="bold">eyebrow_raise_right</td>
+        <td class="center">Float32 (Ratio)</td>
+        <td class="center">[0.0, 1.0]</td>
+        <td>Right eyebrow elevation normalized by face height; reflects affective facial dynamics.</td>
+        <td class="center">Affective Expression</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F10</span></td>
+        <td class="bold">face_centroid_x</td>
+        <td class="center">Float32 (Coord)</td>
+        <td class="center">[0.0, 1.0]</td>
+        <td>Normalized horizontal bounding-box center; tracks participant positioning within webcam view.</td>
+        <td class="center">Spatial Positioning</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F11</span></td>
+        <td class="bold">face_centroid_y</td>
+        <td class="center">Float32 (Coord)</td>
+        <td class="center">[0.0, 1.0]</td>
+        <td>Normalized vertical bounding-box center; tracks posture shifts, slouching, or upright sitting.</td>
+        <td class="center">Postural Shift</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F12</span></td>
+        <td class="bold">face_bbox_area</td>
+        <td class="center">Float32 (Ratio)</td>
+        <td class="center">[0.0, 1.0]</td>
+        <td>Bounding-box area relative to frame size; serves as distance/proximity proxy from webcam.</td>
+        <td class="center">Proximity Proxy</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F13</span></td>
+        <td class="bold">landmark_motion</td>
+        <td class="center">Float32 (Velocity)</td>
+        <td class="center">[0.0, 1.0]</td>
+        <td>Inter-frame landmark Euclidean displacement; captures facial restlessness or stillness.</td>
+        <td class="center">Kinetic Energy</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F14</span></td>
+        <td class="bold">face_quality</td>
+        <td class="center">Float32 (Score)</td>
+        <td class="center">[0.0, 1.0]</td>
+        <td>FaceMesh landmark confidence and geometric stability score.</td>
+        <td class="center">Quality Assurance</td>
+      </tr>
+      <tr>
+        <td class="center"><span class="category-badge cat-feat">Feature F15</span></td>
+        <td class="bold">face_present</td>
+        <td class="center">Binary Flag</td>
+        <td class="center">{0.0, 1.0}</td>
+        <td>Face detection indicator; enforces zero-imputation policy and masked attention (0 = masked).</td>
+        <td class="center">Attention Mask</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    <strong>Note:</strong> Table 4.1 outlines the comprehensive attribute specifications for the DAiSEE benchmark alongside the canonical feature representation engineering in YoomX. All 16 facial behavioural attributes (F0–F15) are extracted frame-by-frame via MediaPipe FaceMesh (478 landmarks) and sequenced into [32, 16] chronological tensors for input to the VideoTemporalTransformer.
+  </div>
+</div>
+
+</body>
+</html>

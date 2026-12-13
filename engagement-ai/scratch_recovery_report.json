@@ -1,0 +1,35 @@
+{
+  "archive_path": "C:\\Users\\ASUS\\Downloads\\DAiSEE.zip",
+  "archive_size_bytes": 15325839041,
+  "archive_type": "ZIP archive",
+  "actual_archive_entry_count": 18268,
+  "actual_video_file_count": 9068,
+  "matching_official_clip_ids": 8571,
+  "recovered_counts": {
+    "train": 1740,
+    "validation": 1429,
+    "test": 1784,
+    "total": 4953
+  },
+  "remaining_missing": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "corrupt_invalid_count": 0,
+  "duplicate_ids_count": 0,
+  "split_mismatches_count": 0,
+  "orphan_archive_videos_count": 497,
+  "extraction_base_directory": "C:\\Users\\ASUS\\Downloads\\DAiSEE",
+  "destination_directories": {
+    "train": "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Train",
+    "validation": "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Validation",
+    "test": "C:\\Users\\ASUS\\Downloads\\DAiSEE\\DAiSEE\\DataSet\\Test"
+  },
+  "checksum_verification_pass": true,
+  "npz_count_unchanged": true,
+  "durations": {
+    "extract_sec": 132.1,
+    "verify_sec": 64.4
+  }
+}

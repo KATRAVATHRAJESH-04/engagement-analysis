@@ -1,0 +1,535 @@
+{
+  "model": {
+    "checkpoint": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\checkpoints\\video_temporal_transformer_daisee_v1.pt",
+    "architecture": "VideoTemporalTransformer",
+    "parameters": 400644
+  },
+  "official_validation": {
+    "split": "official_validation",
+    "total_samples": 7145,
+    "accuracy": 0.4102,
+    "balanced_accuracy": 0.2919,
+    "macro_f1": 0.2731,
+    "macro_precision": 0.2802,
+    "macro_recall": 0.2919,
+    "distance_breakdown": {
+      "distance_0_correct": {
+        "count": 2931,
+        "pct_total": 41.02
+      },
+      "distance_1_adjacent": {
+        "count": 3406,
+        "pct_total": 47.67,
+        "pct_of_errors": 80.83
+      },
+      "distance_2_medium": {
+        "count": 766,
+        "pct_total": 10.72,
+        "pct_of_errors": 18.18
+      },
+      "distance_3_extreme": {
+        "count": 42,
+        "pct_total": 0.59,
+        "pct_of_errors": 1.0
+      },
+      "total_errors": 4214,
+      "adjacent_vs_nonadjacent": {
+        "adjacent_errors_pct": 80.83,
+        "non_adjacent_errors_pct": 19.17
+      }
+    },
+    "per_class": {
+      "Very Low": {
+        "precision": 0.0161,
+        "recall": 0.0087,
+        "f1": 0.0113,
+        "support": 115,
+        "support_pct": 1.61,
+        "pred_count": 62,
+        "pred_pct": 0.87,
+        "mean_confidence": 0.4527
+      },
+      "Low": {
+        "precision": 0.1403,
+        "recall": 0.3357,
+        "f1": 0.1979,
+        "support": 715,
+        "support_pct": 10.01,
+        "pred_count": 1711,
+        "pred_pct": 23.95,
+        "mean_confidence": 0.499
+      },
+      "High": {
+        "precision": 0.6102,
+        "recall": 0.4617,
+        "f1": 0.5257,
+        "support": 4065,
+        "support_pct": 56.89,
+        "pred_count": 3076,
+        "pred_pct": 43.05,
+        "mean_confidence": 0.4437
+      },
+      "Very High": {
+        "precision": 0.3541,
+        "recall": 0.3613,
+        "f1": 0.3577,
+        "support": 2250,
+        "support_pct": 31.49,
+        "pred_count": 2296,
+        "pred_pct": 32.13,
+        "mean_confidence": 0.5026
+      }
+    },
+    "confusion_matrix_raw": [
+      [
+        1,
+        62,
+        26,
+        26
+      ],
+      [
+        14,
+        240,
+        270,
+        191
+      ],
+      [
+        31,
+        891,
+        1877,
+        1266
+      ],
+      [
+        16,
+        518,
+        903,
+        813
+      ]
+    ],
+    "confusion_matrix_norm": [
+      [
+        0.0087,
+        0.5391,
+        0.2261,
+        0.2261
+      ],
+      [
+        0.0196,
+        0.3357,
+        0.3776,
+        0.2671
+      ],
+      [
+        0.0076,
+        0.2192,
+        0.4617,
+        0.3114
+      ],
+      [
+        0.0071,
+        0.2302,
+        0.4013,
+        0.3613
+      ]
+    ],
+    "calibration": {
+      "ece": 0.08775558367402843,
+      "mce": 0.9457898139953613,
+      "brier_score": 0.6733673810958862,
+      "overall_mean_confidence": 0.47593337297439575,
+      "overall_accuracy": 0.41021693491952416,
+      "avg_confidence_correct": 0.4679695963859558,
+      "avg_confidence_incorrect": 0.4814724624156952,
+      "overconfidence_gap": 0.0657164380548716,
+      "reliability_bins": [
+        {
+          "bin_range": [
+            0.0,
+            0.1
+          ],
+          "count": 0,
+          "proportion": 0.0,
+          "accuracy": 0.0,
+          "confidence": 0.0,
+          "diff": 0.0
+        },
+        {
+          "bin_range": [
+            0.1,
+            0.2
+          ],
+          "count": 0,
+          "proportion": 0.0,
+          "accuracy": 0.0,
+          "confidence": 0.0,
+          "diff": 0.0
+        },
+        {
+          "bin_range": [
+            0.2,
+            0.3
+          ],
+          "count": 55,
+          "proportion": 0.0077,
+          "accuracy": 0.3273,
+          "confidence": 0.2904,
+          "diff": -0.0369
+        },
+        {
+          "bin_range": [
+            0.3,
+            0.4
+          ],
+          "count": 1496,
+          "proportion": 0.2094,
+          "accuracy": 0.3897,
+          "confidence": 0.3636,
+          "diff": -0.0261
+        },
+        {
+          "bin_range": [
+            0.4,
+            0.5
+          ],
+          "count": 3357,
+          "proportion": 0.4698,
+          "accuracy": 0.4629,
+          "confidence": 0.4517,
+          "diff": -0.0112
+        },
+        {
+          "bin_range": [
+            0.5,
+            0.6
+          ],
+          "count": 1470,
+          "proportion": 0.2057,
+          "accuracy": 0.3741,
+          "confidence": 0.5405,
+          "diff": 0.1663
+        },
+        {
+          "bin_range": [
+            0.6,
+            0.7
+          ],
+          "count": 467,
+          "proportion": 0.0654,
+          "accuracy": 0.2719,
+          "confidence": 0.6421,
+          "diff": 0.3702
+        },
+        {
+          "bin_range": [
+            0.7,
+            0.8
+          ],
+          "count": 219,
+          "proportion": 0.0307,
+          "accuracy": 0.3607,
+          "confidence": 0.743,
+          "diff": 0.3823
+        },
+        {
+          "bin_range": [
+            0.8,
+            0.9
+          ],
+          "count": 79,
+          "proportion": 0.0111,
+          "accuracy": 0.2532,
+          "confidence": 0.8268,
+          "diff": 0.5736
+        },
+        {
+          "bin_range": [
+            0.9,
+            1.0
+          ],
+          "count": 2,
+          "proportion": 0.0003,
+          "accuracy": 0.0,
+          "confidence": 0.9458,
+          "diff": 0.9458
+        }
+      ]
+    },
+    "temporal_consistency": {
+      "total_clips": 1429,
+      "unanimous_clips": 834,
+      "unanimous_clips_pct": 58.36,
+      "majority_clips": 1400,
+      "majority_clips_pct": 97.97,
+      "mean_window_entropy": 0.264,
+      "clip_accuracy": 0.4178,
+      "clip_balanced_accuracy": 0.2948,
+      "clip_macro_f1": 0.2742,
+      "clip_vs_seq_acc_delta": 0.76,
+      "clip_vs_seq_f1_delta": 0.11
+    }
+  },
+  "internal_dev_holdout": {
+    "split": "internal_dev_holdout",
+    "total_samples": 1725,
+    "accuracy": 0.5728,
+    "balanced_accuracy": 0.5863,
+    "macro_f1": 0.4966,
+    "macro_precision": 0.4665,
+    "macro_recall": 0.5863,
+    "distance_breakdown": {
+      "distance_0_correct": {
+        "count": 988,
+        "pct_total": 57.28
+      },
+      "distance_1_adjacent": {
+        "count": 656,
+        "pct_total": 38.03,
+        "pct_of_errors": 89.01
+      },
+      "distance_2_medium": {
+        "count": 75,
+        "pct_total": 4.35,
+        "pct_of_errors": 10.18
+      },
+      "distance_3_extreme": {
+        "count": 6,
+        "pct_total": 0.35,
+        "pct_of_errors": 0.81
+      },
+      "total_errors": 737,
+      "adjacent_vs_nonadjacent": {
+        "adjacent_errors_pct": 89.01,
+        "non_adjacent_errors_pct": 10.99
+      }
+    },
+    "per_class": {
+      "Very Low": {
+        "precision": 0.3704,
+        "recall": 0.6667,
+        "f1": 0.4762,
+        "support": 15,
+        "support_pct": 0.87,
+        "pred_count": 27,
+        "pred_pct": 1.57,
+        "mean_confidence": 0.777
+      },
+      "Low": {
+        "precision": 0.2174,
+        "recall": 0.5238,
+        "f1": 0.3073,
+        "support": 105,
+        "support_pct": 6.09,
+        "pred_count": 253,
+        "pred_pct": 14.67,
+        "mean_confidence": 0.5532
+      },
+      "High": {
+        "precision": 0.6407,
+        "recall": 0.472,
+        "f1": 0.5435,
+        "support": 820,
+        "support_pct": 47.54,
+        "pred_count": 604,
+        "pred_pct": 35.01,
+        "mean_confidence": 0.4909
+      },
+      "Very High": {
+        "precision": 0.6373,
+        "recall": 0.6828,
+        "f1": 0.6593,
+        "support": 785,
+        "support_pct": 45.51,
+        "pred_count": 841,
+        "pred_pct": 48.75,
+        "mean_confidence": 0.5259
+      }
+    },
+    "confusion_matrix_raw": [
+      [
+        10,
+        5,
+        0,
+        0
+      ],
+      [
+        6,
+        55,
+        24,
+        20
+      ],
+      [
+        5,
+        143,
+        387,
+        285
+      ],
+      [
+        6,
+        50,
+        193,
+        536
+      ]
+    ],
+    "confusion_matrix_norm": [
+      [
+        0.6667,
+        0.3333,
+        0.0,
+        0.0
+      ],
+      [
+        0.0571,
+        0.5238,
+        0.2286,
+        0.1905
+      ],
+      [
+        0.0061,
+        0.1744,
+        0.472,
+        0.3476
+      ],
+      [
+        0.0076,
+        0.0637,
+        0.2459,
+        0.6828
+      ]
+    ],
+    "calibration": {
+      "ece": 0.08198492817256761,
+      "mce": 0.3680059552192688,
+      "brier_score": 0.5522781610488892,
+      "overall_mean_confidence": 0.521571695804596,
+      "overall_accuracy": 0.5727536231884058,
+      "avg_confidence_correct": 0.5323120355606079,
+      "avg_confidence_incorrect": 0.507173478603363,
+      "overconfidence_gap": -0.05118192738380989,
+      "reliability_bins": [
+        {
+          "bin_range": [
+            0.0,
+            0.1
+          ],
+          "count": 0,
+          "proportion": 0.0,
+          "accuracy": 0.0,
+          "confidence": 0.0,
+          "diff": 0.0
+        },
+        {
+          "bin_range": [
+            0.1,
+            0.2
+          ],
+          "count": 0,
+          "proportion": 0.0,
+          "accuracy": 0.0,
+          "confidence": 0.0,
+          "diff": 0.0
+        },
+        {
+          "bin_range": [
+            0.2,
+            0.3
+          ],
+          "count": 2,
+          "proportion": 0.0012,
+          "accuracy": 0.5,
+          "confidence": 0.2986,
+          "diff": -0.2014
+        },
+        {
+          "bin_range": [
+            0.3,
+            0.4
+          ],
+          "count": 163,
+          "proportion": 0.0945,
+          "accuracy": 0.4233,
+          "confidence": 0.3695,
+          "diff": -0.0538
+        },
+        {
+          "bin_range": [
+            0.4,
+            0.5
+          ],
+          "count": 676,
+          "proportion": 0.3919,
+          "accuracy": 0.5355,
+          "confidence": 0.4522,
+          "diff": -0.0833
+        },
+        {
+          "bin_range": [
+            0.5,
+            0.6
+          ],
+          "count": 556,
+          "proportion": 0.3223,
+          "accuracy": 0.6187,
+          "confidence": 0.5411,
+          "diff": -0.0776
+        },
+        {
+          "bin_range": [
+            0.6,
+            0.7
+          ],
+          "count": 171,
+          "proportion": 0.0991,
+          "accuracy": 0.6842,
+          "confidence": 0.6477,
+          "diff": -0.0366
+        },
+        {
+          "bin_range": [
+            0.7,
+            0.8
+          ],
+          "count": 123,
+          "proportion": 0.0713,
+          "accuracy": 0.5854,
+          "confidence": 0.7424,
+          "diff": 0.157
+        },
+        {
+          "bin_range": [
+            0.8,
+            0.9
+          ],
+          "count": 19,
+          "proportion": 0.011,
+          "accuracy": 0.7368,
+          "confidence": 0.828,
+          "diff": 0.0912
+        },
+        {
+          "bin_range": [
+            0.9,
+            1.0
+          ],
+          "count": 15,
+          "proportion": 0.0087,
+          "accuracy": 0.6,
+          "confidence": 0.968,
+          "diff": 0.368
+        }
+      ]
+    },
+    "temporal_consistency": {
+      "total_clips": 345,
+      "unanimous_clips": 242,
+      "unanimous_clips_pct": 70.14,
+      "majority_clips": 343,
+      "majority_clips_pct": 99.42,
+      "mean_window_entropy": 0.1866,
+      "clip_accuracy": 0.5913,
+      "clip_balanced_accuracy": 0.5963,
+      "clip_macro_f1": 0.5313,
+      "clip_vs_seq_acc_delta": 1.86,
+      "clip_vs_seq_f1_delta": 3.47
+    }
+  }
+}

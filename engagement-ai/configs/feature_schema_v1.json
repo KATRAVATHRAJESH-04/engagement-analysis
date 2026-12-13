@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0",
+  "description": "YoomX Engagement Analysis Feature Schema v1.0",
+  "video": {
+    "dim": 10,
+    "fields": {
+      "facePresent": { "type": "binary", "range": [0, 1] },
+      "faceConfidence": { "type": "float", "range": [0.0, 1.0] },
+      "headYaw": { "type": "float", "range": [-1.0, 1.0] },
+      "headPitch": { "type": "float", "range": [-1.0, 1.0] },
+      "headRoll": { "type": "float", "range": [-1.0, 1.0] },
+      "gazeX": { "type": "float", "range": [0.0, 1.0] },
+      "gazeY": { "type": "float", "range": [0.0, 1.0] },
+      "eyeOpenness": { "type": "float", "range": [0.0, 1.0] },
+      "faceVisibility": { "type": "float", "range": [0.0, 1.0] },
+      "activity": { "type": "float", "range": [0.0, 1.0] }
+    },
+    "missingDefault": [0, 0, 0, 0, 0, 0.5, 0.5, 0, 0, 0]
+  },
+  "audio": {
+    "dim": 5,
+    "fields": {
+      "voiceActivity": { "type": "float", "range": [0.0, 1.0] },
+      "speakingRatio": { "type": "float", "range": [0.0, 1.0] },
+      "speakingTurns": { "type": "int", "range": [0, 100] },
+      "averageTurnDuration": { "type": "float", "range": [0.0, 60.0] },
+      "audioEnergy": { "type": "float", "range": [0.0, 1.0] }
+    },
+    "missingDefault": [0, 0, 0, 0, 0]
+  },
+  "text": {
+    "dim": 4,
+    "fields": {
+      "wordCount": { "type": "int", "range": [0, 500] },
+      "questionCount": { "type": "int", "range": [0, 20] },
+      "responseCount": { "type": "int", "range": [0, 20] },
+      "chatCount": { "type": "int", "range": [0, 50] }
+    },
+    "missingDefault": [0, 0, 0, 0]
+  },
+  "interaction": {
+    "dim": 4,
+    "fields": {
+      "reactionCount": { "type": "int", "range": [0, 50] },
+      "pollVotes": { "type": "int", "range": [0, 10] },
+      "whiteboardActions": { "type": "int", "range": [0, 100] },
+      "activeDuration": { "type": "float", "range": [0.0, 3600.0] }
+    },
+    "missingDefault": [0, 0, 0, 0]
+  },
+  "totalInputDim": 23,
+  "modalityDims": { "video": 10, "audio": 5, "text": 4, "interaction": 4 },
+  "modalityOrder": ["video", "audio", "text", "interaction"],
+  "labelMapping": {
+    "engagement": { "LOW": 0, "MEDIUM": 1, "HIGH": 2 },
+    "focus": { "LOW": 0, "MEDIUM": 1, "HIGH": 2 },
+    "participation": { "LOW": 0, "MEDIUM": 1, "HIGH": 2 }
+  },
+  "scoreLevelThresholds": {
+    "LOW": [0, 39],
+    "MEDIUM": [40, 69],
+    "HIGH": [70, 100]
+  }
+}

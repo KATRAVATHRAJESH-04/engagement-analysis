@@ -1,0 +1,413 @@
+{
+  "A": {
+    "best_dev_metrics": {
+      "loss": 1.0903577114188152,
+      "accuracy": 0.5791304347826087,
+      "balanced_accuracy": 0.47864485082521435,
+      "macro_f1": 0.47509328887416324,
+      "weighted_f1": 0.5672012704504125,
+      "macro_precision": 0.49600061348736946,
+      "macro_recall": 0.47864485082521435,
+      "per_class_f1": {
+        "Very Low": 0.5,
+        "Low": 0.21656050955414013,
+        "High": 0.5397260273972603,
+        "Very High": 0.6440866185452526
+      },
+      "per_class_recall": {
+        "Very Low": 0.5333333333333333,
+        "Low": 0.1619047619047619,
+        "High": 0.48048780487804876,
+        "Very High": 0.7388535031847133
+      },
+      "pred_dist": {
+        "Very Low": 17,
+        "Low": 52,
+        "High": 640,
+        "Very High": 1016
+      },
+      "true_dist": {
+        "Very Low": 15,
+        "Low": 105,
+        "High": 820,
+        "Very High": 785
+      }
+    },
+    "epoch_logs": [
+      {
+        "epoch": 1,
+        "dev_macro_f1": 0.47509328887416324
+      }
+    ],
+    "best_epoch": 1,
+    "ckpt_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\checkpoints\\phase9d\\exp_A.pt"
+  },
+  "B": {
+    "best_dev_metrics": {
+      "loss": 0.8011474657663401,
+      "accuracy": 0.5472463768115942,
+      "balanced_accuracy": 0.5237624558911649,
+      "macro_f1": 0.47017217289370195,
+      "weighted_f1": 0.5464181652477659,
+      "macro_precision": 0.45534413262668405,
+      "macro_recall": 0.5237624558911649,
+      "per_class_f1": {
+        "Very Low": 0.5,
+        "Low": 0.24375,
+        "High": 0.48516320474777447,
+        "Very High": 0.6517754868270332
+      },
+      "per_class_recall": {
+        "Very Low": 0.6,
+        "Low": 0.37142857142857144,
+        "High": 0.39878048780487807,
+        "Very High": 0.7248407643312101
+      },
+      "pred_dist": {
+        "Very Low": 21,
+        "Low": 215,
+        "High": 528,
+        "Very High": 961
+      },
+      "true_dist": {
+        "Very Low": 15,
+        "Low": 105,
+        "High": 820,
+        "Very High": 785
+      }
+    },
+    "epoch_logs": [
+      {
+        "epoch": 2,
+        "dev_macro_f1": 0.47017217289370195
+      }
+    ],
+    "best_epoch": 2,
+    "ckpt_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\checkpoints\\phase9d\\exp_B.pt"
+  },
+  "C": {
+    "best_dev_metrics": {
+      "loss": 2.6327406930232393,
+      "accuracy": 0.02318840579710145,
+      "balanced_accuracy": 0.23809523809523808,
+      "macro_f1": 0.07219567703438672,
+      "weighted_f1": 0.016937120723936994,
+      "macro_precision": 0.06851419271986538,
+      "macro_recall": 0.23809523809523808,
+      "per_class_f1": {
+        "Very Low": 0.012285012285012284,
+        "Low": 0.2764976958525346,
+        "High": 0.0,
+        "Very High": 0.0
+      },
+      "per_class_recall": {
+        "Very Low": 0.6666666666666666,
+        "Low": 0.2857142857142857,
+        "High": 0.0,
+        "Very High": 0.0
+      },
+      "pred_dist": {
+        "Very Low": 1613,
+        "Low": 112,
+        "High": 0,
+        "Very High": 0
+      },
+      "true_dist": {
+        "Very Low": 15,
+        "Low": 105,
+        "High": 820,
+        "Very High": 785
+      }
+    },
+    "epoch_logs": [
+      {
+        "epoch": 1,
+        "train_loss": 2.54832,
+        "dev_loss": 2.68334,
+        "dev_acc": 0.81,
+        "dev_macro_f1": 0.0084,
+        "dev_per_class_recall": {
+          "Very Low": 86.7,
+          "Low": 1.0,
+          "High": 0.0,
+          "Very High": 0.0
+        }
+      },
+      {
+        "epoch": 2,
+        "train_loss": 2.38501,
+        "dev_loss": 2.62578,
+        "dev_acc": 1.1,
+        "dev_macro_f1": 0.0328,
+        "dev_per_class_recall": {
+          "Very Low": 73.3,
+          "Low": 7.6,
+          "High": 0.0,
+          "Very High": 0.0
+        }
+      },
+      {
+        "epoch": 3,
+        "train_loss": 2.38981,
+        "dev_loss": 2.63444,
+        "dev_acc": 1.51,
+        "dev_macro_f1": 0.0498,
+        "dev_per_class_recall": {
+          "Very Low": 73.3,
+          "Low": 14.3,
+          "High": 0.0,
+          "Very High": 0.0
+        }
+      },
+      {
+        "epoch": 4,
+        "train_loss": 2.36562,
+        "dev_loss": 2.64628,
+        "dev_acc": 1.22,
+        "dev_macro_f1": 0.0314,
+        "dev_per_class_recall": {
+          "Very Low": 93.3,
+          "Low": 6.7,
+          "High": 0.0,
+          "Very High": 0.0
+        }
+      },
+      {
+        "epoch": 5,
+        "train_loss": 2.3348,
+        "dev_loss": 2.63274,
+        "dev_acc": 2.32,
+        "dev_macro_f1": 0.0722,
+        "dev_per_class_recall": {
+          "Very Low": 66.7,
+          "Low": 28.6,
+          "High": 0.0,
+          "Very High": 0.0
+        }
+      },
+      {
+        "epoch": 6,
+        "train_loss": 2.33012,
+        "dev_loss": 2.67421,
+        "dev_acc": 1.68,
+        "dev_macro_f1": 0.0521,
+        "dev_per_class_recall": {
+          "Very Low": 86.7,
+          "Low": 15.2,
+          "High": 0.0,
+          "Very High": 0.0
+        }
+      },
+      {
+        "epoch": 7,
+        "train_loss": 2.29837,
+        "dev_loss": 2.68898,
+        "dev_acc": 2.14,
+        "dev_macro_f1": 0.0625,
+        "dev_per_class_recall": {
+          "Very Low": 73.3,
+          "Low": 24.8,
+          "High": 0.0,
+          "Very High": 0.0
+        }
+      },
+      {
+        "epoch": 8,
+        "train_loss": 2.30138,
+        "dev_loss": 2.68819,
+        "dev_acc": 1.51,
+        "dev_macro_f1": 0.0507,
+        "dev_per_class_recall": {
+          "Very Low": 73.3,
+          "Low": 14.3,
+          "High": 0.0,
+          "Very High": 0.0
+        }
+      },
+      {
+        "epoch": 9,
+        "train_loss": 2.27343,
+        "dev_loss": 2.71345,
+        "dev_acc": 2.14,
+        "dev_macro_f1": 0.069,
+        "dev_per_class_recall": {
+          "Very Low": 73.3,
+          "Low": 24.8,
+          "High": 0.0,
+          "Very High": 0.0
+        }
+      },
+      {
+        "epoch": 10,
+        "train_loss": 2.27312,
+        "dev_loss": 2.6909,
+        "dev_acc": 1.91,
+        "dev_macro_f1": 0.0583,
+        "dev_per_class_recall": {
+          "Very Low": 73.3,
+          "Low": 21.0,
+          "High": 0.0,
+          "Very High": 0.0
+        }
+      }
+    ],
+    "best_epoch": 5,
+    "ckpt_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\checkpoints\\phase9d\\exp_C.pt"
+  },
+  "D": {
+    "best_dev_metrics": {
+      "loss": 1.2901150099781977,
+      "accuracy": 0.5953623188405797,
+      "balanced_accuracy": 0.5059340716246107,
+      "macro_f1": 0.5063417781457477,
+      "weighted_f1": 0.5933220047277524,
+      "macro_precision": 0.5178654342742716,
+      "macro_recall": 0.5059340716246107,
+      "per_class_f1": {
+        "Very Low": 0.5714285714285714,
+        "Low": 0.21487603305785125,
+        "High": 0.5623707787732598,
+        "Very High": 0.6766917293233082
+      },
+      "per_class_recall": {
+        "Very Low": 0.5333333333333333,
+        "Low": 0.24761904761904763,
+        "High": 0.4975609756097561,
+        "Very High": 0.7452229299363057
+      },
+      "pred_dist": {
+        "Very Low": 13,
+        "Low": 137,
+        "High": 631,
+        "Very High": 944
+      },
+      "true_dist": {
+        "Very Low": 15,
+        "Low": 105,
+        "High": 820,
+        "Very High": 785
+      }
+    },
+    "epoch_logs": [
+      {
+        "epoch": 1,
+        "train_loss": 1.65741,
+        "dev_loss": 1.32777,
+        "dev_acc": 57.45,
+        "dev_macro_f1": 0.4748,
+        "dev_per_class_recall": {
+          "Very Low": 53.3,
+          "Low": 12.4,
+          "High": 42.7,
+          "Very High": 79.0
+        }
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.45638,
+        "dev_loss": 1.24114,
+        "dev_acc": 51.59,
+        "dev_macro_f1": 0.4517,
+        "dev_per_class_recall": {
+          "Very Low": 53.3,
+          "Low": 36.2,
+          "High": 23.5,
+          "Very High": 82.9
+        }
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.34586,
+        "dev_loss": 1.26166,
+        "dev_acc": 57.16,
+        "dev_macro_f1": 0.479,
+        "dev_per_class_recall": {
+          "Very Low": 60.0,
+          "Low": 23.8,
+          "High": 39.0,
+          "Very High": 80.5
+        }
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.28114,
+        "dev_loss": 1.29012,
+        "dev_acc": 59.54,
+        "dev_macro_f1": 0.5063,
+        "dev_per_class_recall": {
+          "Very Low": 53.3,
+          "Low": 24.8,
+          "High": 49.8,
+          "Very High": 74.5
+        }
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.2411,
+        "dev_loss": 1.30348,
+        "dev_acc": 51.25,
+        "dev_macro_f1": 0.4211,
+        "dev_per_class_recall": {
+          "Very Low": 53.3,
+          "Low": 52.4,
+          "High": 21.1,
+          "Very High": 82.5
+        }
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.16036,
+        "dev_loss": 1.37512,
+        "dev_acc": 59.83,
+        "dev_macro_f1": 0.4455,
+        "dev_per_class_recall": {
+          "Very Low": 60.0,
+          "Low": 30.5,
+          "High": 50.4,
+          "Very High": 73.6
+        }
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.09473,
+        "dev_loss": 1.39158,
+        "dev_acc": 55.3,
+        "dev_macro_f1": 0.4372,
+        "dev_per_class_recall": {
+          "Very Low": 53.3,
+          "Low": 39.0,
+          "High": 41.0,
+          "Very High": 72.5
+        }
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.05539,
+        "dev_loss": 1.40147,
+        "dev_acc": 59.59,
+        "dev_macro_f1": 0.473,
+        "dev_per_class_recall": {
+          "Very Low": 53.3,
+          "Low": 31.4,
+          "High": 45.6,
+          "Very High": 78.1
+        }
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.99069,
+        "dev_loss": 1.50006,
+        "dev_acc": 59.71,
+        "dev_macro_f1": 0.4743,
+        "dev_per_class_recall": {
+          "Very Low": 53.3,
+          "Low": 28.6,
+          "High": 51.1,
+          "Very High": 73.0
+        }
+      }
+    ],
+    "best_epoch": 4,
+    "ckpt_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\major-project\\engagement-ai\\checkpoints\\phase9d\\exp_D.pt"
+  }
+}
